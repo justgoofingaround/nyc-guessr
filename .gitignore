@@ -1,0 +1,15 @@
+# data, features and model weights live on D: and are far too large for git
+data/
+features/
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.tar
+
+# local tooling / caches
+__pycache__/
+.rtk/
+.ipynb_checkpoints/
+.env

@@ -1,0 +1,56 @@
+{
+  "score": 0.475542050519076,
+  "macro_f1": 0.7438780855799816,
+  "mean_km": 5.542730644876913,
+  "median_km": 3.319564578290995,
+  "gps_decoding": "expect_top5",
+  "borough_decoding": "hier",
+  "knn_alpha": 0.6,
+  "best_checkpoint": {
+    "score": 0.4529239366528405,
+    "epoch": 6,
+    "mode": "expect_top5"
+  },
+  "config": {
+    "DATA_DIR": "D:\\Computer Vision\\Kaggle Competition 4\\data",
+    "OUT_DIR": "D:\\Computer Vision\\Kaggle Competition 4\\outputs\\codex_full_20261110",
+    "VIEW_PATTERN": null,
+    "VIEW_ANGLES": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "VIEW_NAMES": [
+      "north",
+      "east",
+      "south",
+      "west"
+    ],
+    "IMAGES_ARE_ROTATED": false,
+    "IMG_SIZE": 224,
+    "CACHE_RESIZED": false,
+    "CACHE_SIDE": 288,
+    "VAL_FRAC": 0.12,
+    "SEED": 42,
+    "NUM_WORKERS": 0,
+    "BACKBONE": "convnext_tiny.fb_in22k_ft_in1k",
+    "PRETRAINED": true,
+    "DROPOUT": 0.2,
+    "N_CELLS": 200,
+    "BATCH_SIZE": 16,
+    "EPOCHS": 10,
+    "FROZEN_EPOCHS": 1,
+    "LR_HEAD": 0.001,
+    "LR_BACKBONE": 0.0001,
+    "WEIGHT_DECAY": 0.05,
+    "LABEL_SMOOTHING": 0.1,
+    "W_CELL": 1.0,
+    "W_REG": 1.0,
+    "W_BORO": 0.5,
+    "AMP": true,
+    "GRAD_CLIP": 1.0,
+    "TTA_HFLIP": true,
+    "SMOKE_TEST": false
+  }
+}

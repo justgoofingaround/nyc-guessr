@@ -1,0 +1,378 @@
+[
+ {
+  "id": "t_2385",
+  "text": [],
+  "clues": "Two- and three-family brick and siding houses with balconies and iron gates; look of the north Bronx or Ridgewood/Brooklyn, no readable text.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.3,
+   "Queens": 0.28,
+   "Bronx": 0.38,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Williamsbridge",
+  "lat": 40.878,
+  "lon": -73.862,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2386",
+  "text": [],
+  "clues": "Old frame and brick houses, overhead wires, NYPD cars parked on a side street (likely near a precinct); Staten Island village feel.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.1,
+   "Queens": 0.13,
+   "Bronx": 0.1,
+   "Staten Island": 0.65
+  },
+  "neighborhood": "Tottenville",
+  "lat": 40.5125,
+  "lon": -74.2445,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2387",
+  "text": [],
+  "clues": "Rows of attached gabled two-family houses with stucco fences on a wide two-lane street; Ozone Park / Richmond Hill look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.05,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.678,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2388",
+  "text": [],
+  "clues": "Six-storey prewar brick apartment buildings with gardens lining a quiet street; Rego Park/Forest Hills or Pelham Parkway look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.17,
+   "Queens": 0.45,
+   "Bronx": 0.28,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.725,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2389",
+  "text": [],
+  "clues": "Japanese Hill-and-Pond Garden with pond, viewing pavilion and red torii in the water, large neoclassical building beyond: Brooklyn Botanic Garden.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.9,
+   "Queens": 0.02,
+   "Bronx": 0.04,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Prospect Heights (Brooklyn Botanic Garden)",
+  "lat": 40.6693,
+  "lon": -73.963,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2390",
+  "text": [],
+  "clues": "NYCHA towers with chess tables and a modern brick school; dense Manhattan public-housing look with taller towers beyond to the north.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.6,
+   "Brooklyn": 0.15,
+   "Queens": 0.05,
+   "Bronx": 0.18,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Chelsea (Elliott-Chelsea Houses)",
+  "lat": 40.748,
+  "lon": -74.001,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2391",
+  "text": [
+   "One-Day Delivery",
+   "prime"
+  ],
+  "clues": "Service road beside a depressed expressway running east-west with detached/semi-detached houses on both sides; LIE service road in eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.2,
+   "Queens": 0.65,
+   "Bronx": 0.07,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.738,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2392",
+  "text": [
+   "NYC Buildings"
+  ],
+  "clues": "Postwar six-storey tan brick apartment blocks with sidewalk sheds on a sloping street; western Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.1,
+   "Queens": 0.07,
+   "Bronx": 0.56,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.832,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2393",
+  "text": [
+   "220 E. 26 St.",
+   "U-HAUL"
+  ],
+  "clues": "Awning of the apartment building to the south reads 220 E. 26 St.; east-west street with green bike lane.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.96,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Kips Bay",
+  "lat": 40.7401,
+  "lon": -73.9812,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2394",
+  "text": [],
+  "clues": "Brick semi-attached two-family houses with stoops and arched doors on a tree-lined street; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.07,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.608,
+  "lon": -73.998,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2395",
+  "text": [],
+  "clues": "Manhattan side street: brick brownstone row houses and postwar apartment buildings, towers at the end of the street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.88,
+   "Brooklyn": 0.08,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Murray Hill",
+  "lat": 40.747,
+  "lon": -73.978,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2396",
+  "text": [
+   "PCC",
+   "718-858-8600"
+  ],
+  "clues": "Low brick industrial buildings and an old brick factory; contractor truck with a 718 number; Brooklyn/Queens industrial zone look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.5,
+   "Queens": 0.35,
+   "Bronx": 0.12,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.713,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2397",
+  "text": [],
+  "clues": "Limestone and brick bow-front row houses, elevated train structure at the north end of the street; southwest Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.65,
+   "Queens": 0.25,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Borough Park",
+  "lat": 40.634,
+  "lon": -73.994,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2398",
+  "text": [],
+  "clues": "Attached brick Tudor row houses with garages and a five-storey walk-up; Jackson Heights / Woodside look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.08,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Woodside",
+  "lat": 40.755,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2399",
+  "text": [
+   "CAR WASH",
+   "SLOW!"
+  ],
+  "clues": "Green steel elevated expressway running east-west over a boulevard, car wash and BP station, industrial area; looks like the Bruckner Expressway.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.04,
+   "Brooklyn": 0.18,
+   "Queens": 0.1,
+   "Bronx": 0.66,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Hunts Point / Longwood",
+  "lat": 40.815,
+  "lon": -73.888,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2400",
+  "text": [],
+  "clues": "Detached brick and frame houses with overhead wires on a quiet residential street; eastern/southeastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.65,
+   "Bronx": 0.08,
+   "Staten Island": 0.14
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.72,
+  "lon": -73.74,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2401",
+  "text": [],
+  "clues": "Divided east-west boulevard with planted median, Cape Cods and ranch houses with garages; northeastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.08,
+   "Queens": 0.72,
+   "Bronx": 0.04,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Bellerose",
+  "lat": 40.735,
+  "lon": -73.725,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2402",
+  "text": [],
+  "clues": "Old four-storey brick tenements, poles and wires along a north-south street, a six-storey postwar block behind a fence; Bronx or Astoria look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.25,
+   "Queens": 0.27,
+   "Bronx": 0.38,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Belmont",
+  "lat": 40.855,
+  "lon": -73.888,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2403",
+  "text": [
+   "CADILLAC"
+  ],
+  "clues": "Cadillac showroom on a corner of a far-west Manhattan avenue with a bus and yellow taxi, midtown towers to the east; car-dealer row on 11th Avenue.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.04,
+   "Queens": 0.04,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Hell's Kitchen (11th Ave)",
+  "lat": 40.7685,
+  "lon": -73.9915,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2404",
+  "text": [],
+  "clues": "East River Esplanade beside the FDR Drive under a footbridge, Roosevelt Island apartment towers across the river and the Queensboro Bridge to the south: Upper East Side waterfront.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.01,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper East Side (East River Esplanade)",
+  "lat": 40.7655,
+  "lon": -73.95,
+  "basis": "landmark",
+  "confidence": "high"
+ }
+]

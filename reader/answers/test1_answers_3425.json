@@ -1,0 +1,392 @@
+[
+ {
+  "id": "t_3425",
+  "text": [
+   "QUEENS BALLROOM DANCE",
+   "SOUL ESCAPE",
+   "QM KITCHEN & HOME",
+   "COLLEGE POINT BLVD",
+   "PROSPECT HALL",
+   "ENTRANCE",
+   "ONE",
+   "HOME INC",
+   "718-888-8960"
+  ],
+  "clues": "Queens Ballroom Dance and Chinese-language kitchen/stone suppliers with a College Point Blvd address in an industrial strip, elevated highway to the west: Flushing/College Point industrial area.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.04,
+   "Queens": 0.92,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Flushing / College Point industrial",
+  "lat": 40.769,
+  "lon": -73.842,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3426",
+  "text": [],
+  "clues": "Suburban attached two-storey houses, wide streets, overhead wires; general Staten Island look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.27,
+   "Bronx": 0.1,
+   "Staten Island": 0.5
+  },
+  "neighborhood": "Mid-Island",
+  "lat": 40.59,
+  "lon": -74.13,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3427",
+  "text": [],
+  "clues": "Six-storey brick apartment houses, school field with buses, park with tennis courts; generic outer-borough look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.27,
+   "Queens": 0.35,
+   "Bronx": 0.28,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Rego Park / Forest Hills",
+  "lat": 40.725,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3428",
+  "text": [
+   "MOTT HAVEN"
+  ],
+  "clues": "Street banner reading MOTT HAVEN on a lamppost among prewar walk-ups and brick rowhouses.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.04,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.91,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Mott Haven",
+  "lat": 40.811,
+  "lon": -73.92,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3429",
+  "text": [],
+  "clues": "Wooded fenced embankment along a two-way street with bike lane, low brick rowhouses opposite; Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.5,
+   "Queens": 0.27,
+   "Bronx": 0.17,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Kensington / Windsor Terrace",
+  "lat": 40.65,
+  "lon": -73.985,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3430",
+  "text": [],
+  "clues": "Detached frame houses and brick two-families with decorative fences; southern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.06,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "South Ozone Park",
+  "lat": 40.675,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3431",
+  "text": [],
+  "clues": "Brownstone block with a Romanesque church with rose window and a tall glass tower beyond; looks like Fort Greene / Clinton Hill near Downtown Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.6,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Fort Greene",
+  "lat": 40.689,
+  "lon": -73.973,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3432",
+  "text": [],
+  "clues": "Detached brick single-family homes with lawns and garages on a hilly street; northeast Queens suburban look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Bayside / Douglaston",
+  "lat": 40.755,
+  "lon": -73.755,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3433",
+  "text": [],
+  "clues": "Brick NYCHA-style towers with playground and fenced lawns; no text.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.32,
+   "Queens": 0.13,
+   "Bronx": 0.27,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "unknown NYCHA development",
+  "lat": 40.68,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3434",
+  "text": [],
+  "clues": "Detached frame houses with hedges, wide quiet streets, apartment block by a field; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Marine Park / Midwood",
+  "lat": 40.61,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3435",
+  "text": [],
+  "clues": "Brownstone row facing prewar brick apartment buildings, street with painted bike lanes; Crown Heights / Flatbush look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.55,
+   "Queens": 0.05,
+   "Bronx": 0.14,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Prospect Lefferts Gardens",
+  "lat": 40.662,
+  "lon": -73.952,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3436",
+  "text": [],
+  "clues": "Low brick institutional building with synagogue-like entrance facing a tree-filled park; outer-borough residential.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.33,
+   "Queens": 0.4,
+   "Bronx": 0.2,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Kew Gardens Hills",
+  "lat": 40.725,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3437",
+  "text": [],
+  "clues": "Small detached frame houses with iron fences on a wire-strung street; southern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "South Ozone Park",
+  "lat": 40.672,
+  "lon": -73.81,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3438",
+  "text": [
+   "25"
+  ],
+  "clues": "Service road beside a stone-faced highway retaining wall, field and big-box store; no decisive text.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.27,
+   "Queens": 0.45,
+   "Bronx": 0.2,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "unknown, highway margin",
+  "lat": 40.73,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3439",
+  "text": [],
+  "clues": "Brick two-family houses with gated front yards and garden apartments; Bronx/Brooklyn look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.35,
+   "Queens": 0.2,
+   "Bronx": 0.42,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Williamsbridge",
+  "lat": 40.875,
+  "lon": -73.865,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3440",
+  "text": [
+   "Seagirt Blvd",
+   "NYPD"
+  ],
+  "clues": "Street sign Seagirt Blvd, tall brick apartment towers, elevated A-train viaduct to the west across open land: Far Rockaway.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.97,
+   "Bronx": 0.0,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Far Rockaway",
+  "lat": 40.597,
+  "lon": -73.76,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3441",
+  "text": [
+   "Deli",
+   "97"
+  ],
+  "clues": "Vinyl-sided two/three-family houses, corner deli, numbered street sign starting 97; Ozone Park/Woodhaven Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.68,
+  "lon": -73.84,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3442",
+  "text": [
+   "Lucky Convenience",
+   "JUICEWORX",
+   "212-234-7593",
+   "LAUNDRY BOX",
+   "DROP OFF WASH & FOLD / DRY CLEANING",
+   "Victor Vitale",
+   "DUNKIN"
+  ],
+  "clues": "Shop sign with a 212-234 phone number, wide avenue with bike lane, brownstones and prewar apartments: Harlem / Hamilton Heights.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.08,
+   "Queens": 0.02,
+   "Bronx": 0.09,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Harlem",
+  "lat": 40.818,
+  "lon": -73.942,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3443",
+  "text": [],
+  "clues": "Cream block wall with red stripes and planters of the Coney Island ballpark (Brooklyn Cyclones), big parking lot and Coney Island high-rises to the west.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.85,
+   "Queens": 0.1,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Coney Island",
+  "lat": 40.575,
+  "lon": -73.985,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3444",
+  "text": [
+   "DEAD END"
+  ],
+  "clues": "Detached suburban houses with lawns and wide quiet streets; South Shore Staten Island look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.25,
+   "Bronx": 0.05,
+   "Staten Island": 0.65
+  },
+  "neighborhood": "South Shore",
+  "lat": 40.54,
+  "lon": -74.17,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,396 @@
+[
+ {
+  "id": "t_3505",
+  "text": [],
+  "clues": "Two-way residential street with double yellow line, brick semi-detached and frame houses, Queens-style density.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.6,
+   "Bronx": 0.12,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.715,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3506",
+  "text": [
+   "ONLY",
+   "Parking"
+  ],
+  "clues": "Brutalist municipal parking garage beside a long concrete rail embankment (LIRR) with new high-rise towers; looks like downtown Jamaica along Archer Ave.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.1,
+   "Queens": 0.77,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Jamaica",
+  "lat": 40.702,
+  "lon": -73.799,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3507",
+  "text": [],
+  "clues": "Two-storey brick attached houses with awnings and dense overhead wiring; generic outer-borough look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.3,
+   "Bronx": 0.35,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Williamsbridge",
+  "lat": 40.878,
+  "lon": -73.861,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3508",
+  "text": [],
+  "clues": "Brick rowhouses with garages and mid-rise apartment blocks, typical of southern Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.3,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.605,
+  "lon": -73.995,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3509",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Detached wood-frame houses, wooden utility poles, suburban feel typical of Staten Island's North Shore.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.6
+  },
+  "neighborhood": "Westerleigh",
+  "lat": 40.62,
+  "lon": -74.13,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3510",
+  "text": [],
+  "clues": "NYCHA red-brick towers with lawns and fences, taller white towers to the north; public housing, borough unclear.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.3,
+   "Queens": 0.05,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.715,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3511",
+  "text": [
+   "Golden Flow",
+   "WHERE FLAVOR COMES TO EXPLODE",
+   "UPSTATE DAIRY FARMS INC",
+   "54 WALLWORTH STREET",
+   "BROOKLYN NY 11205",
+   "EXIT"
+  ],
+  "clues": "Elevated expressway through low brick Brooklyn neighbourhood with church steeple; looks like the BQE viaduct near Williamsburg/Greenpoint. Truck address is the company's, not the location.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.75,
+   "Queens": 0.18,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.714,
+  "lon": -73.947,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3512",
+  "text": [],
+  "clues": "Industrial buildings with rail tracks embedded in the street, apartment towers on a hill beyond; Bronx industrial look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.15,
+   "Queens": 0.15,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Port Morris",
+  "lat": 40.808,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3513",
+  "text": [],
+  "clues": "Pre-war six-storey apartment buildings with fire escapes, large parking garage and vacant lot; typical South/West Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.1,
+   "Queens": 0.05,
+   "Bronx": 0.7,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.84,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3514",
+  "text": [
+   "ORGANIC JUICE",
+   "ORGANIC VEGETABLES",
+   "JUICE",
+   "DIET",
+   "SMOOTHIES",
+   "SALAD"
+  ],
+  "clues": "Pre-war ornate apartment buildings, corner produce stand under sidewalk shed, LinkNYC kiosk; Upper Manhattan look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.75,
+   "Brooklyn": 0.08,
+   "Queens": 0.02,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Hamilton Heights",
+  "lat": 40.82,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3515",
+  "text": [
+   "PARKING SPACE",
+   "OPEN 24/7 - 347.456.6573",
+   "COMMERCIAL VEHICLES ONLY",
+   "PARKING"
+  ],
+  "clues": "Under an elevated expressway with green steel girders, railroad catenary poles to the east and new institutional buildings; looks like the Bruckner Expressway in Port Morris/Mott Haven.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.2,
+   "Queens": 0.15,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Port Morris",
+  "lat": 40.8075,
+  "lon": -73.92,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3516",
+  "text": [
+   "347-"
+  ],
+  "clues": "Mix of Victorian frame houses and pre-war brick walk-up apartment buildings on a tree-lined two-way street, typical of Kensington/Flatbush.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.15,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kensington",
+  "lat": 40.64,
+  "lon": -73.97,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3517",
+  "text": [],
+  "clues": "Hospital complex with pedestrian skybridges over the street, tall pre-war apartment buildings and a park to the south; resembles Columbia/NY-Presbyterian in Washington Heights.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.6,
+   "Brooklyn": 0.1,
+   "Queens": 0.05,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.84,
+  "lon": -73.942,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3518",
+  "text": [
+   "FedEx Office"
+  ],
+  "clues": "Midtown office plaza with steel and glass towers, public sculpture of mirrored discs; unmistakably Midtown Manhattan.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.96,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midtown East",
+  "lat": 40.755,
+  "lon": -73.974,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3519",
+  "text": [
+   "JLG LIFT",
+   "SUNBELT RENTALS"
+  ],
+  "clues": "Parkway below a stone retaining wall with Tudor-style apartment buildings above and a large concrete arch bridge overhead; northern Manhattan / Bronx river-edge highway.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.55,
+   "Brooklyn": 0.0,
+   "Queens": 0.05,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Inwood",
+  "lat": 40.864,
+  "lon": -73.928,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3520",
+  "text": [],
+  "clues": "Street bordering a flat lawn cemetery, small brick apartment buildings and detached houses; outer-borough suburban look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.5,
+   "Bronx": 0.15,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.75,
+  "lon": -73.8,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3521",
+  "text": [
+   "HOLY CROSS AFRICAN ORTHODOX CHURCH",
+   "119"
+  ],
+  "clues": "Church sign plus brownstones and pre-war tenements on a tree-lined side street; Harlem look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.75,
+   "Brooklyn": 0.2,
+   "Queens": 0.0,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Harlem",
+  "lat": 40.808,
+  "lon": -73.946,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3522",
+  "text": [],
+  "clues": "Divided multi-lane parkway lined with woods and overhead sign gantries; no readable signs.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.15,
+   "Queens": 0.45,
+   "Bronx": 0.2,
+   "Staten Island": 0.18
+  },
+  "neighborhood": "Alley Pond",
+  "lat": 40.74,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3523",
+  "text": [],
+  "clues": "Pre-war brick walk-ups with fire escapes beside white-brick postwar high-rises on a narrow one-way side street; Upper East Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.05,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.77,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3524",
+  "text": [],
+  "clues": "Tree-lined two-way street with bike lane, a mid-rise apartment block and wood-frame houses; outer-borough generic.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.35,
+   "Bronx": 0.3,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Far Rockaway",
+  "lat": 40.6,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

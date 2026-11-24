@@ -1,0 +1,385 @@
+[
+ {
+  "id": "t_3585",
+  "text": [],
+  "clues": "Brick semi-attached two-family houses with crenellated parapets, white fences, mid-rise co-op in distance; typical southern Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.25,
+   "Bronx": 0.12,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.605,
+  "lon": -73.995,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3586",
+  "text": [],
+  "clues": "Narrow wooded private road with wood fences and overhead wires; estate-like greenery as in Riverdale/Fieldston or Staten Island hills.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.13,
+   "Bronx": 0.45,
+   "Staten Island": 0.4
+  },
+  "neighborhood": "Fieldston",
+  "lat": 40.896,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3587",
+  "text": [],
+  "clues": "On an elevated bridge with ornamental cast-iron railing, red bus lane, view south to stone arches of High Bridge with Midtown skyline far behind; matches Washington Bridge over the Harlem River.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.4,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge / Washington Bridge",
+  "lat": 40.8462,
+  "lon": -73.9268,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3588",
+  "text": [
+   "JUICE BAR"
+  ],
+  "clues": "Pre-war walk-up tenements with fire escapes and brownstone facades on a one-way side street, high-rises in the distance; Manhattan downtown/midtown side street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.08,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Gramercy / East Village",
+  "lat": 40.735,
+  "lon": -73.985,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3589",
+  "text": [
+   "HUDSON COMMONS",
+   "where THE STREET meets THE COMMONS",
+   "PARK"
+  ],
+  "clues": "Hudson Commons office building (441 Ninth Ave at W 34th St) on the west side of the avenue; Hudson Yards towers nearby.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Hudson Yards / Hell's Kitchen",
+  "lat": 40.7533,
+  "lon": -73.9968,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3590",
+  "text": [],
+  "clues": "Narrow street of three-story brick and stone-faced two/three-family houses with iron fences and overhead wires; Bronx or central Brooklyn look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.38,
+   "Queens": 0.17,
+   "Bronx": 0.45,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsbridge",
+  "lat": 40.878,
+  "lon": -73.862,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3591",
+  "text": [],
+  "clues": "Detached suburban colonials and Tudors with lawns, winter; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.6,
+   "Bronx": 0.1,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Douglaston",
+  "lat": 40.76,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3592",
+  "text": [
+   "ONE WAY",
+   "STOP"
+  ],
+  "clues": "Detached frame houses with small lawns and overhead wires on low-density streets; Queens or Staten Island.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.07,
+   "Queens": 0.5,
+   "Bronx": 0.08,
+   "Staten Island": 0.35
+  },
+  "neighborhood": "Whitestone",
+  "lat": 40.785,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3593",
+  "text": [],
+  "clues": "Detached and newer rebuilt single-family houses with lawns on a tree-lined street; Queens or southern Brooklyn style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.45,
+   "Bronx": 0.05,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Whitestone",
+  "lat": 40.788,
+  "lon": -73.81,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3594",
+  "text": [],
+  "clues": "NYCHA red-brick high-rise towers with parking lot and garden; housing project anywhere in the Bronx, upper Manhattan or Brooklyn.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.33,
+   "Brooklyn": 0.27,
+   "Queens": 0.03,
+   "Bronx": 0.37,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Mott Haven",
+  "lat": 40.81,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3595",
+  "text": [],
+  "clues": "Expressway ramp through woods with a lone mid-rise apartment tower; could be Staten Island, the Bronx (Hutchinson/Pelham) or eastern Queens.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.05,
+   "Queens": 0.28,
+   "Bronx": 0.3,
+   "Staten Island": 0.35
+  },
+  "neighborhood": "Willowbrook",
+  "lat": 40.605,
+  "lon": -74.14,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3596",
+  "text": [
+   "BRUCKNER",
+   "Burlington"
+  ],
+  "clues": "Pylon sign for Bruckner (Commons) shopping center with Burlington, beside the Bruckner Expressway service road, NYCHA towers of Soundview/Castle Hill around.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.95,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Soundview / Castle Hill",
+  "lat": 40.8245,
+  "lon": -73.861,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3597",
+  "text": [
+   "SPEED LIMIT 25"
+  ],
+  "clues": "Wide avenue with red bus lanes, park on the south side, red-brick high-rise housing and a construction-netted building; Bronx/upper Manhattan look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.2,
+   "Queens": 0.05,
+   "Bronx": 0.45,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Tremont",
+  "lat": 40.845,
+  "lon": -73.895,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3598",
+  "text": [
+   "AUTO COLLISION Inc.",
+   "AUTOMOTIVE CENTER",
+   "718"
+  ],
+  "clues": "Auto body shops with 718 numbers next to six-story elevator apartment buildings and gabled brick row bungalows; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Midwood / Sheepshead Bay",
+  "lat": 40.608,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3599",
+  "text": [],
+  "clues": "Brick two-family semis with garages and a modern clad house; southern Brooklyn or Queens.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.38,
+   "Bronx": 0.07,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Dyker Heights",
+  "lat": 40.62,
+  "lon": -74.01,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3600",
+  "text": [],
+  "clues": "Large detached Tudor and colonial houses with deep lawns and driveways on curving tree-lined streets; eastern Queens (Jamaica Estates / Hollis Hills) look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.65,
+   "Bronx": 0.12,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Jamaica Estates",
+  "lat": 40.718,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3601",
+  "text": [
+   "4 SALE",
+   "SCHOOL XING"
+  ],
+  "clues": "Two-story attached brick rowhouses with white iron fences and detached brick houses, dense overhead wires; Bronx (Soundview) or eastern Brooklyn look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.38,
+   "Queens": 0.15,
+   "Bronx": 0.45,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Soundview",
+  "lat": 40.825,
+  "lon": -73.865,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3602",
+  "text": [],
+  "clues": "Gabled brick attached houses opposite six-story brick elevator apartment buildings, bike lane; Brooklyn (Kensington/Midwood) or Queens.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.35,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Kensington",
+  "lat": 40.64,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3603",
+  "text": [
+   "153 St"
+  ],
+  "clues": "Green street sign '153 St' (no E/W prefix, so Queens numbering) at a corner of two-story brick attached rowhouses with patterned brick walls; northern Flushing / Murray Hill area.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.92,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Flushing / Murray Hill",
+  "lat": 40.77,
+  "lon": -73.813,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3604",
+  "text": [],
+  "clues": "Pre-war limestone and brick apartment buildings on a tree-lined side street with a LinkNYC kiosk at the avenue corner; Upper West Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.05,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.795,
+  "lon": -73.972,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,386 @@
+[
+ {
+  "id": "t_2705",
+  "text": [],
+  "clues": "Low-rise brick garden apartments, detached houses and a ballfield park; suburban outer-borough feel, no legible text.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.2,
+   "Queens": 0.33,
+   "Bronx": 0.1,
+   "Staten Island": 0.35
+  },
+  "neighborhood": "South Beach",
+  "lat": 40.585,
+  "lon": -74.075,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2706",
+  "text": [
+   "PHYSICAL THERAPY",
+   "MEDICAL CENTER",
+   "DENTAL OFFICE"
+  ],
+  "clues": "Six-storey prewar brick elevator apartments with fire escapes on a two-way avenue with storefront medical offices; typical of Queens (Forest Hills/Rego Park/Kew Gardens) or Brooklyn.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.3,
+   "Queens": 0.45,
+   "Bronx": 0.18,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.726,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2707",
+  "text": [],
+  "clues": "Wide avenue lined with large red-brick tower-in-the-park complexes and a city bus; dense high-rise towers in the distance to the south.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.25,
+   "Queens": 0.05,
+   "Bronx": 0.33,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.716,
+  "lon": -73.982,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2708",
+  "text": [
+   "MOUNT HOPE"
+  ],
+  "clues": "Green awning appears to read Mount Hope; dense mix of old rowhouses, walk-ups, new mid-rises and a public school typical of the West Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.12,
+   "Queens": 0.03,
+   "Bronx": 0.75,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Mount Hope",
+  "lat": 40.848,
+  "lon": -73.905,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2709",
+  "text": [],
+  "clues": "Cobblestone street with old brick rowhouses, new condos and fenced lots, Manhattan-style towers far off; typical of Vinegar Hill / DUMBO waterfront Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.75,
+   "Queens": 0.08,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Vinegar Hill",
+  "lat": 40.703,
+  "lon": -73.982,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2710",
+  "text": [],
+  "clues": "Wrought-iron fenced cemetery or estate grounds to the north, a large fenced rail yard to the south; outer-borough industrial edge, no legible text.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.25,
+   "Queens": 0.3,
+   "Bronx": 0.33,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Westchester Square",
+  "lat": 40.839,
+  "lon": -73.842,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2711",
+  "text": [
+   "SAL & SON AUTO BODY INC.",
+   "(718) 845-8546",
+   "LICENSED APPRAISALS - EXPERT COLOR MATCHING - STATE OF THE ART FACTORY SPRAY BOOTH",
+   "INSURANCE COMPANY APPROVED",
+   "NO PARKING"
+  ],
+  "clues": "Auto body shop with a 718-845 phone exchange, which serves Ozone Park / Howard Beach, Queens; low attached frame and brick houses fit South Ozone Park.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.85,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.678,
+  "lon": -73.838,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2712",
+  "text": [],
+  "clues": "Brick walk-up tenements with fire escapes and newer two-storey row houses with stoops on a tree-lined street; Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.55,
+   "Queens": 0.12,
+   "Bronx": 0.26,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.695,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2713",
+  "text": [
+   "DaVita Kidney Care"
+  ],
+  "clues": "Boulevard with planted median under an elevated green steel expressway on concrete piers, prewar apartment blocks; looks like the Bruckner Expressway over Bruckner Blvd in the South Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.25,
+   "Queens": 0.12,
+   "Bronx": 0.56,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Longwood",
+  "lat": 40.816,
+  "lon": -73.897,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2714",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Rows of attached two-family frame houses with front porches under plane trees plus yellow-brick apartments; classic Woodhaven / Richmond Hill style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Woodhaven",
+  "lat": 40.692,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2715",
+  "text": [],
+  "clues": "Hilly street with newer attached three-storey townhouses with garages and an ivy-covered fence; could be Throgs Neck / Edgewater Bronx or Staten Island, no legible text.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.15,
+   "Queens": 0.23,
+   "Bronx": 0.35,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Throgs Neck",
+  "lat": 40.82,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2716",
+  "text": [
+   "RUBICON"
+  ],
+  "clues": "Leafy street of detached ranches and large new detached houses on lawns; suburban eastern Queens or Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.5,
+   "Bronx": 0.05,
+   "Staten Island": 0.35
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.738,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2717",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Wide street with bike lane, modern brick condos and attached brick rowhouses with driveways, a park at the end; outer-borough newer infill.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.5,
+   "Queens": 0.35,
+   "Bronx": 0.08,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Sheepshead Bay",
+  "lat": 40.59,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2718",
+  "text": [],
+  "clues": "Semi-attached two-family brick-and-siding houses with garages under them and driveways; typical Staten Island or southeast Queens development style.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.35,
+   "Bronx": 0.08,
+   "Staten Island": 0.45
+  },
+  "neighborhood": "New Springville",
+  "lat": 40.59,
+  "lon": -74.16,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2719",
+  "text": [],
+  "clues": "Tree-lined street of detached Tudor and brick houses with lawns; upscale outer-borough detached-house district.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.5,
+   "Bronx": 0.2,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Jamaica Estates",
+  "lat": 40.716,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2720",
+  "text": [],
+  "clues": "Brick and brownstone Greek Revival rowhouses with high stoops, painted bike lane and cast-iron lampposts; classic Cobble Hill / Boerum Hill / Brooklyn Heights.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.82,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Cobble Hill",
+  "lat": 40.687,
+  "lon": -73.996,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2721",
+  "text": [],
+  "clues": "Narrow tree-lined side street of ornate prewar limestone and brownstone apartment buildings and rowhouses; classic Upper West Side / Hamilton Heights.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.12,
+   "Queens": 0.02,
+   "Bronx": 0.05,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.793,
+  "lon": -73.97,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2722",
+  "text": [],
+  "clues": "Midtown high-rises, planted traffic island beside a sunken tunnel-approach roadway with guard rails; looks like the Queens-Midtown Tunnel approach in Murray Hill.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.05,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Murray Hill",
+  "lat": 40.747,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2723",
+  "text": [
+   "54-01 METROPOLITAN AVENUE"
+  ],
+  "clues": "Building plaque reads a hyphenated Queens address on Metropolitan Avenue (54-01), which falls in the Ridgewood/Maspeth stretch near the Brooklyn line.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.86,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Ridgewood",
+  "lat": 40.713,
+  "lon": -73.917,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2724",
+  "text": [
+   "KEL-TECH"
+  ],
+  "clues": "Brick and brownstone walk-ups with fire escapes next to a big construction site and a new mid-rise; Bed-Stuy / Crown Heights or Harlem feel.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.5,
+   "Queens": 0.03,
+   "Bronx": 0.16,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.687,
+  "lon": -73.943,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

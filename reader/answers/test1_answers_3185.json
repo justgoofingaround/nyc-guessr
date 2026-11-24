@@ -1,0 +1,409 @@
+[
+ {
+  "id": "t_3185",
+  "text": [],
+  "clues": "Detached brick and siding houses with fenced yards, wide residential street with double yellow line; looks like southeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Springfield Gardens",
+  "lat": 40.67,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3186",
+  "text": [
+   "Diamond Braces",
+   "FREE 3-D INVISALIGN SCAN",
+   "2194",
+   "SOUTH BRONX ORTHODONTICS, PLLC",
+   "INVISALIGN",
+   "ALL TYPES OF BRACES",
+   "CLEAR ALIGNERS",
+   "FOR KIDS & ADULTS",
+   "929-388-4488",
+   "DiamondBraces.com",
+   "WALK INS WELCOME",
+   "COMPLIMENTARY CONSULTATION",
+   "ALL INSURANCE ACCEPTED",
+   "DELI GROCERY",
+   "ATM",
+   "PANDA",
+   "PELHAM PARKWAY"
+  ],
+  "clues": "Station plaque reads Pelham Parkway next to an elevated line station; Bronx orthodontics at no. 2194, i.e. White Plains Rd at Pelham Pkwy (2/5 line).",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.93,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Pelham Parkway / Bronxdale",
+  "lat": 40.8574,
+  "lon": -73.8673,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3187",
+  "text": [],
+  "clues": "Detached Tudor/colonial single-family houses with lawns and driveways; typical of northeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.7,
+   "Bronx": 0.08,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Bellerose",
+  "lat": 40.73,
+  "lon": -73.73,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3188",
+  "text": [],
+  "clues": "Divided tree-lined avenue with cobble median, park with fenced paths on the west, apartment buildings up a slope to the east; resembles upper Manhattan park drives.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.5,
+   "Brooklyn": 0.15,
+   "Queens": 0.05,
+   "Bronx": 0.28,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.84,
+  "lon": -73.944,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3189",
+  "text": [],
+  "clues": "Attached brick two-family rowhouses with balconies and front gates, yellow cab; typical of southeast Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.65,
+   "Queens": 0.27,
+   "Bronx": 0.06,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Canarsie",
+  "lat": 40.638,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3190",
+  "text": [],
+  "clues": "Street running under an old steel elevated line with six-storey brick apartment blocks and graffiti fences; looks like the Bronx (Jerome Ave / White Plains Rd lines).",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.25,
+   "Queens": 0.12,
+   "Bronx": 0.55,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Jerome Avenue corridor",
+  "lat": 40.855,
+  "lon": -73.908,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3191",
+  "text": [
+   "Kings Hwy",
+   "Bedford"
+  ],
+  "clues": "Street sign Kings Hwy at a wide boulevard with a red bus lane and art-deco apartment blocks; cross street sign reads Bedford, i.e. Kings Hwy & Bedford Ave in Midwood.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.95,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.6085,
+  "lon": -73.9535,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3192",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Two-family frame houses with shared driveways to rear garages, London plane trees; typical of southwest Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Dyker Heights",
+  "lat": 40.619,
+  "lon": -74.011,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3193",
+  "text": [
+   "CHELSEA PIERS",
+   "New Age Coach Inc"
+  ],
+  "clues": "Chelsea Piers building on the west side of the divided West Side Highway, Hudson Yards towers to the north.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.005,
+   "Queens": 0.005,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Chelsea",
+  "lat": 40.7465,
+  "lon": -74.008,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3194",
+  "text": [
+   "New York City Bus",
+   "5858"
+  ],
+  "clues": "Hilly street with articulated MTA buses, old frame houses on a slope and tall brown twin towers to the west; looks like the west Bronx near the Harlem River.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.03,
+   "Queens": 0.04,
+   "Bronx": 0.75,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Morris Heights / University Heights",
+  "lat": 40.853,
+  "lon": -73.911,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3195",
+  "text": [
+   "BondVet",
+   "Walk-In & Urgent Care for Pets",
+   "bondvet.com",
+   "ONE WAY"
+  ],
+  "clues": "Bond Vet clinic in new mid-rise condo blocks, vintage red fire-alarm post, low industrial brick building; looks like Williamsburg/Greenpoint.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.72,
+   "Queens": 0.1,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.718,
+  "lon": -73.952,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3196",
+  "text": [],
+  "clues": "Large detached and mansion-style houses on flat leafy streets with plane trees; could be southern Brooklyn or eastern Queens.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.4,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Manhattan Beach",
+  "lat": 40.579,
+  "lon": -73.942,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3197",
+  "text": [
+   "MAXTECH",
+   "STAGG ST",
+   "STOP"
+  ],
+  "clues": "Address sign on a graffiti-covered industrial shed appears to read Stagg St; low warehouses and murals typical of East Williamsburg industrial zone.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.85,
+   "Queens": 0.12,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.7105,
+  "lon": -73.933,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3198",
+  "text": [
+   "TEXAS"
+  ],
+  "clues": "Brick NYCHA towers along a wide milled street, Texas Chicken sign and older commercial corner; generic upper Manhattan / Bronx / Brooklyn housing-project look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.4,
+   "Brooklyn": 0.3,
+   "Queens": 0.02,
+   "Bronx": 0.28,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.796,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3199",
+  "text": [],
+  "clues": "Wide grassy mall with plane trees and benches beside a service road, three-storey brick walk-ups with fire escapes; typical of southern Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.65,
+   "Queens": 0.2,
+   "Bronx": 0.12,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Bensonhurst / Gravesend",
+  "lat": 40.596,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3200",
+  "text": [
+   "Mobil"
+  ],
+  "clues": "Multi-lane north-south expressway with parallel service road, Mobil station and scrubby wetland woods; looks like the West Shore Expressway on Staten Island.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.15,
+   "Bronx": 0.07,
+   "Staten Island": 0.7
+  },
+  "neighborhood": "Bloomfield / Travis",
+  "lat": 40.585,
+  "lon": -74.19,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3201",
+  "text": [],
+  "clues": "Brick and vinyl-sided rowhouses with stoops and iron fences on a leafy one-way street; typical of north/central Brooklyn (Bed-Stuy / Bushwick).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.75,
+   "Queens": 0.12,
+   "Bronx": 0.08,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.687,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3202",
+  "text": [],
+  "clues": "Mix of new infill townhouses, a converted brick church and older brick two-family rows with awnings; resembles the Bronx or East New York.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.3,
+   "Queens": 0.15,
+   "Bronx": 0.5,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Soundview",
+  "lat": 40.825,
+  "lon": -73.87,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3203",
+  "text": [
+   "Van Wyck Expwy",
+   "678",
+   "JFK Airport",
+   "LaGuardia Airport"
+  ],
+  "clues": "Elevated expressway with guide signs for Van Wyck Expwy / JFK Airport and LaGuardia Airport, Flushing high-rises to the east; Whitestone/Van Wyck near Flushing Meadows.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.95,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Willets Point / Flushing",
+  "lat": 40.76,
+  "lon": -73.838,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3204",
+  "text": [],
+  "clues": "Waterfront park parking lot with bike path, suspension bridge (Throgs Neck) to the northwest over the water; Little Bay Park by Fort Totten.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.82,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bayside / Fort Totten",
+  "lat": 40.7875,
+  "lon": -73.788,
+  "basis": "landmark",
+  "confidence": "medium"
+ }
+]

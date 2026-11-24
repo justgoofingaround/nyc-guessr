@@ -1,0 +1,390 @@
+[
+ {
+  "id": "t_2105",
+  "text": [],
+  "clues": "Attached two-storey brick rowhouses with rear driveways and awnings, wide concrete alley; typical of Canarsie/southeast Brooklyn or eastern Queens.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.35,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Canarsie",
+  "lat": 40.638,
+  "lon": -73.901,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2106",
+  "text": [],
+  "clues": "Wide avenue with detached frame and brick houses, one-storey brick institutional building, apartment towers in distance; southern Brooklyn feel.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.3,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Flatlands",
+  "lat": 40.623,
+  "lon": -73.935,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2107",
+  "text": [],
+  "clues": "Hilly streets with shingle-clad houses and brick apartments; Bronx/north Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.4,
+   "Bronx": 0.35,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Whitestone",
+  "lat": 40.785,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2108",
+  "text": [],
+  "clues": "Wooden utility poles, large frame houses and small brick garden apartments on a wide two-lane road; Staten Island look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.2,
+   "Bronx": 0.1,
+   "Staten Island": 0.65
+  },
+  "neighborhood": "Dongan Hills",
+  "lat": 40.59,
+  "lon": -74.095,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2109",
+  "text": [],
+  "clues": "Six-storey brick co-op buildings next to detached houses, mid-rise towers in distance; central Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.6,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Flushing / Kew Gardens Hills",
+  "lat": 40.745,
+  "lon": -73.825,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2110",
+  "text": [],
+  "clues": "Brick Cape Cod and colonial detached houses, leafy streets; eastern Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.7,
+   "Bronx": 0.05,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Bellerose / Glen Oaks",
+  "lat": 40.735,
+  "lon": -73.73,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2111",
+  "text": [
+   "Walgreens",
+   "ONE WAY",
+   "bp",
+   "SIGNZ",
+   "& Associates"
+  ],
+  "clues": "Walgreens and BP station on a wide avenue with attached brick rowhouses on side streets; chain stores not location-specific.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.4,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Marine Park",
+  "lat": 40.61,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2112",
+  "text": [],
+  "clues": "Mix of frame and brick semi-detached houses at an odd-angle intersection; western Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.725,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2113",
+  "text": [],
+  "clues": "Detached frame houses with gambrel roofs and white picket fences; southeast Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.7,
+   "Bronx": 0.05,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.71,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2114",
+  "text": [
+   "Manna's Restaurant",
+   "Soul Food & Salad Bar",
+   "Soul Food",
+   "320"
+  ],
+  "clues": "Manna's soul food restaurant (Harlem chain) under pre-war apartment buildings, glass towers in the distance; Harlem.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.05,
+   "Queens": 0.0,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Harlem",
+  "lat": 40.811,
+  "lon": -73.952,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2115",
+  "text": [],
+  "clues": "Tudor-style and six-storey brick apartment buildings with a stone church; Jackson Heights / north Bronx style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.2,
+   "Queens": 0.45,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Jackson Heights",
+  "lat": 40.75,
+  "lon": -73.885,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2116",
+  "text": [],
+  "clues": "Newer vinyl-sided semi-detached houses, curbside mailboxes, wooden poles, wide quiet streets; Staten Island look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.2,
+   "Bronx": 0.05,
+   "Staten Island": 0.7
+  },
+  "neighborhood": "Great Kills",
+  "lat": 40.555,
+  "lon": -74.15,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2117",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Vinyl-sided frame and brick two-family houses, industrial buildings nearby; western Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Woodside / Maspeth",
+  "lat": 40.735,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2118",
+  "text": [],
+  "clues": "Brick semi-detached houses with high stoops and red awnings, new three-storey condo; Bensonhurst/Gravesend style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.65,
+   "Queens": 0.25,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.605,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2119",
+  "text": [],
+  "clues": "West Street / West Side Highway with Hudson River Park to the west and One World Trade Center straight south down the avenue; modern luxury condos on the east side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "West Village / Tribeca waterfront",
+  "lat": 40.733,
+  "lon": -74.01,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2120",
+  "text": [
+   "NO STANDING"
+  ],
+  "clues": "Six-storey pre-war brick apartment buildings and a modern public school; Bronx or upper Manhattan style.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.15,
+   "Queens": 0.2,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.835,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2121",
+  "text": [
+   "ישיבה תפארת שמואל אלכסנדר",
+   "Science Hall"
+  ],
+  "clues": "Hebrew yeshiva signage (Yeshiva Tiferes Shmuel Alexander, an Alexander Hasidic institution) next to a large brick school building; Orthodox Jewish Borough Park.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.9,
+   "Queens": 0.05,
+   "Bronx": 0.01,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Borough Park",
+  "lat": 40.631,
+  "lon": -73.993,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2122",
+  "text": [
+   "Superior Deli",
+   "Fresh Cut Flowers",
+   "Fresh Flowers",
+   "646-806-2644",
+   "347-337-1909",
+   "Hair Salon"
+  ],
+  "clues": "Corner deli with flower stand (347/646 numbers), brick church, school beside a park and one-storey commercial strip on a wide avenue; Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.55,
+   "Queens": 0.3,
+   "Bronx": 0.1,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Kensington",
+  "lat": 40.64,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2123",
+  "text": [
+   "Pyramid",
+   "319 East 24th Street"
+  ],
+  "clues": "Scaffolding banner gives the address 319 East 24th Street; pedestrian plaza amid 1960s brick towers near the Bellevue/NYU hospital area.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kips Bay",
+  "lat": 40.738,
+  "lon": -73.979,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2124",
+  "text": [],
+  "clues": "Rows of brownstones on a wide two-way street with a church tower and a modern brick institutional building; Bed-Stuy or Harlem style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.4,
+   "Brooklyn": 0.5,
+   "Queens": 0.02,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.685,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

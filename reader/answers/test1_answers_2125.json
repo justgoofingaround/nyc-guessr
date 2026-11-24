@@ -1,0 +1,401 @@
+[
+ {
+  "id": "t_2125",
+  "text": [
+   "Snap-on"
+  ],
+  "clues": "Huge steel truss elevated viaduct (Culver/F-G viaduct over the Gowanus) next to oil tank, industrial lots and Brooklyn rowhouses.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.8,
+   "Queens": 0.1,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Gowanus",
+  "lat": 40.6735,
+  "lon": -73.993,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2126",
+  "text": [
+   "BOAR'S HEAD BRAND",
+   "PROVISIONS",
+   "PHARMACY",
+   "FARMACIA",
+   "WE BUY HOMES"
+  ],
+  "clues": "Art-deco and pre-war brick apartment blocks, Farmacia signage, wooded lot behind graffiti fence; typical West/Central Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.08,
+   "Queens": 0.07,
+   "Bronx": 0.68,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Highbridge / Concourse",
+  "lat": 40.838,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2127",
+  "text": [],
+  "clues": "Detached frame and brick Tudor-gable houses with overhead wires, Ozone Park / Richmond Hill feel.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.7,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.68,
+  "lon": -73.84,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2128",
+  "text": [],
+  "clues": "Bayfront road with blue sea wall and Jamaica Bay to the north, beach houses to the south, bridge in the distance: Beach Channel Drive, Rockaway peninsula.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.83,
+   "Bronx": 0.02,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Rockaway Park / Belle Harbor",
+  "lat": 40.583,
+  "lon": -73.84,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2129",
+  "text": [
+   "BLUE MOON"
+  ],
+  "clues": "Brick rowhouses and walk-ups with Chinese realtor sign; looks like Sunset Park.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.72,
+   "Queens": 0.12,
+   "Bronx": 0.04,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Sunset Park",
+  "lat": 40.64,
+  "lon": -74.005,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2130",
+  "text": [],
+  "clues": "Public school building with murals on a tree-lined street of walk-ups; generic dense-borough look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.38,
+   "Brooklyn": 0.3,
+   "Queens": 0.12,
+   "Bronx": 0.17,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.795,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2131",
+  "text": [],
+  "clues": "Rows of brick attached Tudor-gable houses with low walls, Marine Park / Middle Village style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.42,
+   "Bronx": 0.05,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Marine Park",
+  "lat": 40.61,
+  "lon": -73.925,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2132",
+  "text": [
+   "JJ Rosario Beauty Salon",
+   "FRENCHY COFFEE NYC",
+   "Shell"
+  ],
+  "clues": "Walk-up tenements with Hispanic beauty salon and Frenchy Coffee, a Shell station across the avenue; East Harlem.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.07,
+   "Queens": 0.03,
+   "Bronx": 0.09,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.789,
+  "lon": -73.946,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2133",
+  "text": [
+   "MAERSK"
+  ],
+  "clues": "Attached townhouses near wooded slope, big brick tower complex and highway truck to the south; Bronx feel near Co-op City / I-95.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.12,
+   "Queens": 0.08,
+   "Bronx": 0.55,
+   "Staten Island": 0.22
+  },
+  "neighborhood": "Baychester",
+  "lat": 40.87,
+  "lon": -73.835,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2134",
+  "text": [
+   "Catholic Charities Neighborhood Services, Inc",
+   "Home Delivered Meals",
+   "718-806-1080",
+   "OFFICIAL EMISSIONS INSPECTION STATION",
+   "REGISTERED MOTOR VEHICLE REPAIR SHOP"
+  ],
+  "clues": "Auto repair shops along a rail embankment with construction cranes; Catholic Charities Brooklyn/Queens van.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.3,
+   "Queens": 0.42,
+   "Bronx": 0.22,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Woodside",
+  "lat": 40.745,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2135",
+  "text": [],
+  "clues": "Newer detached and semi-detached houses with garages and driveways, wide streets: Staten Island style.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.15,
+   "Bronx": 0.05,
+   "Staten Island": 0.68
+  },
+  "neighborhood": "New Springville",
+  "lat": 40.59,
+  "lon": -74.16,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2136",
+  "text": [],
+  "clues": "Brick semi-detached two-family houses with dormers and tree-lined street; Astoria / Bay Ridge style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.52,
+   "Bronx": 0.06,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2137",
+  "text": [
+   "CHASE",
+   "Google",
+   "PARK 24 HRS"
+  ],
+  "clues": "Chase branch and Google signage in the 111 Eighth Ave building on the west side of the avenue looking north: Eighth Ave around W 14th-15th St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Chelsea / Meatpacking",
+  "lat": 40.7405,
+  "lon": -74.0025,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2138",
+  "text": [
+   "W 29 St",
+   "NYPD",
+   "Courtesy Professionalism Respect",
+   "A. Duie PYLE",
+   "Jesus"
+  ],
+  "clues": "W 29 St street sign at a Midtown avenue with high-rises, looking north toward Midtown.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "NoMad / Chelsea",
+  "lat": 40.7468,
+  "lon": -73.991,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2139",
+  "text": [],
+  "clues": "Pre-war brownstone-coloured apartment blocks on an avenue with park greenery to the south; Morningside / Manhattan Valley look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.7,
+   "Brooklyn": 0.12,
+   "Queens": 0.03,
+   "Bronx": 0.14,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Morningside Heights / Harlem",
+  "lat": 40.805,
+  "lon": -73.958,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2140",
+  "text": [
+   "108 St",
+   "68 Av"
+  ],
+  "clues": "Street sign 108 St with a Forest Hills-style six-storey co-op and garden apartments on a wide avenue.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.96,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Forest Hills",
+  "lat": 40.7275,
+  "lon": -73.849,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2141",
+  "text": [],
+  "clues": "Classical gatehouse with NYC Parks sign on Richmond Terrace, Kill Van Kull with Bayonne across to the north: Sailors' Snug Harbor.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.97
+  },
+  "neighborhood": "Snug Harbor / Livingston",
+  "lat": 40.6455,
+  "lon": -74.101,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2142",
+  "text": [
+   "EXIT 1D"
+  ],
+  "clues": "Parkway ramp in wooded parkland with an EXIT 1D sign; low exit number suggests the start of a parkway (Hutchinson River / Bronx parkways or Queens).",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.12,
+   "Queens": 0.38,
+   "Bronx": 0.42,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Pelham Bay Park",
+  "lat": 40.845,
+  "lon": -73.83,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2143",
+  "text": [
+   "GREGORIO LUPERON H.S."
+  ],
+  "clues": "Gregorio Luperon High School building with pre-war apartment blocks around a cobbled plaza: Washington Heights, W 165th St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.8388,
+  "lon": -73.9375,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2144",
+  "text": [],
+  "clues": "Parkway ramp through flat greenery with a cluster of brick high-rise towers to the north-east (Co-op City or Starrett City type).",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.35,
+   "Queens": 0.17,
+   "Bronx": 0.44,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Co-op City / Baychester",
+  "lat": 40.868,
+  "lon": -73.833,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

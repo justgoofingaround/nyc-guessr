@@ -1,0 +1,383 @@
+[
+ {
+  "id": "t_2985",
+  "text": [
+   "ROOFING",
+   "CONCRETE",
+   "DEJANA",
+   "NEW YORK"
+  ],
+  "clues": "Pre-war ornate tenements on a tree-lined street ending at a park, small church building; upper Manhattan / west Bronx look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.5,
+   "Brooklyn": 0.1,
+   "Queens": 0.05,
+   "Bronx": 0.35,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.848,
+  "lon": -73.937,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2986",
+  "text": [],
+  "clues": "Victorian frame houses mixed with a new mid-rise condo next to a playground; Flatbush-style street.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.7,
+   "Queens": 0.15,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.64,
+  "lon": -73.962,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2987",
+  "text": [],
+  "clues": "Attached brick houses with garages below plus six-storey brick apartment blocks; Rego Park / Forest Hills look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.726,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2988",
+  "text": [],
+  "clues": "Frame two-family houses and brick rowhouses under dense overhead wires, small veterans' post with POW/MIA emblem.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.45,
+   "Bronx": 0.3,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2989",
+  "text": [],
+  "clues": "Three-storey brick condo blocks with balconies and garages, yellow curbs; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.596,
+  "lon": -73.97,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2990",
+  "text": [],
+  "clues": "Mediterranean-style brick rowhouses, four-storey walk-ups and frame houses at a signalised corner; Bensonhurst / Gravesend look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.2,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.602,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2991",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Brick rowhouses with garages, new condo infill and walk-ups on a wide two-way street; southern Brooklyn / western Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.35,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.605,
+  "lon": -73.998,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2992",
+  "text": [
+   "AUTO PARTS",
+   "FedEx"
+  ],
+  "clues": "Detached frame houses with yards, low commercial strip with auto parts store, overhead wires; Staten Island North Shore look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.25,
+   "Bronx": 0.1,
+   "Staten Island": 0.6
+  },
+  "neighborhood": "Port Richmond",
+  "lat": 40.633,
+  "lon": -74.135,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2993",
+  "text": [],
+  "clues": "Six-storey pre-war brick apartment blocks on a hilly street with a wooded slope; Kingsbridge / Riverdale or Inwood look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.0,
+   "Queens": 0.05,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kingsbridge",
+  "lat": 40.88,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2994",
+  "text": [],
+  "clues": "Stepped white terraced mid-rise, new hospital-like towers and a fenced USPS vehicle lot next to a low brick school building; institutional area.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.3,
+   "Queens": 0.2,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morrisania",
+  "lat": 40.83,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2995",
+  "text": [
+   "Elmira Av",
+   "St. Johns Child Care"
+  ],
+  "clues": "Street sign reading Elmira Av at a commercial road lined with brick bungalows; Elmira Ave is in St. Albans / Hollis, southeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.9,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "St. Albans",
+  "lat": 40.7,
+  "lon": -73.762,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2996",
+  "text": [
+   "Kings Hwy",
+   "Ocean Pkwy"
+  ],
+  "clues": "Street signs Kings Hwy and Ocean Pkwy at the intersection, with the parkway's malls and pre-war apartment blocks.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.97,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Gravesend / Midwood",
+  "lat": 40.6055,
+  "lon": -73.968,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2997",
+  "text": [
+   "BUS ONLY"
+  ],
+  "clues": "Moorish red-and-cream synagogue with a NY historic marker plaque beside an avenue with red bus lane, elegant pre-war apartments; looks like Park East Synagogue, Upper East Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.05,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.767,
+  "lon": -73.963,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2998",
+  "text": [
+   "WE MAKE FRIENDS",
+   "NEW"
+  ],
+  "clues": "Auto body shops opposite a fenced open rail/highway cut, six-storey brick apartments and a city bus; Bronx-style industrial edge.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.3,
+   "Queens": 0.2,
+   "Bronx": 0.45,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "West Farms",
+  "lat": 40.84,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2999",
+  "text": [],
+  "clues": "Seven-storey brick apartment blocks on raised bases, frame houses and a tall residential tower to the north.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.25,
+   "Queens": 0.3,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kingsbridge",
+  "lat": 40.875,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3000",
+  "text": [],
+  "clues": "Park ballfields with a wooded slope to the west, Central-Park-style lamppost and a stone arcade pavilion, high-rise to the south; Morningside / Central Park north look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.75,
+   "Brooklyn": 0.1,
+   "Queens": 0.05,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morningside Heights",
+  "lat": 40.806,
+  "lon": -73.9585,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3001",
+  "text": [],
+  "clues": "Detached and semi-detached brick and Tudor houses with lawns on a quiet street; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3002",
+  "text": [],
+  "clues": "Old frame houses on raised lots, gently hilly street with overhead wires.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.35,
+   "Bronx": 0.1,
+   "Staten Island": 0.4
+  },
+  "neighborhood": "West Brighton",
+  "lat": 40.63,
+  "lon": -74.11,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3003",
+  "text": [],
+  "clues": "Brick and stucco two-family houses with balustraded stoops and wide tree-lined street; southern Brooklyn (Dyker Heights / Marine Park) look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.65,
+   "Queens": 0.3,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Dyker Heights",
+  "lat": 40.62,
+  "lon": -74.01,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3004",
+  "text": [],
+  "clues": "Large custom brick mansions with balustrades and lawns on a curving hilly street; Whitestone / Beechhurst or Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Beechhurst",
+  "lat": 40.788,
+  "lon": -73.8,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

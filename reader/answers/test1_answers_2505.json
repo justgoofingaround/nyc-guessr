@@ -1,0 +1,424 @@
+[
+ {
+  "id": "t_2505",
+  "text": [],
+  "clues": "Street running under a concrete highway overpass with walled embankments; attached brick/frame rowhouses and a brick apartment complex; generic outer-borough look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.3,
+   "Queens": 0.22,
+   "Bronx": 0.4,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Soundview",
+  "lat": 40.825,
+  "lon": -73.87,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2506",
+  "text": [
+   "Harlem Congregations for Community Improvement Inc.",
+   "256"
+  ],
+  "clues": "Building signed Harlem Congregations for Community Improvement Inc., No. 256, new affordable mid-rises with a wooded ridge to the west: central Harlem.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.03,
+   "Queens": 0.02,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Central Harlem",
+  "lat": 40.8065,
+  "lon": -73.952,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2507",
+  "text": [
+   "Cypress Hills St",
+   "Bushwick Ave"
+  ],
+  "clues": "Divided tree-lined parkway with a cemetery to the west and exit signs for Cypress Hills St / Bushwick Ave: Jackie Robinson Parkway by the Cypress Hills cemeteries.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.42,
+   "Queens": 0.5,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Cypress Hills / Highland Park",
+  "lat": 40.688,
+  "lon": -73.88,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2508",
+  "text": [],
+  "clues": "Concrete road through woods beside open lawns/fenced field, no buildings; suburban park edge.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.15,
+   "Queens": 0.32,
+   "Bronx": 0.12,
+   "Staten Island": 0.38
+  },
+  "neighborhood": "Mid-Island",
+  "lat": 40.59,
+  "lon": -74.13,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2509",
+  "text": [
+   "PEPSI",
+   "Ryder",
+   "D.K.M Jewelry Inc.",
+   "Fine Jewelry",
+   "718-545-3449",
+   "Han Na Spa",
+   "Mini Market"
+  ],
+  "clues": "Shop phone 718-545 (Astoria exchange), Astoria-style yellow-brick walk-ups with storefronts and a brick church campanile to the east.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.86,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.774,
+  "lon": -73.912,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2510",
+  "text": [],
+  "clues": "Detached frame and Tudor houses with heavy overhead wires on a wide residential street; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.25,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.09
+  },
+  "neighborhood": "Bayside",
+  "lat": 40.76,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2511",
+  "text": [
+   "Citi Field",
+   "Home of the Mets",
+   "Empire City Casino",
+   "Manhattan's Closest Casino",
+   "Toyota",
+   "McFadden's",
+   "FixMuffler.com"
+  ],
+  "clues": "Citi Field stadium to the south/west with Willets Point auto shops to the east: north-east corner of Citi Field.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.0,
+   "Queens": 1.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Willets Point / Flushing Meadows",
+  "lat": 40.7585,
+  "lon": -73.845,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2512",
+  "text": [],
+  "clues": "High Bridge arches and the Highbridge Water Tower seen to the north-west across the Harlem River, Major Deegan side, new apartment towers: Exterior St area of Highbridge, Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.9,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge / Concourse",
+  "lat": 40.825,
+  "lon": -73.929,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2513",
+  "text": [
+   "1172",
+   "Andamio Scaffolding LLC",
+   "914-353-5585"
+  ],
+  "clues": "Awning 1172 on a pre-war co-op facing a planted median: 1172 Park Avenue, Carnegie Hill.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 1.0,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Carnegie Hill",
+  "lat": 40.7838,
+  "lon": -73.9545,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2514",
+  "text": [
+   "FedEx Ground"
+  ],
+  "clues": "Brick and siding rowhouses mixed with new glassy mid-rises and garages; north Brooklyn infill look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.715,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2515",
+  "text": [
+   "Don't put money on hold"
+  ],
+  "clues": "Elevated expressway viaduct with Midtown and Long Island City skylines to the north, brick projects to the west: BQE viaduct through Williamsburg/Greenpoint.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.78,
+   "Queens": 0.18,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.714,
+  "lon": -73.944,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2516",
+  "text": [],
+  "clues": "Hilly street of detached Tudor and Dutch-colonial houses with terraced front yards; Staten Island / north-east Queens look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.37,
+   "Bronx": 0.12,
+   "Staten Island": 0.38
+  },
+  "neighborhood": "West Brighton",
+  "lat": 40.628,
+  "lon": -74.105,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2517",
+  "text": [],
+  "clues": "Street crossing a walled cut (rail yard) with Citi Bike dock and new residential towers to the east; possibly a bridge over the Vanderbilt rail yard by Pacific Park.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Prospect Heights",
+  "lat": 40.6815,
+  "lon": -73.9725,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2518",
+  "text": [],
+  "clues": "Harlem River Drive with High Bridge, Alexander Hamilton Bridge and the Highbridge Water Tower to the south, Bronx across the river to the east.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.08,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights / Highbridge Park",
+  "lat": 40.853,
+  "lon": -73.9255,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2519",
+  "text": [
+   "Richards"
+  ],
+  "clues": "NYCHA tower-in-the-park red-brick projects with a tall tower to the south; Manhattan public housing look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.65,
+   "Brooklyn": 0.17,
+   "Queens": 0.05,
+   "Bronx": 0.12,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.714,
+  "lon": -73.985,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2520",
+  "text": [
+   "SCHOOL BUS",
+   "Consolidated",
+   "BORO X-371",
+   "220",
+   "STOP",
+   "Speed Bump",
+   "15 MPH",
+   "Regional Service Center",
+   "BUMP"
+  ],
+  "clues": "School bus route placard X-371 (X = Bronx school-bus route code), old brick industrial buildings and red-brick public housing tower: South Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.12,
+   "Queens": 0.06,
+   "Bronx": 0.7,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Mott Haven / Melrose",
+  "lat": 40.817,
+  "lon": -73.915,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2521",
+  "text": [
+   "Derby Liquors",
+   "2123",
+   "Lotto",
+   "CityMD Walk-in Urgent Care",
+   "Citizens",
+   "BK Kicks",
+   "Bebe Kitchen",
+   "Yung Fruit & Vegetable",
+   "Lords Photocards",
+   "Bakery",
+   "Five Guys",
+   "Optimum",
+   "Pawn Shop",
+   "Fish Market",
+   "J&J Fashion",
+   "Bus Lane",
+   "Buses Only"
+  ],
+  "clues": "Lords Bakery and Derby Liquors at No. 2123 on a bus-lane shopping avenue with BK Kicks: Nostrand Ave near Flatbush Junction, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.93,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Flatbush / Flatbush Junction",
+  "lat": 40.633,
+  "lon": -73.9475,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2522",
+  "text": [],
+  "clues": "Six-storey pre-war brick and limestone apartment blocks on a tree-lined grid corner; upper Manhattan / west Bronx look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.5,
+   "Brooklyn": 0.08,
+   "Queens": 0.04,
+   "Bronx": 0.37,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.848,
+  "lon": -73.937,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2523",
+  "text": [
+   "Protect families, protect immigrants"
+  ],
+  "clues": "New infill condos beside brick two-family houses and an immigrant-rights mural, elevated line at the west end of the street; Bushwick-type Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.72,
+   "Queens": 0.2,
+   "Bronx": 0.05,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.695,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2524",
+  "text": [],
+  "clues": "NYCHA towers around a low brick school with the Hudson Yards spires to the north and Midtown towers to the north-east: Elliott-Chelsea Houses, Chelsea.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Chelsea",
+  "lat": 40.749,
+  "lon": -74.001,
+  "basis": "landmark",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,411 @@
+[
+ {
+  "id": "t_2525",
+  "text": [],
+  "clues": "Large detached houses, new brick mansion under construction, leafy curving streets with paver driveways; affluent north Queens or Riverdale feel.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.5,
+   "Bronx": 0.2,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Douglaston / Jamaica Estates",
+  "lat": 40.766,
+  "lon": -73.748,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2526",
+  "text": [
+   "FIRE ZONE",
+   "NO PARKING"
+  ],
+  "clues": "Two-storey vinyl/stucco townhouse condo complex with private lot and fire-zone markings, detached suburban houses beyond; typical Staten Island.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.15,
+   "Bronx": 0.05,
+   "Staten Island": 0.75
+  },
+  "neighborhood": "Mid-Island",
+  "lat": 40.58,
+  "lon": -74.15,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2527",
+  "text": [],
+  "clues": "Street running N-S under a green steel elevated line, mixed frame houses, light industrial and new apartment blocks, towers in the distance to the south; fits 31st St Astoria/Dutch Kills.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.25,
+   "Queens": 0.55,
+   "Bronx": 0.18,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria / Dutch Kills",
+  "lat": 40.756,
+  "lon": -73.932,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2528",
+  "text": [
+   "SHOP FAIR FOODMARKETS",
+   "385",
+   "Broadway",
+   "INSURANCE"
+  ],
+  "clues": "Shop Fair supermarket at no. 385 under a corrugated-roofed elevated line; 'Broadway' sign and el canopy match Broadway (J/M) in Williamsburg/Bushwick.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.75,
+   "Queens": 0.08,
+   "Bronx": 0.12,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg (Broadway)",
+  "lat": 40.707,
+  "lon": -73.9545,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2529",
+  "text": [
+   "PARK"
+  ],
+  "clues": "Tree-lined street with bike lane, pre-war and newer brick apartment blocks, fenced school/playground, mural; dense Manhattan-style uptown or LES.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.55,
+   "Brooklyn": 0.2,
+   "Queens": 0.05,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.793,
+  "lon": -73.942,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2530",
+  "text": [],
+  "clues": "Victorian/Dutch-colonial frame houses with porches and brick 2-family houses, a mid-rise apartment block; typical Woodhaven/Richmond Hill.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Woodhaven / Richmond Hill",
+  "lat": 40.692,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2531",
+  "text": [
+   "HEALTHY SMILE DENTAL ARTS",
+   "COSMETIC - GENERAL DENTISTRY",
+   "W 168 St",
+   "PLAZA"
+  ],
+  "clues": "Street sign reads W 168 St at a corner with pre-war apartment buildings on a hill sloping west; Washington Heights.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.841,
+  "lon": -73.939,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2532",
+  "text": [],
+  "clues": "Ranch and new two-storey detached houses, garden apartments with garages, highway overpass with green sign to the south; eastern Queens (Fresh Meadows/Bayside).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.7,
+   "Bronx": 0.07,
+   "Staten Island": 0.18
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.738,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2533",
+  "text": [
+   "CHECKS CASHED"
+  ],
+  "clues": "Industrial area with large yellow-brick loft building, low warehouses and a check-cashing shop; generic outer-borough industrial zone.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.4,
+   "Queens": 0.33,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.712,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2534",
+  "text": [
+   "87 Deegan Expwy NORTH",
+   "Willis Ave",
+   "278 Bruckner Expwy EAST",
+   "Bruckner Blvd"
+  ],
+  "clues": "On the Third Avenue Bridge walkway: overhead signs for Deegan Expwy / Willis Ave / Bruckner Expwy, Harlem River and RFK Bridge lift span visible to the south.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.75,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Mott Haven (Third Ave Bridge)",
+  "lat": 40.807,
+  "lon": -73.9315,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2535",
+  "text": [],
+  "clues": "Split-level and two-storey brick/siding detached houses with double garages on wide leafy streets; Staten Island or northeast Queens.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.4,
+   "Bronx": 0.1,
+   "Staten Island": 0.45
+  },
+  "neighborhood": "Todt Hill / Mid-Island",
+  "lat": 40.6,
+  "lon": -74.11,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2536",
+  "text": [
+   "New York Eye surgery center",
+   "1101"
+  ],
+  "clues": "New York Eye Surgery Center at no. 1101 (Bronx River Ave), facing a large park; Soundview, Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.05,
+   "Bronx": 0.9,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Soundview",
+  "lat": 40.827,
+  "lon": -73.877,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2537",
+  "text": [],
+  "clues": "Brick three-storey row houses and new infill apartments, elevated line visible at the north end of the street; Astoria/Sunnyside-type Queens or Brooklyn.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.765,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2538",
+  "text": [],
+  "clues": "Narrow hilly wooded lanes with stone walls, garden apartments and a tall co-op tower; Riverdale-type terrain.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.0,
+   "Queens": 0.15,
+   "Bronx": 0.65,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Riverdale",
+  "lat": 40.89,
+  "lon": -73.908,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2539",
+  "text": [
+   "ONLY",
+   "Y&M TRANSIT CORP",
+   "AUTO REPAIR SHOP",
+   "PREPAID CHOICE",
+   "boost",
+   "STATE"
+  ],
+  "clues": "Wide avenue with turn lanes, five-storey brick walk-ups next to frame houses, green boro taxi; outer-borough commercial avenue, Bronx or Brooklyn.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.35,
+   "Queens": 0.15,
+   "Bronx": 0.47,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsbridge",
+  "lat": 40.878,
+  "lon": -73.865,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2540",
+  "text": [
+   "Rite Med",
+   "PHARMACY PLUS",
+   "VESCELLARO",
+   "PLUMBING HEATING REPAIRS INSTALLATIONS",
+   "381-2626"
+  ],
+  "clues": "Corner of two avenues with new condo, old brick tenement, red-roofed supermarket, elevated line visible east; 381 phone exchange suggests Bushwick/Ridgewood.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.5,
+   "Queens": 0.38,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick / Ridgewood",
+  "lat": 40.699,
+  "lon": -73.912,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2541",
+  "text": [
+   "193 St"
+  ],
+  "clues": "Street sign 193 St (Queens numbering) at a wooded park with basketball courts, large new detached houses; Fresh Meadows near Cunningham Park.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.93,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Fresh Meadows / Cunningham Park",
+  "lat": 40.733,
+  "lon": -73.783,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2542",
+  "text": [],
+  "clues": "Detached frame houses and brick two-family houses with balconies on a tree-lined street; Middle Village/Maspeth-type Queens or south Brooklyn.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.55,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.718,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2543",
+  "text": [
+   "We Deliver For You.",
+   "www.usps.com",
+   "HERTLER",
+   "Plumbing & Heating",
+   "Sewer Cleaning Services",
+   "718"
+  ],
+  "clues": "Large modern institutional buildings with brick screen facade and residential high-rises, queue on sidewalk; East Side Manhattan hospital/medical district feel.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.1,
+   "Queens": 0.07,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side (York Ave)",
+  "lat": 40.764,
+  "lon": -73.956,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2544",
+  "text": [
+   "PUBLIC SCHOOL 30"
+  ],
+  "clues": "Brutalist 1960s Public School 30 opposite a park with a red pedestrian footbridge; PS 30 in Mott Haven, Bronx is a plausible match but not certain.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.12,
+   "Queens": 0.08,
+   "Bronx": 0.5,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Mott Haven",
+  "lat": 40.811,
+  "lon": -73.918,
+  "basis": "text",
+  "confidence": "low"
+ }
+]

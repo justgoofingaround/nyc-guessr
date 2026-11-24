@@ -1,0 +1,392 @@
+[
+ {
+  "id": "t_3005",
+  "text": [
+   "TOTAL TRANSPORTATION CORP.",
+   "OPERATOR: PRIDE TRANS SVCS INC.",
+   "3100 CROPSEY AVE. BROOKLYN, NY 11224",
+   "BUMP",
+   "15"
+  ],
+  "clues": "Brick walk-ups with fire escapes, a tall red-brick co-op tower to the east and a park to the south; school-bus company address is not location-specific.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.45,
+   "Queens": 0.1,
+   "Bronx": 0.33,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.664,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3006",
+  "text": [],
+  "clues": "Riverside Park South under the elevated Henry Hudson Parkway viaduct with the Riverside South towers to the east and Hudson Yards skyline to the south.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Lincoln Square / Riverside South",
+  "lat": 40.7765,
+  "lon": -73.9905,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3007",
+  "text": [],
+  "clues": "Prewar six-storey elevator apartment buildings and a brick school with a bus shelter; houses at the west end. Generic.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.3,
+   "Queens": 0.35,
+   "Bronx": 0.23,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Kew Gardens",
+  "lat": 40.711,
+  "lon": -73.83,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3008",
+  "text": [
+   "AUTO BODY",
+   "ONE WAY"
+  ],
+  "clues": "Low-rise attached two-family houses, garages and auto shops at a wide intersection. Generic outer-borough style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.35,
+   "Queens": 0.4,
+   "Bronx": 0.18,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "East Elmhurst",
+  "lat": 40.76,
+  "lon": -73.87,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3009",
+  "text": [],
+  "clues": "Old cemetery with a chain-link fence opposite large new stucco two-family houses on a suburban street with overhead wires: Staten Island look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.12,
+   "Bronx": 0.03,
+   "Staten Island": 0.8
+  },
+  "neighborhood": "Graniteville",
+  "lat": 40.62,
+  "lon": -74.15,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3010",
+  "text": [],
+  "clues": "Brick semi-detached houses with red awnings and front driveways on a wide avenue with a bus: southeast Brooklyn look (Canarsie / Flatlands).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.62,
+   "Queens": 0.25,
+   "Bronx": 0.08,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Canarsie",
+  "lat": 40.635,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3011",
+  "text": [],
+  "clues": "Newer vinyl and brick semi-detached houses with garages and stoops, utility poles, suburban feel: typical Staten Island infill.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.08,
+   "Bronx": 0.02,
+   "Staten Island": 0.85
+  },
+  "neighborhood": "Bulls Head",
+  "lat": 40.6,
+  "lon": -74.16,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3012",
+  "text": [],
+  "clues": "Detached and semi-detached brick and siding houses with rear garages, leafy low-density street: northeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.62,
+   "Bronx": 0.13,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3013",
+  "text": [],
+  "clues": "Waterfront with sailboat masts to the north, a white church steeple to the west and a low brick apartment / care building: small marina community, possibly City Island.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.15,
+   "Bronx": 0.5,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "City Island",
+  "lat": 40.846,
+  "lon": -73.787,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3014",
+  "text": [
+   "prime",
+   "Powered by Natural Gas"
+  ],
+  "clues": "Wooded multi-lane expressway with trucks (so not a parkway) passing under an overpass; could be the Staten Island Expressway, LIE or a Bronx interstate.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.05,
+   "Queens": 0.33,
+   "Bronx": 0.2,
+   "Staten Island": 0.4
+  },
+  "neighborhood": "Todt Hill (SIE)",
+  "lat": 40.607,
+  "lon": -74.12,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3015",
+  "text": [],
+  "clues": "Detached frame houses with gated front yards and tall plane trees, dense one/two-family blocks: southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "South Jamaica",
+  "lat": 40.69,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3016",
+  "text": [
+   "CATSKILL WOODWORKERS"
+  ],
+  "clues": "Dense prewar and postwar brick apartment blocks with sidewalk sheds; the street to the east ends at the river with the Long Island City towers beyond: Manhattan east side, Midtown East.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Sutton Place / Midtown East",
+  "lat": 40.758,
+  "lon": -73.963,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3017",
+  "text": [],
+  "clues": "Detached Tudor and colonial houses with lawns and wide tree-lined street: eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Bellerose",
+  "lat": 40.73,
+  "lon": -73.72,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3018",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Narrow-lot frame houses with vinyl fences, dense overhead wires: Richmond Hill / South Ozone Park look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.7,
+   "Bronx": 0.06,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "South Ozone Park",
+  "lat": 40.675,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3019",
+  "text": [],
+  "clues": "Zoo grounds: rustic wooden fences, an aviary cage, a giant caterpillar sculpture and a service truck on a wooded path, most likely the Bronx Zoo.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.08,
+   "Queens": 0.08,
+   "Bronx": 0.7,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bronx Zoo",
+  "lat": 40.851,
+  "lon": -73.877,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3020",
+  "text": [
+   "NYPD",
+   "67"
+  ],
+  "clues": "Hospital campus parking lot with an ambulance, large brick institutional buildings and an NYPD car apparently of the 67th precinct; detached brick houses beyond: Kings County Hospital area, East Flatbush.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.7,
+   "Queens": 0.12,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Flatbush (Kings County Hospital)",
+  "lat": 40.656,
+  "lon": -73.944,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3021",
+  "text": [],
+  "clues": "Rocky hillside park behind a granite wall with gate piers, opposite six-storey walk-ups with fire escapes and a new glass residential tower: upper Manhattan / west Bronx hilly terrain.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.05,
+   "Queens": 0.03,
+   "Bronx": 0.55,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "University Heights",
+  "lat": 40.857,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3022",
+  "text": [
+   "EAST VILLAGE",
+   "perfect moving",
+   "232"
+  ],
+  "clues": "Awning reading 'East Village ...' on a block of prewar walk-ups and apartment houses with a crosstown green bike lane (East 9th/10th St type).",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Village",
+  "lat": 40.7287,
+  "lon": -73.9865,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3023",
+  "text": [
+   "17E7",
+   "Work in Progress: Residential"
+  ],
+  "clues": "Old 19th-century frame row houses with porches and a steel truss viaduct visible to the west, possibly the Hell Gate approach: Old Astoria look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.778,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3024",
+  "text": [
+   "24 hr. Parking",
+   "29",
+   "FedEx"
+  ],
+  "clues": "Midtown high-rise office and apartment towers around a stacked-car parking lot: Midtown Manhattan, probably east side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midtown East / Murray Hill",
+  "lat": 40.751,
+  "lon": -73.972,
+  "basis": "style",
+  "confidence": "medium"
+ }
+]

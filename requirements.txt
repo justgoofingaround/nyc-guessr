@@ -1,0 +1,12 @@
+torch>=2.5
+torchvision
+timm>=1.0
+transformers
+huggingface_hub
+safetensors
+numpy
+pandas
+scikit-learn
+scipy
+opencv-python-headless
+pillow

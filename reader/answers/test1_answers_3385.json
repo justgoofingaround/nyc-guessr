@@ -1,0 +1,398 @@
+[
+ {
+  "id": "t_3385",
+  "text": [
+   "1165"
+  ],
+  "clues": "Wide avenue with planted median, prewar co-ops and a white church steeple to the west (Brick Presbyterian at Park Ave/91st); awning number reads like 1165 Park Ave.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.96,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper East Side (Carnegie Hill)",
+  "lat": 40.784,
+  "lon": -73.954,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3386",
+  "text": [],
+  "clues": "Leafy street of detached brick and frame houses with driveways; suburban outer-borough look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Bellerose / Glen Oaks",
+  "lat": 40.735,
+  "lon": -73.72,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3387",
+  "text": [],
+  "clues": "Brownstone rows with London planes and a mid-century school building; classic brownstone Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.85,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Park Slope / Prospect Heights",
+  "lat": 40.676,
+  "lon": -73.972,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3388",
+  "text": [
+   "Access",
+   "SHED - SCAFFOLD - HOIST",
+   "212-727-0400"
+  ],
+  "clues": "Scaffold contractor sign only; mix of frame houses, brick walk-ups and new balcony condos with a bike lane suggests Williamsburg/Greenpoint.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.75,
+   "Queens": 0.15,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.715,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3389",
+  "text": [],
+  "clues": "Attached brick rowhouses with stoops, porches and garages below, 1950s style; southern Brooklyn or Queens.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.35,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Bath Beach / Gravesend",
+  "lat": 40.6,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3390",
+  "text": [],
+  "clues": "Large tan-brick institutional building, radio mast to the east, fenced overgrown lot; no readable text.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.35,
+   "Queens": 0.25,
+   "Bronx": 0.25,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "unknown",
+  "lat": 40.66,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3391",
+  "text": [
+   "...PRESBYTERIAN ..."
+  ],
+  "clues": "Six-storey yellow-brick prewar apartment blocks with fire escapes, a Presbyterian church and an elevated structure to the north: typical West/Central Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.05,
+   "Queens": 0.15,
+   "Bronx": 0.68,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Kingsbridge / University Heights",
+  "lat": 40.87,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3392",
+  "text": [],
+  "clues": "Hilly street of attached brick houses with breeze-block fences and low apartment buildings, overhead wires.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.3,
+   "Bronx": 0.35,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Throgs Neck",
+  "lat": 40.82,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3393",
+  "text": [
+   "Brooklyn Army Terminal",
+   "Building B",
+   "Building A"
+  ],
+  "clues": "Banner on the skybridge reads Brooklyn Army Terminal, with its distinctive concrete warehouses and rail tracks.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.99,
+   "Queens": 0.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Sunset Park",
+  "lat": 40.645,
+  "lon": -74.024,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3394",
+  "text": [],
+  "clues": "Two-storey brick garden apartments with lawns next to a large windowless big-box store; eastern Queens garden-apartment style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.75,
+   "Bronx": 0.1,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Fresh Meadows / Bayside",
+  "lat": 40.735,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3395",
+  "text": [],
+  "clues": "Detached frame houses with small yards and overhead wires on a tree-lined grid; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.7,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Queens Village / Hollis",
+  "lat": 40.71,
+  "lon": -73.755,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3396",
+  "text": [],
+  "clues": "Leafy street of brick rowhouses with stoops, a limestone bow-front pair and a newer brick infill; Brooklyn/Ridgewood style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.55,
+   "Queens": 0.37,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Windsor Terrace / Kensington",
+  "lat": 40.652,
+  "lon": -73.978,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3397",
+  "text": [
+   "Pitkin Av",
+   "BEST ...",
+   "HLA 54"
+  ],
+  "clues": "Street sign Pitkin Av at a wide low-rise commercial intersection with a gas station and a bus lot; outer Pitkin Ave toward Ozone Park / East New York.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.58,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.674,
+  "lon": -73.85,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3398",
+  "text": [],
+  "clues": "Multi-lane parkway lined with scrub and phragmites, no readable signs; Belt Parkway-type marsh edge.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.3,
+   "Queens": 0.35,
+   "Bronx": 0.13,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Howard Beach / Spring Creek",
+  "lat": 40.656,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3399",
+  "text": [],
+  "clues": "Park Avenue planted median with prewar co-op towers on both sides and Midtown towers in the south view.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.771,
+  "lon": -73.964,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3400",
+  "text": [
+   "Albemarle Rd"
+  ],
+  "clues": "Street sign Albemarle Rd among brick walk-ups, frame houses and a church; Flatbush / East Flatbush.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.95,
+   "Queens": 0.03,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Flatbush / East Flatbush",
+  "lat": 40.646,
+  "lon": -73.945,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3401",
+  "text": [
+   "Queens College",
+   "Kupferberg Center",
+   "Main Campus Second Right"
+  ],
+  "clues": "Guide sign for Queens College / Kupferberg Center on a service road beside an expressway (LIE near Kissena Blvd).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.01,
+   "Queens": 0.97,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Flushing / Kew Gardens Hills",
+  "lat": 40.738,
+  "lon": -73.816,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3402",
+  "text": [
+   "Cherry Valley Marketplace",
+   "Produce Bakery Meats Dairy",
+   "El Gauchito",
+   "Ivilux Grocery Corp",
+   "New Taste",
+   "El Rubio Barber Shop",
+   "Check Cashing",
+   "Corona",
+   "Pharmacy"
+  ],
+  "clues": "El Gauchito and Cherry Valley Marketplace on a Corona Ave-type commercial strip with Latino businesses; Corona/Elmhurst, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.9,
+   "Bronx": 0.06,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Corona / Elmhurst",
+  "lat": 40.742,
+  "lon": -73.87,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3403",
+  "text": [
+   "Webster ... Laundromat",
+   "BUS ONLY",
+   "For Lease"
+  ],
+  "clues": "Wide boulevard with planted median and red bus lanes, NYCHA towers on the east and a Webster laundromat: Webster Ave in the Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.03,
+   "Queens": 0.02,
+   "Bronx": 0.9,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morrisania / Claremont",
+  "lat": 40.835,
+  "lon": -73.905,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3404",
+  "text": [],
+  "clues": "Wooded multi-lane parkway with overpasses and no readable signs.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.35,
+   "Bronx": 0.3,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Cunningham Park area",
+  "lat": 40.735,
+  "lon": -73.77,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

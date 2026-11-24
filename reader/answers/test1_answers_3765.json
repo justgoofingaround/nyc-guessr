@@ -1,0 +1,402 @@
+[
+ {
+  "id": "t_3765",
+  "text": [
+   "SCHOOL"
+  ],
+  "clues": "Detached frame two-family houses with porches and awnings, overhead wires, dense narrow lots: typical south Queens (Richmond Hill / Ozone Park).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Richmond Hill / Ozone Park",
+  "lat": 40.685,
+  "lon": -73.835,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3766",
+  "text": [
+   "ROAD MAY FLOOD"
+  ],
+  "clues": "Divided riverside expressway with park, truss bridge with towers to the east-southeast and an elevated steel approach structure; looks like Harlem River Drive near the 145th/155th St bridges.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.6,
+   "Brooklyn": 0.03,
+   "Queens": 0.07,
+   "Bronx": 0.28,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Harlem River Drive / Central Harlem",
+  "lat": 40.8205,
+  "lon": -73.9365,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3767",
+  "text": [
+   "SYLMOUNT HALAL GROCERY SHOP",
+   "HALAL",
+   "FRUIT & VEGETABLES"
+  ],
+  "clues": "Six-storey brick apartment blocks, halal grocery, green elevated subway structure visible to the west: Bronx style along an elevated line.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.1,
+   "Queens": 0.05,
+   "Bronx": 0.75,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Mount Eden / Morris Heights",
+  "lat": 40.842,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3768",
+  "text": [
+   "LAUNDROMAT",
+   "OPEN"
+  ],
+  "clues": "Three-storey brick and vinyl-sided walk-ups with graffiti-covered roll gates, commercial corner: Bushwick / Bed-Stuy look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.75,
+   "Queens": 0.15,
+   "Bronx": 0.07,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.695,
+  "lon": -73.925,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3769",
+  "text": [],
+  "clues": "Brick semi-attached two-families with balconies and garages mixed with old frame houses: Maspeth/Middle Village or southern Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.5,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.902,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3770",
+  "text": [
+   "The New York State EXPERIENCE",
+   "New York City Region"
+  ],
+  "clues": "Highway ramp in marshy open land with NYS welcome-centre sign and a toll gantry/bridge to the south: Outerbridge Crossing approach on Staten Island.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.1,
+   "Bronx": 0.05,
+   "Staten Island": 0.8
+  },
+  "neighborhood": "Charleston",
+  "lat": 40.527,
+  "lon": -74.242,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3771",
+  "text": [],
+  "clues": "Tree-lined streets of detached brick Tudor/cape houses with lawns: eastern Queens (Bellerose / Queens Village / Fresh Meadows).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.8,
+   "Bronx": 0.07,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.725,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3772",
+  "text": [],
+  "clues": "Old detached frame houses with deep lawns and detached garages on a leafy street: Staten Island north shore or eastern Queens look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.37,
+   "Bronx": 0.05,
+   "Staten Island": 0.5
+  },
+  "neighborhood": "West Brighton / Westerleigh",
+  "lat": 40.629,
+  "lon": -74.125,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3773",
+  "text": [
+   "WHOLE FOODS MARKET"
+  ],
+  "clues": "Whole Foods Market in a beige pre-war commercial building at an avenue corner, view up the avenue to Midtown supertalls; Whole Foods Chelsea at 7th Ave and W 24th St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Chelsea",
+  "lat": 40.7448,
+  "lon": -73.9953,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3774",
+  "text": [],
+  "clues": "Brownstone and limestone row houses with a fenced park on the opposite side of a wide street: Crown Heights / Prospect Heights Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.85,
+   "Queens": 0.02,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.6735,
+  "lon": -73.9415,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3775",
+  "text": [],
+  "clues": "Tree-lined block of brownstone and brick row houses with stoops, pre-war apartment building at the cross street: Harlem or Brooklyn brownstone belt.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.5,
+   "Brooklyn": 0.42,
+   "Queens": 0.02,
+   "Bronx": 0.06,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Central Harlem",
+  "lat": 40.811,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3776",
+  "text": [],
+  "clues": "Divided multilane highway through flat scrubland and marsh: Staten Island west shore or the Jamaica Bay fringe.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.4
+  },
+  "neighborhood": "Fresh Kills / Arden Heights",
+  "lat": 40.565,
+  "lon": -74.185,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3777",
+  "text": [
+   "GREATEST SELECTION OF QUALITY PORK PRODUCTS",
+   "TOPS"
+  ],
+  "clues": "Brick-arched Park Avenue Metro-North viaduct with a painted pork-products mural, NYCHA towers beside it: Park Avenue, East Harlem.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.8065,
+  "lon": -73.939,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3778",
+  "text": [],
+  "clues": "Brick attached row houses with balconies and garages plus six-storey brick co-ops: Rego Park/Elmhurst or southern Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.45,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Elmhurst",
+  "lat": 40.736,
+  "lon": -73.878,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3779",
+  "text": [
+   "DIVORCE $499"
+  ],
+  "clues": "Public-housing tower, construction fences, graffiti on low brick industrial buildings: Brooklyn or Bronx inner neighbourhood.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.45,
+   "Queens": 0.08,
+   "Bronx": 0.35,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick / Bed-Stuy",
+  "lat": 40.696,
+  "lon": -73.933,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3780",
+  "text": [
+   "Hercules",
+   "STOP"
+  ],
+  "clues": "Six-storey pre-war brick and limestone apartment buildings with ornate entries on a residential grid: Bronx or Flatbush look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.4,
+   "Queens": 0.05,
+   "Bronx": 0.45,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Grand Concourse area",
+  "lat": 40.835,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3781",
+  "text": [
+   "E 161 St Macombs Dam Br 1/2 MILE",
+   "EXIT 5",
+   "EXIT 6",
+   "E 153 St River Ave 1/4 MILE",
+   "I LAW NEW YORK",
+   "MORGAN & MORGAN"
+  ],
+  "clues": "Major Deegan Expressway along the Harlem River with signs for E 153 St/River Ave and E 161 St/Macombs Dam Br exits, High Bridge water tower seen to the north.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.95,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse / Bronx Terminal Market",
+  "lat": 40.822,
+  "lon": -73.9325,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3782",
+  "text": [
+   "JESUS The only Way to God The Father",
+   "CANNOT BE"
+  ],
+  "clues": "Storefront church, vinyl-sided row houses and light industry on a wide street: East New York / Bushwick-type Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.6,
+   "Queens": 0.25,
+   "Bronx": 0.12,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East New York",
+  "lat": 40.672,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3783",
+  "text": [
+   "CHECK CASHED",
+   "La Altagracia FOOD CENTER",
+   "Victor Super Fried",
+   "646.666.0738",
+   "Para Mas Fuerza"
+  ],
+  "clues": "Dominican bodega and pre-war six-storey apartment buildings, 646 phone number: Washington Heights/Inwood or west Bronx.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.5,
+   "Brooklyn": 0.03,
+   "Queens": 0.02,
+   "Bronx": 0.45,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights / Inwood",
+  "lat": 40.86,
+  "lon": -73.927,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3784",
+  "text": [],
+  "clues": "Brownstone row houses with brownstone garden walls on a leafy London-plane street: Park Slope / Fort Greene Brooklyn brownstone belt.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.85,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.674,
+  "lon": -73.977,
+  "basis": "style",
+  "confidence": "medium"
+ }
+]

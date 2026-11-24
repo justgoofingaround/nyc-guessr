@@ -1,0 +1,401 @@
+[
+ {
+  "id": "t_3265",
+  "text": [],
+  "clues": "Industrial brick warehouses with graffiti, lumber/glass yard, brick tenement nearby; typical north Brooklyn industrial fringe.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.65,
+   "Queens": 0.25,
+   "Bronx": 0.06,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bushwick / East Williamsburg",
+  "lat": 40.706,
+  "lon": -73.928,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3266",
+  "text": [
+   "DIVISION AVE"
+  ],
+  "clues": "Building entrance address appears to read '... Division Ave'; mid-rise public housing plus new condo with balconies and MTA bus fits South Williamsburg.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.06,
+   "Brooklyn": 0.8,
+   "Queens": 0.06,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "South Williamsburg",
+  "lat": 40.7065,
+  "lon": -73.962,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3267",
+  "text": [],
+  "clues": "Large brick apartment towers set in fenced lawns, garden apartments, access-a-ride bus; could be Queens or Bronx middle-income complex.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.25,
+   "Queens": 0.35,
+   "Bronx": 0.28,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Rego Park / Forest Hills",
+  "lat": 40.725,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3268",
+  "text": [
+   "SPEED LIMIT 20"
+  ],
+  "clues": "Suburban detached houses, Tudor-style office, overhead wires, wooded lots: Staten Island look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.12,
+   "Bronx": 0.03,
+   "Staten Island": 0.82
+  },
+  "neighborhood": "Huguenot / Great Kills",
+  "lat": 40.545,
+  "lon": -74.17,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3269",
+  "text": [],
+  "clues": "Older detached Victorian/Dutch-colonial houses with a wooded hill to the north, like Richmond Hill/Woodhaven south of Forest Park.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.5,
+   "Bronx": 0.05,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Richmond Hill",
+  "lat": 40.7,
+  "lon": -73.835,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3270",
+  "text": [
+   "208 St",
+   "STOP",
+   "ALL WAY"
+  ],
+  "clues": "Street sign '208 St' (Queens numbered street) with capes and a large school across the street; northeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.01,
+   "Queens": 0.97,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bayside / Oakland Gardens",
+  "lat": 40.748,
+  "lon": -73.778,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3271",
+  "text": [
+   "646-404-5010",
+   "Payroll Services",
+   "Business Incorporation",
+   "Sales Tax Services",
+   "Bookkeeping Services",
+   "Personal Income Tax",
+   "Financial Statements"
+  ],
+  "clues": "Mix of frame houses, new infill apartments and brick mid-rises; Bronx feel, but no place name.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.27,
+   "Queens": 0.1,
+   "Bronx": 0.54,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Morrisania / Crotona",
+  "lat": 40.832,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3272",
+  "text": [],
+  "clues": "Low-density detached houses, leafy suburban streets; eastern Queens or Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.6,
+   "Bronx": 0.07,
+   "Staten Island": 0.28
+  },
+  "neighborhood": "Little Neck / Douglaston",
+  "lat": 40.757,
+  "lon": -73.74,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3273",
+  "text": [
+   "50"
+  ],
+  "clues": "North-south limited-access highway through woods with speed limit 50; could be the Major Deegan in Van Cortlandt Park or a Staten Island expressway.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.04,
+   "Queens": 0.15,
+   "Bronx": 0.4,
+   "Staten Island": 0.39
+  },
+  "neighborhood": "Van Cortlandt Park",
+  "lat": 40.893,
+  "lon": -73.885,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3274",
+  "text": [
+   "240 W 73rd St, New York, NY",
+   "Total NY Construction Corp",
+   "917-807-5854",
+   "248 WEST 73RD STREET",
+   "TRI-STAR EQUITIES",
+   "PARK OPEN 24"
+  ],
+  "clues": "Construction signs read 240 and 248 West 73rd Street; ornate Beaux-Arts building at the corner (Ansonia area).",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.01,
+   "Queens": 0.0,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.7795,
+  "lon": -73.9832,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3275",
+  "text": [],
+  "clues": "Rows of vinyl-sided and brick two-to-three-storey row houses with stoops, north Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.75,
+   "Queens": 0.2,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Greenpoint / Williamsburg",
+  "lat": 40.723,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3276",
+  "text": [
+   "QUEENS VILLAGE AUTO BODY",
+   "718-",
+   "AUTO REPAIR & BODY SHOP"
+  ],
+  "clues": "Shop sign 'Queens Village Auto Body' on an auto-repair strip with a rail embankment to the north.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.95,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.715,
+  "lon": -73.75,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3277",
+  "text": [
+   "BUS",
+   "NO PARKING",
+   "DRIVEWAY"
+  ],
+  "clues": "Wide avenue with red bus lanes, six-storey prewar apartments with fire escapes and a modern school; Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.12,
+   "Queens": 0.05,
+   "Bronx": 0.67,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Tremont",
+  "lat": 40.8445,
+  "lon": -73.895,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3278",
+  "text": [],
+  "clues": "Frame and brick two-family houses with an elevated train structure visible to the north, like Woodhaven/Ozone Park.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Woodhaven / Ozone Park",
+  "lat": 40.686,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3279",
+  "text": [],
+  "clues": "Limestone bay-front row houses on tree-lined streets, typical central Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.04,
+   "Brooklyn": 0.86,
+   "Queens": 0.06,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.67,
+  "lon": -73.935,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3280",
+  "text": [
+   "309"
+  ],
+  "clues": "Beach bungalows next to the elevated concrete A-train viaduct running east-west to the south: Rockaway peninsula.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.88,
+   "Bronx": 0.0,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Rockaway Beach / Arverne",
+  "lat": 40.59,
+  "lon": -73.81,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3281",
+  "text": [],
+  "clues": "North-south expressway with wide grassy median and phragmites marsh edges, like the West Shore Expressway.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.25,
+   "Bronx": 0.1,
+   "Staten Island": 0.55
+  },
+  "neighborhood": "Bloomfield / Travis",
+  "lat": 40.59,
+  "lon": -74.19,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3282",
+  "text": [
+   "1699"
+  ],
+  "clues": "Graffiti-covered industrial buildings facing low-rise brick public housing; East New York/Brownsville or Bronx feel.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.55,
+   "Queens": 0.15,
+   "Bronx": 0.26,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East New York",
+  "lat": 40.672,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3283",
+  "text": [
+   "SCHOOL"
+  ],
+  "clues": "Brownstones and prewar walk-ups beside a fenced tree-filled park to the east; Bed-Stuy look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.65,
+   "Queens": 0.05,
+   "Bronx": 0.09,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.689,
+  "lon": -73.948,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3284",
+  "text": [],
+  "clues": "Brick colonial garden apartments and detached houses with picket fences; eastern Queens or southeast Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.55,
+   "Bronx": 0.08,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Bayside",
+  "lat": 40.765,
+  "lon": -73.77,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

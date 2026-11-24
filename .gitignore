@@ -1,15 +1,15 @@
-# data, features and model weights live on D: and are far too large for git
+# data, features, members and weights live on the cluster ($ROOT); far too large for git
 data/
 features/
+build/
 *.npy
 *.npz
 *.pt
 *.pth
 *.safetensors
 *.tar
-
-# local tooling / caches
 __pycache__/
-.rtk/
 .ipynb_checkpoints/
+.venv/
 .env
+.DS_Store

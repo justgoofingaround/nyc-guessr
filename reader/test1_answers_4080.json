@@ -1,0 +1,403 @@
+[
+ {
+  "id": "t_4080",
+  "text": [],
+  "clues": "Detached two-storey brick and vinyl houses with ornate masonry fences and overhead wires; typical South Ozone Park / Ozone Park housing.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.7,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "South Ozone Park",
+  "lat": 40.675,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4081",
+  "text": [],
+  "clues": "Leafy hilly streets with large Tudor-style detached houses and a yellow-lined road; resembles Jamaica Estates or Fieldston.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.6,
+   "Bronx": 0.25,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Jamaica Estates",
+  "lat": 40.717,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4082",
+  "text": [],
+  "clues": "Tall 1960s white-brick apartment towers next to Tudor-style brick buildings and a construction barrier along a wide road; looks like Tudor City / east Midtown.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.65,
+   "Brooklyn": 0.05,
+   "Queens": 0.25,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Tudor City / Murray Hill",
+  "lat": 40.748,
+  "lon": -73.972,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4083",
+  "text": [
+   "SHILOH SDA CHURCH"
+  ],
+  "clues": "Shiloh SDA Church facing a wide tree-lined boulevard with service road and malls, consistent with Eastern Parkway in Crown Heights.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.85,
+   "Queens": 0.05,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.67,
+  "lon": -73.94,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4084",
+  "text": [
+   "NO PARKING Anytime"
+  ],
+  "clues": "Narrow street of three-storey frame and brick rowhouses with formstone and dense wires, Greenpoint/Williamsburg style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.35,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Greenpoint",
+  "lat": 40.728,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4085",
+  "text": [
+   "Coolidge Plaza",
+   "135-32"
+  ],
+  "clues": "Apartment awning 'Coolidge Plaza 135-32' uses a Queens hyphenated address; mid-rise brick co-ops and attached houses typical of Flushing.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.92,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.754,
+  "lon": -73.825,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4086",
+  "text": [
+   "SENTON HOTEL",
+   "Tel (212) 684-5800",
+   "DOUBLE DRAGON",
+   "www.caseko.com",
+   "MANUFACTURER, IMPORTER, EXPORTER & WHOLESALE DISTRIBUTOR OF PHONE ACCESSORIES",
+   "T. 212-725-3366",
+   "WALI U.S.A",
+   "CLASSY JEWELRY",
+   "COWBOY",
+   "34A"
+  ],
+  "clues": "Senton Hotel on West 27th Street amid NoMad wholesale shops (Double Dragon, Wali USA) with 212 numbers.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "NoMad",
+  "lat": 40.745,
+  "lon": -73.989,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4087",
+  "text": [],
+  "clues": "Tree-lined two-lane street with attached brick Tudor-style rowhouses with garages below; Marine Park / Midwood or Middle Village look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Marine Park",
+  "lat": 40.611,
+  "lon": -73.935,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4088",
+  "text": [],
+  "clues": "Public school building beside vinyl-sided rowhouses with stoops; elevated structure in the distance; Bushwick/Ridgewood style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.695,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4089",
+  "text": [],
+  "clues": "Green bike lane running under a bridge approach deck with granite masonry walls next to converted white loft buildings, like DUMBO under the Brooklyn/Manhattan Bridge approaches.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.7,
+   "Queens": 0.05,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "DUMBO",
+  "lat": 40.701,
+  "lon": -73.989,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4090",
+  "text": [],
+  "clues": "NYCHA red-brick tower complex with tall glass skyscrapers visible in the distance; generic public housing, borough uncertain.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.45,
+   "Brooklyn": 0.35,
+   "Queens": 0.05,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.713,
+  "lon": -73.984,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4091",
+  "text": [
+   "50"
+  ],
+  "clues": "Multi-lane parkway lined with mature trees and a 50 mph-type sign, with a parallel roadway; resembles Grand Central / Cross Island Parkway in eastern Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.1,
+   "Queens": 0.6,
+   "Bronx": 0.15,
+   "Staten Island": 0.13
+  },
+  "neighborhood": "Kew Gardens Hills",
+  "lat": 40.73,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4092",
+  "text": [
+   "KAMS DISCOUNT",
+   "SODA BEER CANDY COFFEE SNACKS",
+   "321 E"
+  ],
+  "clues": "Tenement walk-ups with fire escapes facing NYCHA brick towers; a deli awning with '321 E' address suggests an East Side Manhattan street, East Harlem style.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.07,
+   "Queens": 0.0,
+   "Bronx": 0.13,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.788,
+  "lon": -73.944,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4093",
+  "text": [
+   "P2P Installers INC",
+   "718-484-1711",
+   "SHED HOIST SCAFFOLD"
+  ],
+  "clues": "Brick walk-ups and limestone bow-front house with stoop on a dense residential street; 718 contractor sign only; Brooklyn or Bronx look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.5,
+   "Queens": 0.15,
+   "Bronx": 0.33,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Borough Park",
+  "lat": 40.638,
+  "lon": -73.985,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4094",
+  "text": [],
+  "clues": "Detached frame and brick houses with small front yards on a quiet street; Richmond Hill / Woodhaven style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.6,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Richmond Hill",
+  "lat": 40.696,
+  "lon": -73.83,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4095",
+  "text": [
+   "NEW YORK WE GOT YOU",
+   "SHULMAN & HILL"
+  ],
+  "clues": "Wide avenue with green ornamental lampposts, tenement walk-ups with ground-floor shops and a large brick municipal/industrial building; Bronx or north Brooklyn look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.35,
+   "Queens": 0.1,
+   "Bronx": 0.45,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Mott Haven",
+  "lat": 40.81,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4096",
+  "text": [
+   "Union Square",
+   "ROOKIE USA",
+   "Citizens",
+   "ONLY",
+   "NO STANDING Anytime",
+   "CHILDREN SLOW CROSSING",
+   "748 SOUTHERN BLVD BRONX NY 10455"
+  ],
+  "clues": "Union Square street sign with the Greenmarket stalls and the park on the east side; corner of Union Square West.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Union Square",
+  "lat": 40.7368,
+  "lon": -73.991,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4097",
+  "text": [
+   "ALPHA-GLO AUTO"
+  ],
+  "clues": "Detached frame and brick houses on a residential street with overhead wires; eastern Queens look (Queens Village / Hollis).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.7,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.715,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4098",
+  "text": [],
+  "clues": "Multi-lane expressway with concrete barriers, pedestrian overpass and green exit signs (unreadable) through wooded margins; Queens expressway look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.18,
+   "Queens": 0.5,
+   "Bronx": 0.2,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.738,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4099",
+  "text": [],
+  "clues": "Hospital complex with a pedestrian skybridge next to brick two-family houses used as medical offices; resembles the Maimonides Medical Center area.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.55,
+   "Queens": 0.2,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Borough Park",
+  "lat": 40.6395,
+  "lon": -73.9985,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

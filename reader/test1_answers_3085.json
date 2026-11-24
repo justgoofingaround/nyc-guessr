@@ -1,0 +1,390 @@
+[
+ {
+  "id": "t_3085",
+  "text": [],
+  "clues": "Two-storey brick garden-apartment co-op complex with lawns and wide tree-lined street; typical of eastern Queens (Glen Oaks/Bayside/Oakland Gardens).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.08,
+   "Queens": 0.7,
+   "Bronx": 0.15,
+   "Staten Island": 0.06
+  },
+  "neighborhood": "Oakland Gardens",
+  "lat": 40.744,
+  "lon": -73.758,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3086",
+  "text": [
+   "GROCERY",
+   "2287"
+  ],
+  "clues": "Pre-war tenements and yellow-brick two-families with a bike lane; house number 2287 on a north-south street; looks like the central Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.12,
+   "Queens": 0.08,
+   "Bronx": 0.73,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Belmont",
+  "lat": 40.854,
+  "lon": -73.888,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3087",
+  "text": [],
+  "clues": "Semi-detached brick and siding homes with awnings and low-rise apartment blocks; southern Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.25,
+   "Bronx": 0.15,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.596,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3088",
+  "text": [
+   "WOODLAWN CEMETERY + CONSERVANCY",
+   "woodlawn.org"
+  ],
+  "clues": "Woodlawn Cemetery fence and banner on the south side of an east-west street, so this is East 233rd St on the cemetery's north edge in the Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.01,
+   "Queens": 0.02,
+   "Bronx": 0.95,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Woodlawn",
+  "lat": 40.897,
+  "lon": -73.868,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3089",
+  "text": [
+   "alternative",
+   "NO PARKING"
+  ],
+  "clues": "Brick bow-front rowhouses on an east-west street with bike lane and shops; Brooklyn brownstone belt style (South Slope/Sunset Park/Bay Ridge).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.8,
+   "Queens": 0.12,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "South Slope",
+  "lat": 40.66,
+  "lon": -73.985,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3090",
+  "text": [],
+  "clues": "Pre-war brick apartment buildings and limestone townhouse with flags on a narrow side street; Upper East Side character.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.04,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.768,
+  "lon": -73.964,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3091",
+  "text": [
+   "751",
+   "A & G ELECTRIC CO. INC."
+  ],
+  "clues": "Low brick industrial buildings and warehouses with an elevated structure in the distance; generic industrial zone.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.3,
+   "Queens": 0.3,
+   "Bronx": 0.33,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Hunts Point",
+  "lat": 40.812,
+  "lon": -73.885,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3092",
+  "text": [
+   "Post Office",
+   "Mart",
+   "NAIL & SPA"
+  ],
+  "clues": "Wide avenue with bike lane, Sunoco station, post office and brown high-rise towers on a hill to the northwest; looks like the north Bronx (Kingsbridge/Riverdale) or Staten Island.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.1,
+   "Queens": 0.1,
+   "Bronx": 0.45,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Kingsbridge",
+  "lat": 40.88,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3093",
+  "text": [],
+  "clues": "Tudor-style detached houses on a divided street with grassy median; eastern Queens (Jamaica Estates/Hollis Hills/Fresh Meadows) style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.8,
+   "Bronx": 0.07,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Jamaica Estates",
+  "lat": 40.719,
+  "lon": -73.779,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3094",
+  "text": [
+   "FDR Dr SOUTH",
+   "125 St",
+   "END ROAD WORK"
+  ],
+  "clues": "On the RFK (Triborough) Bridge approach next to the Harlem River lift span, signs to 125 St and FDR Drive, Harlem River below; Randalls Island side (Manhattan borough).",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.0,
+   "Queens": 0.05,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Randalls Island",
+  "lat": 40.8015,
+  "lon": -73.9285,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3095",
+  "text": [],
+  "clues": "Two-storey brick garden apartments, small detached houses and low industrial buildings; eastern Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.6,
+   "Bronx": 0.2,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3096",
+  "text": [],
+  "clues": "Detached and semi-detached frame houses with gables on a two-way avenue; Midwood/Flatbush Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.7,
+   "Queens": 0.22,
+   "Bronx": 0.05,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.62,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3097",
+  "text": [],
+  "clues": "Garden co-op complex with internal loop roads and lawns; typical of northeastern Queens (Bayside/Glen Oaks).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.06,
+   "Queens": 0.75,
+   "Bronx": 0.14,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Bayside",
+  "lat": 40.755,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3098",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Brick public-housing towers, a playground park, and an elevated train structure to the south and west; resembles Coney Island/Gravesend in southern Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.6,
+   "Queens": 0.22,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Coney Island",
+  "lat": 40.58,
+  "lon": -73.985,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3099",
+  "text": [],
+  "clues": "Service road beside a depressed wooded parkway/expressway with overpass; suburban houses; could be the Clearview Expressway in Queens or Henry Hudson Parkway in the Bronx.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.05,
+   "Queens": 0.5,
+   "Bronx": 0.3,
+   "Staten Island": 0.13
+  },
+  "neighborhood": "Oakland Gardens",
+  "lat": 40.742,
+  "lon": -73.778,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3100",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Brick semi-detached two-families with garages under; northeastern Queens (Fresh Meadows/Bayside) style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.6,
+   "Bronx": 0.22,
+   "Staten Island": 0.06
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.74,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3101",
+  "text": [],
+  "clues": "Wide boulevard beside beige high-rise co-op towers and multi-level parking garages with open land opposite; resembles Co-op City in the northeast Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.2,
+   "Queens": 0.07,
+   "Bronx": 0.67,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Co-op City",
+  "lat": 40.872,
+  "lon": -73.829,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3102",
+  "text": [],
+  "clues": "Six-storey brick co-op apartment buildings opposite detached houses, bike lane; central/northeast Queens (Kew Gardens Hills/Fresh Meadows) style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.72,
+   "Bronx": 0.12,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Kew Gardens Hills",
+  "lat": 40.73,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3103",
+  "text": [
+   "EMERGENCY",
+   "TEMPORARY BOILER RENTALS",
+   "718"
+  ],
+  "clues": "Pre-war brick apartment houses mixed with detached houses and new brick-faced homes; Midwood/Gravesend Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.17,
+   "Bronx": 0.06,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.615,
+  "lon": -73.965,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3104",
+  "text": [],
+  "clues": "Winding two-lane park drive through dense woods with a path; a large city park, nothing specific.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.2,
+   "Queens": 0.35,
+   "Bronx": 0.25,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Forest Park",
+  "lat": 40.703,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

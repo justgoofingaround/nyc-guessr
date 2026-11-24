@@ -1,0 +1,387 @@
+[
+ {
+  "id": "t_5060",
+  "text": [
+   "JUNIOR HIGH SCHOOL 192",
+   "Q4"
+  ],
+  "clues": "Junior High School 192 sign with a Q4 bus stop; detached frame houses typical of southeast Queens (JHS 192 Linden, St. Albans/Hollis).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.95,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "St. Albans / Hollis",
+  "lat": 40.7035,
+  "lon": -73.751,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5061",
+  "text": [],
+  "clues": "Brownstone row houses with tree-lined street and a school building; classic brownstone Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.7,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.675,
+  "lon": -73.979,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5062",
+  "text": [],
+  "clues": "Vinyl-sided three-storey row houses next to low brick industrial buildings; North Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.75,
+   "Queens": 0.2,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Williamsburg / Greenpoint",
+  "lat": 40.718,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5063",
+  "text": [
+   "NYPD POLICE",
+   "GOURMET DELI"
+  ],
+  "clues": "Pre-war six-storey brick apartment blocks with scaffolding and a modern institutional building; dense Bronx/Upper Manhattan apartment look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.1,
+   "Queens": 0.1,
+   "Bronx": 0.5,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.832,
+  "lon": -73.919,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5064",
+  "text": [
+   "La Cocina del Sol",
+   "RESTAURANT",
+   "CAFE"
+  ],
+  "clues": "Wide avenue lined with five-storey pre-war tenements and a hill to the west; West Bronx apartment look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.05,
+   "Queens": 0.05,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Fordham / University Heights",
+  "lat": 40.86,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5065",
+  "text": [],
+  "clues": "Elevated expressway with the Hell Gate rail viaduct to the east, the RFK/Triborough suspension span and Manhattan skyline to the south, and housing towers to the west: Bruckner Expressway approach in Port Morris.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.0,
+   "Queens": 0.07,
+   "Bronx": 0.85,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Port Morris / Mott Haven",
+  "lat": 40.806,
+  "lon": -73.915,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5066",
+  "text": [
+   "MTA",
+   "SLOW DOWN"
+  ],
+  "clues": "MTA bus depot with articulated bus across the street from a small fenced cemetery in a low industrial area; depot not identified.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.18,
+   "Queens": 0.4,
+   "Bronx": 0.2,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Maspeth / Ridgewood",
+  "lat": 40.715,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5067",
+  "text": [
+   "529"
+  ],
+  "clues": "One-storey brick warehouses on a wide industrial street with overhead wires; outer-borough industrial zone.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.3,
+   "Queens": 0.4,
+   "Bronx": 0.22,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5068",
+  "text": [
+   "CALL BOX"
+  ],
+  "clues": "Wide concrete highway through parkland with high-rise towers to the north; Bronx expressway near parkland.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.2,
+   "Queens": 0.3,
+   "Bronx": 0.45,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Pelham Bay",
+  "lat": 40.855,
+  "lon": -73.83,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5069",
+  "text": [
+   "DAHILL Rd",
+   "15 Av",
+   "Hebrew lettering on school facade"
+  ],
+  "clues": "Street signs Dahill Rd and 15 Av at a Hasidic yeshiva building: Borough Park, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.97,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Borough Park",
+  "lat": 40.633,
+  "lon": -73.983,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5070",
+  "text": [],
+  "clues": "Inside a large cemetery with mausoleums, a chapel spire and lane parking; cemetery not identified.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.3,
+   "Bronx": 0.3,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Woodlawn",
+  "lat": 40.889,
+  "lon": -73.872,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5071",
+  "text": [
+   "Life Storage"
+  ],
+  "clues": "Industrial block beside a large elevated steel highway viaduct with a Life Storage building; outer-borough industrial waterfront area.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.4,
+   "Queens": 0.3,
+   "Bronx": 0.25,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Sunset Park",
+  "lat": 40.66,
+  "lon": -74.0,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5072",
+  "text": [],
+  "clues": "Two-way Manhattan avenue lined with large brick residential towers set in lawns; looks like Lincoln Towers on West End Avenue.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.04,
+   "Queens": 0.03,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lincoln Square / Upper West Side",
+  "lat": 40.776,
+  "lon": -73.988,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5073",
+  "text": [],
+  "clues": "Tree-lined narrow street of five-storey tenements with fire escapes and graffiti; East Village / Lower East Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.75,
+   "Brooklyn": 0.2,
+   "Queens": 0.02,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Village",
+  "lat": 40.725,
+  "lon": -73.982,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5074",
+  "text": [],
+  "clues": "Brick semi-attached houses and garages with an elevated train line visible to the north; outer-borough rowhouse area.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.4,
+   "Bronx": 0.37,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.683,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5075",
+  "text": [],
+  "clues": "Converted brick and concrete factory loft buildings lining a narrow street; North/Downtown Brooklyn loft district look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.65,
+   "Queens": 0.07,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg / Clinton Hill",
+  "lat": 40.7,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5076",
+  "text": [],
+  "clues": "Wide two-lane street with brick attached and semi-detached houses with garages and low brick apartment buildings; southern Brooklyn / Queens residential look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.35,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Gravesend / Marine Park",
+  "lat": 40.605,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5077",
+  "text": [],
+  "clues": "Tudor-style attached brick row houses with an eight-storey brick apartment building on the corner; Flatbush/Midwood or central Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midwood / Flatbush",
+  "lat": 40.63,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5078",
+  "text": [],
+  "clues": "Mix of brick attached houses with garages and frame houses, a yard of school buses behind a fence, graffiti on a warehouse wall; outer Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.55,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Ozone Park / Maspeth",
+  "lat": 40.68,
+  "lon": -73.85,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5079",
+  "text": [
+   "CALLAHEAD"
+  ],
+  "clues": "Tree-lined brownstone street with a modern four-storey brick apartment building; brownstone Brooklyn (or Harlem) look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.65,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bedford-Stuyvesant / Clinton Hill",
+  "lat": 40.685,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

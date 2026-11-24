@@ -1,0 +1,381 @@
+[
+ {
+  "id": "t_3625",
+  "text": [],
+  "clues": "On the Manhattan Bridge roadway at the Brooklyn end: Clock Tower building and Dumbo lofts below, Brooklyn Bridge and Lower Manhattan to the west, Williamsburg Bridge up-river.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.72,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Dumbo (Manhattan Bridge)",
+  "lat": 40.702,
+  "lon": -73.99,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3626",
+  "text": [],
+  "clues": "New mid-rise brick infill and older walk-ups on a tree-lined one-way street with a bike lane; generic Brooklyn/Bronx look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.45,
+   "Queens": 0.2,
+   "Bronx": 0.28,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.645,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3627",
+  "text": [],
+  "clues": "Rows of semi-detached Tudor-gabled brick houses with awnings and porches, typical of East Flatbush / Canarsie.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.7,
+   "Queens": 0.2,
+   "Bronx": 0.08,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.645,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3628",
+  "text": [],
+  "clues": "Detached Cape Cod and colonial houses with lawns, suburban eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.8,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.725,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3629",
+  "text": [],
+  "clues": "Detached houses facing a park with ballfields and plane trees; eastern Queens suburban look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.08,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.715,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3630",
+  "text": [],
+  "clues": "Two-family brick houses with garages, wide avenue with a restaurant corner; northeastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.75,
+   "Bronx": 0.07,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Whitestone",
+  "lat": 40.78,
+  "lon": -73.81,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3631",
+  "text": [],
+  "clues": "Park road beside turf soccer fields, RFK (Triborough) Bridge to the east, river and Manhattan skyline to the west: Randall's/Wards Island.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.02,
+   "Queens": 0.08,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Randall's Island / Wards Island",
+  "lat": 40.787,
+  "lon": -73.929,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3632",
+  "text": [],
+  "clues": "Multi-lane highway with industrial lots, shipping containers and a building spanning the road; airport or port fringe.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "JFK Airport area",
+  "lat": 40.665,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3633",
+  "text": [
+   "NYPD",
+   "Tyler Av"
+  ],
+  "clues": "NYPD vehicle facility next to brick row houses; street sign appears to read Tyler Av, which runs by 58 St in Woodside/Maspeth.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.8,
+   "Bronx": 0.06,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Woodside / Maspeth",
+  "lat": 40.7375,
+  "lon": -73.9065,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3634",
+  "text": [
+   "SCHOOL"
+  ],
+  "clues": "Attached brick row houses with garages and awnings, tree-lined; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.65,
+   "Queens": 0.25,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.6,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3635",
+  "text": [
+   "800-800-1717",
+   "ONLY",
+   "ISLAND REDI-MIX",
+   "Staten Island, NY",
+   "Bagel",
+   "Shell"
+  ],
+  "clues": "Big blue-and-white warehouse with an 800 number, Shell station, old brick walk-ups; concrete trucks are mobile. Inner Brooklyn industrial-edge look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.55,
+   "Queens": 0.25,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Williamsburg / Greenpoint",
+  "lat": 40.72,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3636",
+  "text": [],
+  "clues": "Detached frame houses with porches and driveways; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Hollis / St. Albans",
+  "lat": 40.705,
+  "lon": -73.765,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3637",
+  "text": [],
+  "clues": "Sided semi-attached townhouses with driveways and a scaffolded school building; Staten Island look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.15,
+   "Bronx": 0.03,
+   "Staten Island": 0.7
+  },
+  "neighborhood": "New Springville",
+  "lat": 40.585,
+  "lon": -74.155,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3638",
+  "text": [
+   "ROAD NARROWS",
+   "25 M.P.H."
+  ],
+  "clues": "Garden apartments, low commercial buildings and overhead wires; Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.7,
+   "Bronx": 0.13,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.75,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3639",
+  "text": [
+   "1892"
+  ],
+  "clues": "Directly under the Queensboro Bridge approach on Vernon Blvd with the 1892 terra-cotta company building and Ravenswood (Big Allis) stacks to the north.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.01,
+   "Queens": 0.92,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Long Island City (Queensbridge)",
+  "lat": 40.7555,
+  "lon": -73.9455,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3640",
+  "text": [],
+  "clues": "Graffiti-covered walls and multi-storey brick loft factories on a parked-up side street; East Williamsburg / Bushwick industrial look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.68,
+   "Queens": 0.22,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.711,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3641",
+  "text": [],
+  "clues": "Newer two-family brick and sided houses with lawns and wide driveways; northeast Queens / southeast Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Whitestone",
+  "lat": 40.785,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3642",
+  "text": [],
+  "clues": "Pre-war apartment buildings on a service road beside a tree-lined mall with benches and a wide boulevard to the south: Eastern Parkway.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.82,
+   "Queens": 0.03,
+   "Bronx": 0.11,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Crown Heights (Eastern Parkway)",
+  "lat": 40.671,
+  "lon": -73.945,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3643",
+  "text": [
+   "END"
+  ],
+  "clues": "Dead-end cul-de-sac of small Cape Cods with lawns; far eastern Queens (Bellerose / Glen Oaks) look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.82,
+   "Bronx": 0.03,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Bellerose",
+  "lat": 40.735,
+  "lon": -73.72,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3644",
+  "text": [],
+  "clues": "Wide avenue with old frame houses mixed with mid-rise brick apartment buildings; Midwood/Flatbush look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.35,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.615,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

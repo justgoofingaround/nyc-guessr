@@ -1,0 +1,381 @@
+[
+ {
+  "id": "t_5080",
+  "text": [],
+  "clues": "Six-storey prewar brick co-ops and a new glass-balcony tower at a wide one-way intersection; typical Rego Park / Elmhurst look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.2,
+   "Queens": 0.6,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.727,
+  "lon": -73.862,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5081",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Prewar six-storey brick walk-ups with fire escapes on hilly two-way street; Bronx look (Kingsbridge / University Heights).",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.1,
+   "Queens": 0.12,
+   "Bronx": 0.6,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Kingsbridge Heights",
+  "lat": 40.87,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5082",
+  "text": [],
+  "clues": "Wooded estate-like lane without curbs, split-rail fence and colonial houses with stone walls; Fieldston / Riverdale look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.03,
+   "Queens": 0.2,
+   "Bronx": 0.55,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Fieldston",
+  "lat": 40.893,
+  "lon": -73.902,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5083",
+  "text": [
+   "FedEx Ground"
+  ],
+  "clues": "Brick row houses with garages under front stoops and a low-rise co-op with sycamores; southern Brooklyn or Queens style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.5,
+   "Queens": 0.38,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.596,
+  "lon": -73.976,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5084",
+  "text": [],
+  "clues": "Two-lane park drive with a low stone parapet wall over wooded slope; resembles Fort Tryon Park / northern Manhattan park drives.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.45,
+   "Brooklyn": 0.15,
+   "Queens": 0.1,
+   "Bronx": 0.25,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Fort Tryon Park",
+  "lat": 40.8615,
+  "lon": -73.9315,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5085",
+  "text": [],
+  "clues": "Industrial blocks with an old red factory with water tower, an electrical substation with stacks, and an elevated steel rail viaduct to the west/northwest; Port Morris or western Queens industrial look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.2,
+   "Queens": 0.35,
+   "Bronx": 0.4,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Port Morris",
+  "lat": 40.803,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5086",
+  "text": [],
+  "clues": "Detached Dutch-colonial and Tudor houses with lawns and overhead wires; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.715,
+  "lon": -73.75,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5087",
+  "text": [],
+  "clues": "Victorian frame houses with porches next to brownstones and a large industrial loft building; Flatbush / East Flatbush look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.75,
+   "Queens": 0.15,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.65,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5088",
+  "text": [
+   "U-HAUL"
+  ],
+  "clues": "Tree-lined side street with brownstone rowhouses and limestone prewar apartment buildings; Upper West Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.1,
+   "Queens": 0.02,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.787,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5089",
+  "text": [
+   "718.484.1721",
+   "SPEED-HOIST SCAFFOLD"
+  ],
+  "clues": "Brick-and-terracotta school building under sidewalk shed on a tree-lined street with brownstones; Brooklyn brownstone-belt look (phone number is the scaffold contractor's).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.6,
+   "Queens": 0.07,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.672,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5090",
+  "text": [
+   "END"
+  ],
+  "clues": "Two-storey garden-apartment courts with lawns and curving private roads; Oakland Gardens / Bayside / Glen Oaks look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.7,
+   "Bronx": 0.12,
+   "Staten Island": 0.13
+  },
+  "neighborhood": "Oakland Gardens",
+  "lat": 40.745,
+  "lon": -73.755,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5091",
+  "text": [],
+  "clues": "Brick and limestone bowfront rowhouses with ornamental iron fences plus frame houses; Ridgewood / Bushwick border look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.55,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Ridgewood",
+  "lat": 40.703,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5092",
+  "text": [
+   "LION MART",
+   "222"
+  ],
+  "clues": "Tall postwar residential towers above walk-up tenements with fire escapes, sidewalk shed; Upper East Side / Yorkville look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Yorkville",
+  "lat": 40.778,
+  "lon": -73.951,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5093",
+  "text": [
+   "SPEED BUMP",
+   "15"
+  ],
+  "clues": "Wide boulevard with painted median and bike lane lined by detached brick-and-frame houses with lawns; Marine Park / southern Brooklyn or eastern Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.4,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Marine Park",
+  "lat": 40.607,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5094",
+  "text": [
+   "maquette"
+  ],
+  "clues": "Low white warehouses with roll-up doors, a high-voltage transmission tower and a smokestack; Maspeth / LIC industrial look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.28,
+   "Queens": 0.45,
+   "Bronx": 0.23,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.725,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5095",
+  "text": [],
+  "clues": "Detached frame and brick houses on a street ending at a sunken highway or rail cut with concrete walls; Richmond Hill / Woodhaven or Midwood rail-cut look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.5,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Richmond Hill",
+  "lat": 40.695,
+  "lon": -73.835,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5096",
+  "text": [],
+  "clues": "Rows of 1970s-80s three-storey brick houses with garages and awnings, a public-housing tower to the north; Castle Hill / Soundview or Canarsie look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.35,
+   "Queens": 0.15,
+   "Bronx": 0.45,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Castle Hill",
+  "lat": 40.82,
+  "lon": -73.85,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5097",
+  "text": [],
+  "clues": "Very leafy street with large old oaks, big detached houses with tile roofs, hedges and white vinyl fences; Midwood / Ditmas Park or Jamaica Estates look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.43,
+   "Bronx": 0.07,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.63,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5098",
+  "text": [],
+  "clues": "Botanical-garden lawns with willows and flower beds, low jet overhead suggesting LaGuardia approach; possibly Queens Botanical Garden.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.2,
+   "Queens": 0.45,
+   "Bronx": 0.25,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Flushing (Queens Botanical Garden)",
+  "lat": 40.7505,
+  "lon": -73.8285,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5099",
+  "text": [],
+  "clues": "Suburban office/warehouse park with loading docks, surface parking and an extended-stay style hotel; Staten Island corporate park or Queens airport-area look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.13,
+   "Queens": 0.35,
+   "Bronx": 0.1,
+   "Staten Island": 0.4
+  },
+  "neighborhood": "Bloomfield",
+  "lat": 40.62,
+  "lon": -74.17,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

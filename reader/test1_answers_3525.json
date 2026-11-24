@@ -1,0 +1,411 @@
+[
+ {
+  "id": "t_3525",
+  "text": [],
+  "clues": "White-steepled colonial church on a corner lot with Brooklyn-style rowhouses and a new mid-rise; looks like eastern Brooklyn (possibly New Lots Reformed Church area).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.72,
+   "Queens": 0.15,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "East New York",
+  "lat": 40.6677,
+  "lon": -73.888,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3526",
+  "text": [
+   "NOSTRO FOOD, INC.",
+   "1345 HALSEY ST",
+   "BROOKLYN NY 11237"
+  ],
+  "clues": "Food truck with a Halsey St, Brooklyn 11237 address parked by a red-brick industrial building amid new balcony apartments typical of Bushwick.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.8,
+   "Queens": 0.15,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.696,
+  "lon": -73.908,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3527",
+  "text": [
+   "HAPPY SPA",
+   "Atlantic",
+   "Uncle D",
+   "Steinway F",
+   "REALTY EXECUTIVES TODAY",
+   "TALK TO US!",
+   "Selling, Investing & Renting",
+   "Drivers: Protect Our Pedestrians and Cyclists"
+  ],
+  "clues": "Queens commercial street with 4-storey brick apartments over shops, a 'Steinway' business and Queens-style hyphenated address numbers; likely Steinway St in Astoria.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.12,
+   "Queens": 0.8,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.756,
+  "lon": -73.9195,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3528",
+  "text": [],
+  "clues": "Interior paths of a NYCHA tower-in-the-park development; no text.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.33,
+   "Queens": 0.12,
+   "Bronx": 0.23,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "unknown NYCHA houses",
+  "lat": 40.69,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3529",
+  "text": [],
+  "clues": "Low-density mix of detached frame houses and brick attached rows with awnings; outer-borough residential.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.38,
+   "Bronx": 0.37,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Throgs Neck",
+  "lat": 40.823,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3530",
+  "text": [],
+  "clues": "Divided parkway running north-south with a wooden fence and a bay immediately to the east: Cross Island Parkway along Little Neck Bay.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.82,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bayside",
+  "lat": 40.774,
+  "lon": -73.774,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3531",
+  "text": [
+   "Welcome to 721M Manhattan Occupational Training Center",
+   "ONLY",
+   "GRACEFULLY",
+   "New York City Bus",
+   "Mental health doesn't..."
+  ],
+  "clues": "School sign for 721M Manhattan Occupational Training Center, NYCHA towers and a Starbucks on a wide avenue on the Lower East Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.93,
+   "Brooklyn": 0.04,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.7215,
+  "lon": -73.985,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3532",
+  "text": [],
+  "clues": "Vinyl and brick 3-storey rowhouses with stoops and ginkgo trees, typical of Bushwick/Ridgewood.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.65,
+   "Queens": 0.3,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.695,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3533",
+  "text": [
+   "GREENWICH COURT",
+   "117 WEST 13TH STREET",
+   "SINCLAIR",
+   "DANGER",
+   "15"
+  ],
+  "clues": "Awning reads Greenwich Court, 117 West 13th Street, in Greenwich Village with prewar brick buildings.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.0,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Greenwich Village",
+  "lat": 40.7372,
+  "lon": -73.9985,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3534",
+  "text": [
+   "ONE WAY",
+   "STOP"
+  ],
+  "clues": "Detached frame and brick houses with semi-attached brick rows and overhead wires; eastern Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.55,
+   "Bronx": 0.15,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Whitestone",
+  "lat": 40.78,
+  "lon": -73.83,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3535",
+  "text": [],
+  "clues": "Block of detached brick houses with arched windows and London planes; south Brooklyn or Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.35,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Marine Park",
+  "lat": 40.61,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3536",
+  "text": [
+   "TACO BELL",
+   "Drive Thru",
+   "LOGAN BUS CO"
+  ],
+  "clues": "Taco Bell drive-thru on a wide avenue with a railroad overpass and a Logan Bus Co depot; looks like Atlantic Ave in Ozone Park/Woodhaven.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.689,
+  "lon": -73.846,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3537",
+  "text": [
+   "1915",
+   "Drivers: Protect Our Pedestrians and Cyclists"
+  ],
+  "clues": "Prewar 6-storey brick apartment buildings with a four-digit address; typical West Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.15,
+   "Queens": 0.05,
+   "Bronx": 0.64,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Morris Heights",
+  "lat": 40.848,
+  "lon": -73.908,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3538",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Brick 2-3 family houses with garages and vinyl rowhouses; outer-borough residential.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.4,
+   "Bronx": 0.33,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3539",
+  "text": [
+   "A7 TRANSPORT"
+  ],
+  "clues": "Tall public-housing slab towers beside vacant lots and low industrial buildings; could be Coney Island, Rockaway or Bronx.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.4,
+   "Queens": 0.25,
+   "Bronx": 0.25,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Coney Island",
+  "lat": 40.577,
+  "lon": -73.988,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3540",
+  "text": [],
+  "clues": "Victorian frame houses with porches and a large construction shed; Flatbush/Midwood look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.65,
+   "Queens": 0.25,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.632,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3541",
+  "text": [],
+  "clues": "Narrow tree-lined side street of 5-storey brick tenements with a new school-like building; Manhattan Upper East Side/Yorkville look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.12,
+   "Queens": 0.03,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Yorkville",
+  "lat": 40.775,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3542",
+  "text": [],
+  "clues": "Red-brick warehouses and loft conversions with a tall power-plant smokestack to the east; Brooklyn waterfront industrial area (Vinegar Hill/Navy Yard guess).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.65,
+   "Queens": 0.27,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Vinegar Hill",
+  "lat": 40.703,
+  "lon": -73.984,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3543",
+  "text": [
+   "Starbucks Coffee",
+   "More Activities"
+  ],
+  "clues": "Hexagonal pavers, Roosevelt Island subway station headhouse, Queensboro Bridge to the south-west and Midtown skyline across the East River: Roosevelt Island Main St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.01,
+   "Queens": 0.03,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Roosevelt Island",
+  "lat": 40.7592,
+  "lon": -73.953,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3544",
+  "text": [
+   "MAYA PHARMACY",
+   "172 Watkins St",
+   "STORE FOR RENT",
+   "917-215-1944",
+   "I DO NOT PARK HERE",
+   "END"
+  ],
+  "clues": "Pharmacy awning with 172 Watkins St address beside a pedestrian plaza and NYCHA towers: Watkins St in Brownsville.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.93,
+   "Queens": 0.02,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Brownsville",
+  "lat": 40.669,
+  "lon": -73.9055,
+  "basis": "text",
+  "confidence": "high"
+ }
+]

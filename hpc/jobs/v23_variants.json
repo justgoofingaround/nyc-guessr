@@ -1,0 +1,131 @@
+{
+ "g_a": [
+  "m950",
+  {
+   "backbone": "pe_l",
+   "freeze_blocks": 4,
+   "lp_epochs": 40,
+   "seed": 1,
+   "epochs": 2,
+   "locs_fixed": 64,
+   "fold": 0,
+   "eval_every": 1,
+   "eval_steps": 100,
+   "lr": 1e-05,
+   "lr_head": 2e-05
+  }
+ ],
+ "g_b": [
+  "m951",
+  {
+   "backbone": "pe_l",
+   "freeze_blocks": 4,
+   "lp_epochs": 40,
+   "seed": 1,
+   "epochs": 2,
+   "locs_fixed": 64,
+   "fold": 0,
+   "eval_every": 1,
+   "eval_steps": 100,
+   "lr": 2e-05,
+   "lr_head": 2e-05
+  }
+ ],
+ "g_c": [
+  "m952",
+  {
+   "backbone": "pe_l",
+   "freeze_blocks": 4,
+   "lp_epochs": 40,
+   "seed": 1,
+   "epochs": 2,
+   "locs_fixed": 64,
+   "fold": 0,
+   "eval_every": 1,
+   "eval_steps": 100,
+   "lr": 5e-05,
+   "lr_head": 2e-05
+  }
+ ],
+ "g_d": [
+  "m953",
+  {
+   "backbone": "pe_l",
+   "freeze_blocks": 4,
+   "lp_epochs": 40,
+   "seed": 1,
+   "epochs": 2,
+   "locs_fixed": 64,
+   "fold": 0,
+   "eval_every": 1,
+   "eval_steps": 100,
+   "lr": 1e-05,
+   "lr_head": 0.0001
+  }
+ ],
+ "g_e": [
+  "m954",
+  {
+   "backbone": "pe_l",
+   "freeze_blocks": 24,
+   "lp_epochs": 40,
+   "seed": 1,
+   "epochs": 2,
+   "locs_fixed": 64,
+   "fold": 0,
+   "eval_every": 1,
+   "eval_steps": 100,
+   "lr": 1e-05,
+   "lr_head": 2e-05
+  }
+ ],
+ "g_g": [
+  "m955",
+  {
+   "backbone": "pe_l",
+   "freeze_blocks": 4,
+   "lp_epochs": 40,
+   "seed": 1,
+   "epochs": 2,
+   "locs_fixed": 64,
+   "fold": 0,
+   "eval_every": 1,
+   "eval_steps": 100,
+   "lr": 2e-05,
+   "lr_head": 0.0
+  }
+ ],
+ "g_f": [
+  "m956",
+  {
+   "backbone": "pe_l",
+   "freeze_blocks": 4,
+   "lp_epochs": 40,
+   "seed": 1,
+   "epochs": 2,
+   "locs_fixed": 64,
+   "fold": 0,
+   "eval_every": 1,
+   "eval_steps": 100,
+   "lr": 2e-05,
+   "lr_head": 2e-05,
+   "w_con": 0
+  }
+ ],
+ "g_h": [
+  "m957",
+  {
+   "backbone": "pe_l",
+   "freeze_blocks": 4,
+   "lp_epochs": 40,
+   "seed": 1,
+   "epochs": 2,
+   "locs_fixed": 64,
+   "fold": 0,
+   "eval_every": 1,
+   "eval_steps": 100,
+   "lr": 3e-06,
+   "lr_head": 1e-05
+  }
+ ]
+}

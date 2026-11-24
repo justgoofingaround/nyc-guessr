@@ -1,0 +1,8 @@
+# Final mixes of the evening with EVERY x7 head (hpc/mix/tmp_mk_s11.sh), run as a queue task so that the node stays alive for them (the mixes need its RAM).
+# Waits until the last head / extraction task of the queue is done, then builds three mixes in parallel (~15 min, both GPUs idle: must stay under the reaper's ~20 min).
+n=0; while ls $ROOT/queue/.run_*_k[0-8]_* > /dev/null 2>&1 && [ $n -lt 180 ]; do sleep 10; n=$((n + 1)); done
+cd $ROOT; ls frozen/x7_0 frozen/x7_1 | tr '\n' ' '; echo
+(NAME=s12a LF=0.1 source tmp_mk_s11.sh) > logs/mk_s12a.log 2>&1 &
+(NAME=s12b LF=1 source tmp_mk_s11.sh) > logs/mk_s12b.log 2>&1 &
+(NAME=s12c LF=0 source tmp_mk_s11.sh) > logs/mk_s12c.log 2>&1 &
+wait; grep -h "wrote" logs/mk_s12a.log logs/mk_s12b.log logs/mk_s12c.log | cut -c1-120

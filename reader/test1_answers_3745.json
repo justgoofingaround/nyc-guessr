@@ -1,0 +1,394 @@
+[
+ {
+  "id": "t_3745",
+  "text": [],
+  "clues": "Detached frame and brick single-family houses with overhead wires, flat low-rise suburban grid typical of southeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Cambria Heights",
+  "lat": 40.693,
+  "lon": -73.738,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3746",
+  "text": [
+   "SUBWAY"
+  ],
+  "clues": "Under a blue-steel elevated expressway beside a big-box mall with a Subway; west view shows a park and tall residential towers across the river - Gateway Center at Bronx Terminal Market under the Major Deegan, looking at Harlem towers.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.03,
+   "Queens": 0.05,
+   "Bronx": 0.75,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Concourse / Bronx Terminal Market",
+  "lat": 40.823,
+  "lon": -73.9315,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3747",
+  "text": [],
+  "clues": "Brownstone and brick rowhouses with stoops mixed with pre-war apartment buildings, yellow cab, painted bike lane: Manhattan residential side street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.18,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.772,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3748",
+  "text": [],
+  "clues": "Detached suburban houses with driveways and garages, wide quiet streets with overhead wires; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.65,
+   "Bronx": 0.07,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Bellerose",
+  "lat": 40.73,
+  "lon": -73.725,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3749",
+  "text": [
+   "BUMP"
+  ],
+  "clues": "Tree-lined brownstone and red-brick apartment street with a painted bike lane and brownstone garages: brownstone Brooklyn, likely Brooklyn Heights/Cobble Hill.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.75,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Brooklyn Heights",
+  "lat": 40.694,
+  "lon": -73.994,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3750",
+  "text": [],
+  "clues": "Two-family vinyl-sided and brick attached houses with stoops on a London plane-lined street; Astoria/Ridgewood style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.38,
+   "Queens": 0.55,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.768,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3751",
+  "text": [],
+  "clues": "Park with a small brick comfort station and ball fields opposite low detached houses; outer-borough suburban edge, no text.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.35,
+   "Bronx": 0.05,
+   "Staten Island": 0.35
+  },
+  "neighborhood": "unknown",
+  "lat": 40.6,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3752",
+  "text": [
+   "WHIZ FRENCH CLEANERS",
+   "EST. 1956",
+   "ALL WORK DONE ON OUR PREMISES",
+   "Convenience",
+   "CLEANERS",
+   "ONE WAY"
+  ],
+  "clues": "Six-storey pre-war brick apartment buildings with fire escapes, school bus, church spire behind a fenced churchyard: Brooklyn apartment district (Kensington/Flatbush/Bay Ridge look).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.55,
+   "Queens": 0.25,
+   "Bronx": 0.12,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kensington",
+  "lat": 40.638,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3753",
+  "text": [
+   "Winters St",
+   "DEAD END",
+   "SPEED LIMIT 25",
+   "UNIVERSOUL CIRCUS"
+  ],
+  "clues": "Street sign Winters St at a corner with a post office and low-rise school building, overhead wires, mixed 3-storey brick apartments; I cannot place Winters St confidently, outer-borough look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.25,
+   "Bronx": 0.15,
+   "Staten Island": 0.4
+  },
+  "neighborhood": "North Shore",
+  "lat": 40.63,
+  "lon": -74.13,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3754",
+  "text": [],
+  "clues": "Tree-lined street of detached Tudor/colonial frame houses with driveways and rear garages; Queens Village/Hollis style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.718,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3755",
+  "text": [],
+  "clues": "Schoolyard and large institutional building beside newer 3-family brick houses with balconies and older 6-storey apartments: Queens/Bronx mixed look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.4,
+   "Bronx": 0.35,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "East Elmhurst",
+  "lat": 40.76,
+  "lon": -73.87,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3756",
+  "text": [],
+  "clues": "Rows of brick Cape Cod houses with lawns and driveways, typical of eastern/southeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.85,
+   "Bronx": 0.03,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Bellerose / Queens Village",
+  "lat": 40.725,
+  "lon": -73.73,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3757",
+  "text": [
+   "HEAVENLY MARKET",
+   "24 Hours",
+   "TEL 646-707-0242",
+   "277 BROADWAY NY NY 10007",
+   "TRIBECA HAIR STUDIO",
+   "PRIME"
+  ],
+  "clues": "Scaffold sign 277 Broadway NY NY 10007 and Tribeca Hair Studio, with the Municipal Building at the end of the street to the east: Chambers St just west of Broadway.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Tribeca / Civic Center",
+  "lat": 40.7147,
+  "lon": -74.0072,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3758",
+  "text": [],
+  "clues": "Detached colonial frame houses on sloping lots with Belgian-block curbs and overhead wires: Staten Island North Shore hills look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.25,
+   "Bronx": 0.1,
+   "Staten Island": 0.6
+  },
+  "neighborhood": "Westerleigh",
+  "lat": 40.62,
+  "lon": -74.13,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3759",
+  "text": [
+   "WARNING"
+  ],
+  "clues": "Long brownstone-block railroad embankment wall along a narrow street opposite old brick tenements and new mid-rises; old rail embankment in a tenement district.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.3,
+   "Queens": 0.1,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Mott Haven",
+  "lat": 40.808,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3760",
+  "text": [
+   "BUMP"
+  ],
+  "clues": "Newer attached rowhouses with garages beside an older tenement, and a school under a sidewalk shed: central/east Brooklyn infill look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.7,
+   "Queens": 0.1,
+   "Bronx": 0.18,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.695,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3761",
+  "text": [
+   "LAUNDRY ROOM"
+  ],
+  "clues": "Six-storey pre-war brick apartments, new mid-rise, a Gothic school/church and a painted bike lane: dense Brooklyn or Bronx apartment district.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.45,
+   "Queens": 0.15,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.67,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3762",
+  "text": [],
+  "clues": "Brick church opposite a fenced playground, bike lane, low industrial buildings and apartment blocks; north Brooklyn mixed industrial look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.5,
+   "Queens": 0.25,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.71,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3763",
+  "text": [
+   "amazon",
+   "GIANT BIG APPLE BE"
+  ],
+  "clues": "Large Amazon facility with a Citi Bike dock in a low industrial district with murals; Citi Bike coverage suggests western Queens (Astoria/LIC) or Brooklyn.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.5,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria / Long Island City",
+  "lat": 40.76,
+  "lon": -73.935,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3764",
+  "text": [],
+  "clues": "Two-storey brick garden-apartment complexes on lawns along a wide tree-lined street: eastern Queens garden apartments (Fresh Meadows/Bayside/Glen Oaks).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.7,
+   "Bronx": 0.15,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

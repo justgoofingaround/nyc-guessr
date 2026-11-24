@@ -1,0 +1,2 @@
+# 60/40 split: which share of the queries should be pseudo-labelled for single-backbone heads? PE-L heads with the top 50% and the top 90% of the r3 labels (75%: h1_c40r3_a.task).
+for f in 50 90; do py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --holdout 2 --pseudo $ROOT/pseudo/ps_cv40_r3_f$f.npz --seeds 2 --save_dir $ROOT/frozen/sb40_pel_r3_f$f > $ROOT/logs/sb40r3_pel_f$f.log 2>&1; done

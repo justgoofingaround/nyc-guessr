@@ -1,0 +1,409 @@
+[
+ {
+  "id": "t_4800",
+  "text": [],
+  "clues": "Low-rise two-family brick and siding houses with front fences, overhead wires; generic outer-borough look, likely Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.3,
+   "Queens": 0.5,
+   "Bronx": 0.13,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4801",
+  "text": [
+   "PLEASE SLOW DOWN"
+  ],
+  "clues": "Brown-brick towers with notched tops to the east look like Waterside Plaza; hospital-type red brick buildings to the west (Bellevue/VA area), on a ramp beside the FDR Drive.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.03,
+   "Queens": 0.04,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kips Bay / Waterside Plaza",
+  "lat": 40.7375,
+  "lon": -73.9748,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4802",
+  "text": [],
+  "clues": "Industrial street beside a sunken highway with a fence on the retaining wall, warehouses and a cell tower; no readable text.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.3,
+   "Queens": 0.3,
+   "Bronx": 0.35,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Hunts Point",
+  "lat": 40.815,
+  "lon": -73.885,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4803",
+  "text": [],
+  "clues": "NYCHA towers; the Prison Ship Martyrs Monument column is visible down the street to the south and the dark Brooklyn Tower to the west: Whitman/Ingersoll Houses by Fort Greene Park.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.95,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Fort Greene",
+  "lat": 40.6955,
+  "lon": -73.978,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4804",
+  "text": [
+   "DT",
+   "Welcome DT",
+   "SCHOOL SPEED LIMIT 15",
+   "I AM THE"
+  ],
+  "clues": "Brick rowhouses and a modern public school with city seal; tenement block with storefronts beyond; Brooklyn brownstone-belt look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.7,
+   "Queens": 0.12,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.715,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4805",
+  "text": [],
+  "clues": "Pre-war brick apartment buildings, brick two-family with bay fronts, colorful school wall; Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.6,
+   "Queens": 0.2,
+   "Bronx": 0.12,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.645,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4806",
+  "text": [
+   "SPEED BUMP",
+   "15"
+  ],
+  "clues": "Brick rowhouses with awnings and walk-up apartment blocks, large institutional brick buildings; Brooklyn/Bronx look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.55,
+   "Queens": 0.15,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.655,
+  "lon": -73.935,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4807",
+  "text": [],
+  "clues": "Large detached Victorian and Tudor houses on lawns under big trees: Victorian Flatbush look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.15,
+   "Bronx": 0.04,
+   "Staten Island": 0.06
+  },
+  "neighborhood": "Ditmas Park",
+  "lat": 40.64,
+  "lon": -73.965,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4808",
+  "text": [
+   "STOP",
+   "LOGISTICS, INC.",
+   "AMAZON LO",
+   "USDOT"
+  ],
+  "clues": "One World Trade Center and Brookfield Place towers straight ahead to the north along a street of brick mid-rise apartments with a park at the south end: Battery Park City.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Battery Park City",
+  "lat": 40.708,
+  "lon": -74.0165,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4809",
+  "text": [],
+  "clues": "Detached Victorian and Dutch-colonial houses with porches on a tree-lined street with a bike lane: Victorian Flatbush look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.15,
+   "Bronx": 0.04,
+   "Staten Island": 0.06
+  },
+  "neighborhood": "Ditmas Park",
+  "lat": 40.638,
+  "lon": -73.966,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4810",
+  "text": [],
+  "clues": "Interior walkways of a red-brick NYCHA superblock with red-painted retaining walls; no readable text.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.35,
+   "Queens": 0.08,
+   "Bronx": 0.2,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.715,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4811",
+  "text": [
+   "UNION FOOD MART & PIZZERIA",
+   "GOOD FOOD GOOD LIFE",
+   "FORTUNE",
+   "180-22",
+   "PRECISION",
+   "Occupational",
+   "718-380-8300",
+   "WALK-IN PATIENTS",
+   "WE ACCEPT MOST MAJOR INSURANCE PLANS"
+  ],
+  "clues": "Union Food Mart and Queens-style hyphenated address 180-22 on a wide commercial road with detached houses: Union Turnpike near 180th St.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.96,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Fresh Meadows / Hillcrest",
+  "lat": 40.726,
+  "lon": -73.7875,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4812",
+  "text": [
+   "BUS ONLY",
+   "UNIVERSITY AVENUE PHARMACY",
+   "WINE & LIQUOR",
+   "PHARMACY"
+  ],
+  "clues": "University Avenue Pharmacy at a corner of a red bus-lane avenue lined with pre-war walk-ups: University Ave in the West Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.92,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morris Heights / University Heights",
+  "lat": 40.853,
+  "lon": -73.912,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4813",
+  "text": [
+   "Overall Height of Vehicle is 11'6\"",
+   "JSA"
+  ],
+  "clues": "Wide suburban arterial with wooden post-and-rail fence, open grassland and a new mid-rise building; Staten Island look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.1,
+   "Queens": 0.25,
+   "Bronx": 0.08,
+   "Staten Island": 0.55
+  },
+  "neighborhood": "New Springville",
+  "lat": 40.58,
+  "lon": -74.165,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4814",
+  "text": [
+   "Ave"
+  ],
+  "clues": "NYCHA towers opposite three-storey brick balcony apartments, elevated train at the end of the street to the west, street sign beginning 'Ave': southern Brooklyn lettered-avenue area.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.8,
+   "Queens": 0.1,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Gravesend (Marlboro Houses)",
+  "lat": 40.5935,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4815",
+  "text": [],
+  "clues": "Rows of detached frame houses with dormers and porches, ornate fences, dense wiring: Richmond Hill / Woodhaven look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Richmond Hill",
+  "lat": 40.693,
+  "lon": -73.83,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4816",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Tudor row houses with stone-studded stucco and slate roofs on a sloping street; Bay Ridge or Jackson Heights style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Bay Ridge",
+  "lat": 40.628,
+  "lon": -74.035,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4817",
+  "text": [],
+  "clues": "Inside a two-lane tiled vehicular tunnel with a catwalk; cannot tell which tunnel.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.5,
+   "Brooklyn": 0.2,
+   "Queens": 0.25,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Queens-Midtown Tunnel",
+  "lat": 40.746,
+  "lon": -73.966,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4818",
+  "text": [
+   "SPEED LIMIT 25"
+  ],
+  "clues": "Brick one/two-family houses with decorative walls and six-storey brick apartment blocks; Brooklyn/Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.618,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4819",
+  "text": [
+   "Fastrackids",
+   "JEI Learning Center",
+   "EYE",
+   "Pediatric Ophthalmology & Adult Strabismus",
+   "718-469-9933",
+   "Fresh Meadows Animal Clinic",
+   "ONLY"
+  ],
+  "clues": "Fresh Meadows Animal Clinic and low strip shops on a wide median road with a bus lane, detached houses: Fresh Meadows, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.96,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.733,
+  "lon": -73.787,
+  "basis": "text",
+  "confidence": "high"
+ }
+]

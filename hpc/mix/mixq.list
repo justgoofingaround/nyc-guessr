@@ -1,0 +1,8 @@
+# evening of 2026-11-20 (job m1): s9a members + cross-fitted generation 2. LF = weight factor of a member on the queries it was pseudo-labelled for (1 = plain decode)
+s12a LF=0.1 X7="0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25"
+s12b LF=1 X7="0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25"
+s12e LF=0.1 X7="0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17"
+s12c LF=0 X7="0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25"
+s12g LF=0.1 X7="0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25" WP=16 WX=16 WA7=8 WZ=4
+s12d LF=1 X7="0 1 2 3 4 5 6 7 8 9 10 11 12 13"
+s12h LF=0.1 WAIT="frozen/x7_0/m30.npz frozen/x7_1/m31.npz"

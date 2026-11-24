@@ -1,0 +1,19 @@
+#!/bin/bash
+# Gentle fine-tuning after the frozen-feature head, fold 0, PE-L 336 px, 2 epochs, validation every 100 steps: g_e (GPU 0), g_g (GPU 1)
+#SBATCH --job-name=v23c
+#SBATCH --account=cs_gy_6643-2026fa
+#SBATCH --partition=c24m170-a100-2
+#SBATCH --gres=gpu:2
+#SBATCH --cpus-per-task=24
+#SBATCH --mem=160G
+#SBATCH --time=06:00:00
+#SBATCH --no-requeue
+#SBATCH --output=/scratch/%u/nycg/logs/%x_%j.out
+JOBFILE=/scratch/$USER/nycg/code/hpc/jobs/v23c.sbatch
+MAX_GEN=1
+source /scratch/$USER/nycg/code/hpc/lib.sh
+job_start
+( chain 0 g_e m954 '{"backbone": "pe_l", "freeze_blocks": 4, "lp_epochs": 40, "seed": 1, "epochs": 2, "locs_fixed": 64, "fold": 0, "eval_every": 1, "eval_steps": 100, "lr": 1e-08, "lr_head": 2e-05}' ) & P0=$!
+( chain 1 g_g m955 '{"backbone": "pe_l", "freeze_blocks": 4, "lp_epochs": 40, "seed": 1, "epochs": 2, "locs_fixed": 64, "fold": 0, "eval_every": 1, "eval_steps": 100, "lr": 2e-05, "lr_head": 0.0}' ) & P1=$!
+wait $P0 $P1
+job_end

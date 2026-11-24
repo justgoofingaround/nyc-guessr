@@ -1,0 +1,396 @@
+[
+ {
+  "id": "t_4580",
+  "text": [
+   "SPEED LIMIT 50",
+   "Mobil"
+  ],
+  "clues": "Wooded multi-lane parkway with speed limit 50, overpass ahead and a Mobil service station beside it; looks like the Hutchinson River Parkway through Pelham Bay Park.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.3,
+   "Bronx": 0.5,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Pelham Bay Park",
+  "lat": 40.856,
+  "lon": -73.823,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4581",
+  "text": [
+   "25"
+  ],
+  "clues": "Divided road with concrete barrier running through a flat Jewish cemetery with green fences; low houses around.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.45,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Washington Cemetery / Mapleton",
+  "lat": 40.6185,
+  "lon": -73.978,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4582",
+  "text": [
+   "W 36",
+   "X Nail Bar",
+   "CANTINA",
+   "FedEx",
+   "UPS",
+   "VALET"
+  ],
+  "clues": "Sign 'W 36' on a nail bar on a narrow one-way midtown street with loft buildings: West 36th Street, Garment District.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Garment District",
+  "lat": 40.7508,
+  "lon": -73.987,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4583",
+  "text": [
+   "PACIFIC",
+   "ADULT DAY CENTER (Chinese characters)",
+   "NO PARKING",
+   "TOW ZONE"
+  ],
+  "clues": "Chinese-language adult day centre, balconied brick condos and 6-storey co-ops typical of Flushing.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.12,
+   "Queens": 0.8,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.756,
+  "lon": -73.825,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4584",
+  "text": [],
+  "clues": "Attached brick houses with garages and a few apartment buildings on a tree-lined street; generic outer-borough look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.4,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Bay Ridge",
+  "lat": 40.625,
+  "lon": -74.025,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4585",
+  "text": [
+   "STOP",
+   "Safeguard Self Storage"
+  ],
+  "clues": "Maroon steel truss railway viaduct with catenary (Hell Gate line) passing by, auto shops and low houses; Safeguard self storage.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.65,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.772,
+  "lon": -73.905,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4586",
+  "text": [],
+  "clues": "Mix of old frame row houses and newer brick multi-family houses with garages; Astoria/Ridgewood-type side street.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4587",
+  "text": [
+   "20 Plaza Street East",
+   "Canido Basonas Construction Corp.",
+   "THE HIPHOP FOOD TRUCK"
+  ],
+  "clues": "Construction sign '20 Plaza Street East' on the pre-war co-op: Grand Army Plaza, Prospect Heights.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.95,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Prospect Heights",
+  "lat": 40.6742,
+  "lon": -73.9692,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4588",
+  "text": [
+   "DHL"
+  ],
+  "clues": "Fenced park with plane trees, high-rise towers beyond, low industrial buildings and an elevated structure to the west; dense core-city setting.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.45,
+   "Brooklyn": 0.35,
+   "Queens": 0.15,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Chelsea",
+  "lat": 40.7495,
+  "lon": -74.0005,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4589",
+  "text": [
+   "718-409-3102",
+   "Private Parties"
+  ],
+  "clues": "718-409 phone exchange (Throggs Neck area) on a catering hall; attached brick houses with awnings and overhead wires, Throggs Neck style.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.15,
+   "Bronx": 0.72,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Throggs Neck",
+  "lat": 40.825,
+  "lon": -73.82,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4590",
+  "text": [
+   "ONE WAY",
+   "57 ..."
+  ],
+  "clues": "Six-storey pre-war co-ops beside an electrified railway cut with a partly legible numbered street sign (57 ...); Queens co-op belt near the LIRR.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.1,
+   "Queens": 0.75,
+   "Bronx": 0.12,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Woodside",
+  "lat": 40.746,
+  "lon": -73.906,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4591",
+  "text": [],
+  "clues": "Flat street of attached brick and sided two-family houses with overhead wires; southern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.678,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4592",
+  "text": [],
+  "clues": "Waterfront promenade with railing along a bay, parking lot and trucks; no text.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.4,
+   "Queens": 0.3,
+   "Bronx": 0.2,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Canarsie",
+  "lat": 40.629,
+  "lon": -73.885,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4593",
+  "text": [],
+  "clues": "Detached Victorian frame houses mixed with attached brick houses on a tree-lined street; south Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.62,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4594",
+  "text": [],
+  "clues": "Ford Foundation building (granite piers, glass atrium) with the Chrysler Building to the west and the UN Secretariat glass slab to the east: East 43rd Street, Tudor City/Turtle Bay.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Turtle Bay",
+  "lat": 40.75,
+  "lon": -73.9705,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4595",
+  "text": [],
+  "clues": "Bridge over a railway/highway cut with graffitied walls and brick public-housing towers around; South Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.3,
+   "Queens": 0.1,
+   "Bronx": 0.5,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Mott Haven",
+  "lat": 40.815,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4596",
+  "text": [],
+  "clues": "Tower-in-the-park apartment blocks behind lawns and plane trees, water behind a wooden park fence to the south.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.4,
+   "Queens": 0.3,
+   "Bronx": 0.2,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Canarsie / Seaview",
+  "lat": 40.64,
+  "lon": -73.895,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4597",
+  "text": [
+   "...WAY"
+  ],
+  "clues": "Hilly street crossing a bridge with stone balustrade over a cut, lined with six-storey co-ops: Riverdale/Spuyten Duyvil over the Henry Hudson Parkway.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.05,
+   "Queens": 0.1,
+   "Bronx": 0.68,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Riverdale",
+  "lat": 40.881,
+  "lon": -73.912,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4598",
+  "text": [],
+  "clues": "Sloping street with new row houses, vacant fenced lot and brick public-housing towers; South Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.15,
+   "Queens": 0.03,
+   "Bronx": 0.65,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Morrisania",
+  "lat": 40.829,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4599",
+  "text": [],
+  "clues": "Newer semi-detached sided houses with stone fronts, driveways and lawns, aircraft overhead; Staten Island style.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.15,
+   "Bronx": 0.05,
+   "Staten Island": 0.7
+  },
+  "neighborhood": "Bulls Head",
+  "lat": 40.6,
+  "lon": -74.165,
+  "basis": "style",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,3 @@
+# fold 0: six-backbone 8x8 heads with the street-grid orientation fingerprint as a seventh input (orient8, on every token); compare with frozen/six8_cv m0 m1 m2 (same seeds)
+M="pe_l_448g8 dv3_512g8 dv2_518g8 pe_g_448g8 clip_h_378g8 sclip_336g8 orient8"
+py $GPU scripts/predict_ens.py --models $M --cv --members 0 1 2 --save_dir $ROOT/frozen/six8o_cv >> $ROOT/logs/six8o_cv.log 2>&1

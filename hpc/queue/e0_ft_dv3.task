@@ -1,0 +1,7 @@
+# Fold 0: heads on the tokens of a FINE-TUNED backbone (DINOv3-L@512 after the 4-epoch LP-FT run x_dv3_512_g8), then six-backbone heads with the two fine-tuned backbones in place of the pretrained ones (compare frozen/six8_cv/m0..m2, same seeds).
+W=$ROOT/runs/x_dv3_512_g8/ckpt/final_dinov3_l_512_f0_s1.pt
+py $GPU hpc/extract_feats.py dv3_512g8_ftf0=dinov3_l@512 --grid 8 --splits train --weights dv3_512g8_ftf0=$W > $ROOT/logs/ftf0_dv3.log 2>&1
+py $GPU scripts/predict_ens.py --models dv3_512g8_ftf0 --cv --seeds 2 --save_dir $ROOT/frozen/ftf0_dv3_g8 >> $ROOT/logs/ftf0_dv3.log 2>&1
+while [ ! -f $ROOT/features/pe_l_448g8_ftf0_train.npy ]; do sleep 20; done
+M="pe_l_448g8_ftf0 dv3_512g8_ftf0 dv2_518g8 pe_g_448g8 clip_h_378g8 sclip_336g8"
+py $GPU scripts/predict_ens.py --models $M --cv --members 0 1 --save_dir $ROOT/frozen/six8ft_cv >> $ROOT/logs/ftf0_six_a.log 2>&1

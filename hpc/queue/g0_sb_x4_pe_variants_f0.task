@@ -1,0 +1,4 @@
+# Fold 0: single-backbone 8x8 heads on two more PE models (PE-spatial-L, PE-lang-L at 448 px, frozen): new strong backbones that the six-backbone heads do not contain?
+for b in pe_spatial_l:pespl pe_lang_l:pelang; do
+  py $GPU hpc/extract_feats.py ${b##*:}_448g8=${b%%:*}@448 --grid 8 --splits train > $ROOT/logs/sb_f0_${b##*:}.log 2>&1
+  py $GPU scripts/predict_ens.py --models ${b##*:}_448g8 --cv --seeds 2 --save_dir $ROOT/frozen/v2_${b##*:}_g8 >> $ROOT/logs/sb_f0_${b##*:}.log 2>&1; done

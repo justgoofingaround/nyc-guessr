@@ -1,0 +1,384 @@
+[
+ {
+  "id": "t_3825",
+  "text": [
+   "PRATT INSTITUTE"
+  ],
+  "clues": "Pratt Institute street banner beside a fenced campus with brownstone apartment buildings opposite; points to the edge of the Pratt campus in Clinton Hill.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.92,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Clinton Hill",
+  "lat": 40.6912,
+  "lon": -73.9618,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3826",
+  "text": [],
+  "clues": "Detached frame houses with vinyl fences and overhead wires; general outer-Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.25,
+   "Queens": 0.55,
+   "Bronx": 0.13,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "East Elmhurst",
+  "lat": 40.762,
+  "lon": -73.875,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3827",
+  "text": [
+   "SPEED BUMP",
+   "20 MPH"
+  ],
+  "clues": "Brick rowhouses with ornamental fronts and a small church building; Astoria-like streetscape.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.3,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3828",
+  "text": [],
+  "clues": "Attached rowhouses with enclosed balconies and new mid-rise construction; south Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.65,
+   "Queens": 0.2,
+   "Bronx": 0.1,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Borough Park",
+  "lat": 40.633,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3829",
+  "text": [],
+  "clues": "Six-storey prewar brick walkups with fire escapes along a wide avenue with new construction; typical Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.12,
+   "Queens": 0.08,
+   "Bronx": 0.58,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.834,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3830",
+  "text": [],
+  "clues": "Two-family brick houses with patterned brickwork, sycamore-lined two-way street; outer-borough residential, no decisive signs.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.3,
+   "Queens": 0.4,
+   "Bronx": 0.25,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.715,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3831",
+  "text": [],
+  "clues": "Low warehouses, graffiti-covered fences and truck traffic; industrial zone like Maspeth or East Williamsburg.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.4,
+   "Queens": 0.45,
+   "Bronx": 0.12,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3832",
+  "text": [],
+  "clues": "Attached brick rowhouses with awnings and a detached three-storey brick house; Brooklyn/Queens residential.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.5,
+   "Queens": 0.35,
+   "Bronx": 0.12,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.62,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3833",
+  "text": [],
+  "clues": "Brick garden apartments and detached houses, construction containers along a two-way street; outer Queens/Bronx look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.25,
+   "Queens": 0.45,
+   "Bronx": 0.25,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.75,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3834",
+  "text": [],
+  "clues": "Detached colonial and Tudor houses with lawns, wide quiet streets; eastern Queens suburban look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.722,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3835",
+  "text": [],
+  "clues": "Parkland drive with green railings and a stone-and-steel arched viaduct with prewar apartment towers behind; looks like Riverside Drive/Riverside Park on the Upper West Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.75,
+   "Brooklyn": 0.08,
+   "Queens": 0.02,
+   "Bronx": 0.14,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.8,
+  "lon": -73.97,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3836",
+  "text": [],
+  "clues": "Brownstone townhouses mixed with prewar apartment buildings on a tree-lined Manhattan side street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.82,
+   "Brooklyn": 0.15,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.77,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3837",
+  "text": [],
+  "clues": "Detached brick Tudor houses along a divided avenue with a median; Queens/south Brooklyn suburban style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.718,
+  "lon": -73.875,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3838",
+  "text": [],
+  "clues": "Tall brick public-housing towers, a school building and six-storey apartment buildings with ground-floor shops and a bike-share dock.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.45,
+   "Queens": 0.15,
+   "Bronx": 0.19,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.645,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3839",
+  "text": [
+   "YIELD TO PED"
+  ],
+  "clues": "Hudson River Park bike path and promenade with the river to the west and glass towers like the Perry Street buildings to the east; West Village waterfront.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "West Village",
+  "lat": 40.735,
+  "lon": -74.01,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3840",
+  "text": [
+   "63",
+   "RETAIL RESTAURANT SPACE AVAILABLE",
+   "CHASE"
+  ],
+  "clues": "Midtown South office canyon; '63' address on a modern office tower opposite a Gothic limestone building with arched loading bays, consistent with 63 Madison Ave and the New York Life Building on E 27th St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.005,
+   "Bronx": 0.003,
+   "Staten Island": 0.002
+  },
+  "neighborhood": "NoMad",
+  "lat": 40.7436,
+  "lon": -73.9853,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3841",
+  "text": [],
+  "clues": "Brick Tudor detached houses with lawns and garages on curving leafy streets; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.7,
+   "Bronx": 0.1,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Jamaica Estates",
+  "lat": 40.718,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3842",
+  "text": [
+   "New York City Bus",
+   "2588",
+   "FedEx",
+   "MUSEUM OF SEX"
+  ],
+  "clues": "MTA bus depot area with express coaches and local buses parked on the street, FedEx facility nearby; depot location uncertain.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.25,
+   "Queens": 0.42,
+   "Bronx": 0.2,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "College Point",
+  "lat": 40.783,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3843",
+  "text": [
+   "OLD SLIP GARAGE",
+   "New York City Department of Transportation",
+   "NO TRESPASSING"
+  ],
+  "clues": "Old Slip Garage sign under the elevated FDR Drive with the East River and Brooklyn waterfront to the east; Financial District.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.005,
+   "Bronx": 0.003,
+   "Staten Island": 0.002
+  },
+  "neighborhood": "Financial District",
+  "lat": 40.7032,
+  "lon": -74.0076,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3844",
+  "text": [
+   "E Brandis"
+  ],
+  "clues": "Street sign reading 'E Brandis' (Brandis Ave) with newer attached and semi-detached houses; Staten Island south shore.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.07,
+   "Bronx": 0.02,
+   "Staten Island": 0.83
+  },
+  "neighborhood": "Great Kills",
+  "lat": 40.556,
+  "lon": -74.164,
+  "basis": "text",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,5 @@
+# Fold 0: single-backbone heads on FINE-TUNED PE-L tokens of the views rendered 45 degrees rotated (the four photos are cube-map faces: extract_feats.py --rot).
+# Why: a frozen-token pair on rotated views (frozen/v2_c02d_rot45_pel) adds +0.032 +- 0.019 to the best fold-0 mix (1.685 -> 1.653) although it is weaker alone: a different view of the same place.
+W=$ROOT/runs/x_pel448_g8/ckpt/final_pe_l_448_f0_s1.pt
+py $GPU hpc/extract_feats.py pe_l_448g8r45_ftf0=pe_l@448 --grid 8 --rot 45 --splits train --weights pe_l_448g8r45_ftf0=$W > $ROOT/logs/ftf0_pel_r45.log 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_448g8r45_ftf0 --cv --seeds 2 --save_dir $ROOT/frozen/ftf0_pel_g8r45 >> $ROOT/logs/ftf0_pel_r45.log 2>&1

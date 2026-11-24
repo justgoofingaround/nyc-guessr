@@ -1,0 +1,2 @@
+# Generation 2 of the single-backbone heads: tokens pe_l_448g8_ft3, full data, pseudo labels r7 (from s9a, LB 0.76647, top 75%), NEW seed 4 (member 5 later) (other cells and initialisation than generation 1) -> frozen/sb_pel_ft3_ps7/m4, m5
+py $GPU scripts/predict_ens.py --models pe_l_448g8_ft3 --members 4 --pseudo $ROOT/pseudo/test_r7_f75.npz --save_dir $ROOT/frozen/sb_pel_ft3_ps7 >> $ROOT/logs/sb_pel_ft3_ps7.log 2>&1

@@ -1,0 +1,392 @@
+[
+ {
+  "id": "t_5780",
+  "text": [],
+  "clues": "Wide 4-lane avenue with a fenced cemetery on the east side and woods on the west, green guide sign ahead; fits Jerome Ave by Woodlawn Cemetery / Van Cortlandt Park.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.1,
+   "Queens": 0.25,
+   "Bronx": 0.45,
+   "Staten Island": 0.18
+  },
+  "neighborhood": "Woodlawn / Jerome Ave",
+  "lat": 40.886,
+  "lon": -73.8815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5781",
+  "text": [],
+  "clues": "Six-storey brick garden co-ops on a leafy side street with an elevated train visible to the south, typical of Jackson Heights north of Roosevelt Ave.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.12,
+   "Queens": 0.65,
+   "Bronx": 0.17,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Jackson Heights",
+  "lat": 40.7525,
+  "lon": -73.884,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5782",
+  "text": [
+   "STOP",
+   "BUMP"
+  ],
+  "clues": "Tudor-style brick houses, wide lawns and distinctive green lamp posts on curving streets: Forest Hills Gardens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.08,
+   "Queens": 0.8,
+   "Bronx": 0.08,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Forest Hills Gardens",
+  "lat": 40.7135,
+  "lon": -73.8465,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5783",
+  "text": [
+   "WHITE CAP",
+   "ENGINE 279",
+   "ALLOWED USE OF FULL LANE"
+  ],
+  "clues": "Green steel elevated Gowanus Expressway over an industrial street, firehouse labelled Engine 279 (Red Hook).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.92,
+   "Queens": 0.05,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Red Hook",
+  "lat": 40.675,
+  "lon": -74.0,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5784",
+  "text": [],
+  "clues": "Concrete expressway running east-west with parkland and mid-rise brick apartments; generic Queens highway look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.15,
+   "Queens": 0.6,
+   "Bronx": 0.17,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Kew Gardens Hills",
+  "lat": 40.73,
+  "lon": -73.823,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5785",
+  "text": [
+   "STOP",
+   "Chipotle"
+  ],
+  "clues": "Dense mid/high-rise block with new white residential tower, scaffolding on an old brick loft building; dense core look, no decisive text.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.5,
+   "Brooklyn": 0.3,
+   "Queens": 0.15,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Lower Manhattan / East Village",
+  "lat": 40.727,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5786",
+  "text": [],
+  "clues": "Detached frame and brick houses with driveways, carports and overhead wires; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.715,
+  "lon": -73.755,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5787",
+  "text": [
+   "PRO METAL",
+   "718"
+  ],
+  "clues": "Industrial blocks with metal-clad warehouses and a minaret-like tower down the street; 718 phone number; Brooklyn/Queens industrial zone.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.45,
+   "Queens": 0.4,
+   "Bronx": 0.12,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.715,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5788",
+  "text": [],
+  "clues": "Large flat Catholic cemetery with the cable-stayed Kosciuszko Bridge visible to the south: Calvary Cemetery.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.06,
+   "Queens": 0.92,
+   "Bronx": 0.0,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Calvary Cemetery, Maspeth/Blissville",
+  "lat": 40.73,
+  "lon": -73.931,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5789",
+  "text": [],
+  "clues": "Narrow wooded two-lane road with wooden guardrail and footpath; forested hillside like the Staten Island Greenbelt or Riverdale.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.03,
+   "Queens": 0.15,
+   "Bronx": 0.3,
+   "Staten Island": 0.5
+  },
+  "neighborhood": "Todt Hill / Greenbelt",
+  "lat": 40.59,
+  "lon": -74.125,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5790",
+  "text": [],
+  "clues": "Mix of frame two-family houses and small brick homes on a corner with wires; outer Bronx/Queens look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.35,
+   "Bronx": 0.45,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Unionport / Castle Hill",
+  "lat": 40.828,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5791",
+  "text": [],
+  "clues": "Cemetery with flat and upright stones directly beside tall brick apartment towers; no readable text.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.25,
+   "Queens": 0.4,
+   "Bronx": 0.28,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Cypress Hills cemetery belt",
+  "lat": 40.69,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5792",
+  "text": [],
+  "clues": "Narrow street with frame house, five-storey walk-ups and a 1960s institutional building with green sidewalk shed; Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.3,
+   "Queens": 0.1,
+   "Bronx": 0.48,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Highbridge / Concourse",
+  "lat": 40.834,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5793",
+  "text": [],
+  "clues": "Rows of two-storey brick rowhouses with rounded bays, porches and ornate iron gates; East Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.7,
+   "Queens": 0.15,
+   "Bronx": 0.14,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East New York",
+  "lat": 40.67,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5794",
+  "text": [
+   "DRIVE CAREFULLY",
+   "EC MECHANICAL"
+  ],
+  "clues": "On a steel through-truss highway bridge with skyline to the west and industrial flats around; looks like the RFK/Triborough Bronx truss span over Randalls Island.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.45,
+   "Brooklyn": 0.05,
+   "Queens": 0.2,
+   "Bronx": 0.28,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Randalls Island (RFK Bridge)",
+  "lat": 40.802,
+  "lon": -73.922,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5795",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Three-to-four storey tan-brick garden apartment complex on leafy streets; Queens garden-apartment look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.15,
+   "Queens": 0.55,
+   "Bronx": 0.25,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Fresh Meadows / Pomonok",
+  "lat": 40.733,
+  "lon": -73.808,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5796",
+  "text": [
+   "UPS"
+  ],
+  "clues": "Large UPS truck depot with trailer bays opposite modern metal-clad warehouses; industrial zone like Maspeth.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.3,
+   "Queens": 0.5,
+   "Bronx": 0.15,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.726,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5797",
+  "text": [
+   "25"
+  ],
+  "clues": "Open park lawns with boulders, ballfields with lights, a steel truss bridge span to the east and a large tan municipal facility: Randalls/Wards Island.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.7,
+   "Brooklyn": 0.03,
+   "Queens": 0.12,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Randalls Island",
+  "lat": 40.795,
+  "lon": -73.923,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5798",
+  "text": [],
+  "clues": "Detached frame houses with garages, vinyl fences and lattice gates on narrow tree-lined streets; Queens residential look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Richmond Hill / Woodhaven",
+  "lat": 40.695,
+  "lon": -73.85,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5799",
+  "text": [
+   "30-72",
+   "PLACE",
+   "FOR SALE",
+   "AT&T",
+   "HANGER",
+   "30-74",
+   "FITNESS LOUNGE"
+  ],
+  "clues": "Hyphenated Queens-style addresses 30-72 / 30-74 on a tree-lined commercial avenue with AT&T store; fits Astoria (30th Ave / Steinway St).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.05,
+   "Queens": 0.9,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.7644,
+  "lon": -73.919,
+  "basis": "text",
+  "confidence": "medium"
+ }
+]

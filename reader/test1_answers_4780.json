@@ -1,0 +1,370 @@
+[
+ {
+  "id": "t_4780",
+  "text": [
+   "ONE WAY"
+  ],
+  "clues": "Prewar 6-story walk-up apartments, hillside park with stairs, brick public school with blue trim; Bronx-like topography and building style.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.05,
+   "Queens": 0.05,
+   "Bronx": 0.7,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge / Concourse",
+  "lat": 40.836,
+  "lon": -73.923,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4781",
+  "text": [],
+  "clues": "Hasidic pedestrian, new mid-rise construction next to old brick tenements and a fenced field; looks like Williamsburg.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.9,
+   "Queens": 0.04,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.703,
+  "lon": -73.956,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4782",
+  "text": [],
+  "clues": "Attached brick Tudor-style rowhouses with gardens, elevated highway/railroad to the east; typical of north Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.18,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Elmhurst / Jackson Heights",
+  "lat": 40.76,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4783",
+  "text": [],
+  "clues": "Wide industrial road with overgrown verges and parked tractor-trailers; no text.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.2,
+   "Queens": 0.25,
+   "Bronx": 0.18,
+   "Staten Island": 0.35
+  },
+  "neighborhood": "Bloomfield",
+  "lat": 40.62,
+  "lon": -74.175,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4784",
+  "text": [],
+  "clues": "Six-story brick garden-apartment complex with lawns and a blue warehouse at the end of the street; no text.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.3,
+   "Queens": 0.35,
+   "Bronx": 0.28,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "unknown co-op complex",
+  "lat": 40.73,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4785",
+  "text": [],
+  "clues": "Continuous brownstone rowhouses with stoops and prewar apartment towers on a one-way side street; classic Upper West Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.17,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.785,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4786",
+  "text": [],
+  "clues": "Four-story brick apartment houses with an arched courtyard entrance, small brick church, two-family rowhouses; south/central Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.6,
+   "Queens": 0.25,
+   "Bronx": 0.12,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Borough Park / Kensington",
+  "lat": 40.635,
+  "lon": -73.985,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4787",
+  "text": [],
+  "clues": "Detached frame houses with brick front walls and dense overhead wires; south Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.07,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.678,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4788",
+  "text": [],
+  "clues": "Semi-detached two-family houses with stone/stucco facades and shared driveways; southern Brooklyn or south Queens style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.38,
+   "Bronx": 0.07,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Gravesend / Bath Beach",
+  "lat": 40.598,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4789",
+  "text": [],
+  "clues": "Six-story prewar apartment buildings next to a Victorian frame house and a new dark-brick building at a wide intersection; Flatbush-like mix.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.55,
+   "Queens": 0.12,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.64,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4790",
+  "text": [],
+  "clues": "Concrete expressway with a subway train yard (stainless cars) directly to the west and wooded park banks; matches the Van Wyck Expressway beside Jamaica Yard.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.07,
+   "Queens": 0.65,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kew Gardens Hills / Jamaica Yard",
+  "lat": 40.721,
+  "lon": -73.832,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4791",
+  "text": [],
+  "clues": "Detached frame houses next to a 7-story brick apartment building, brick rowhouses down the block; north/east Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.55,
+   "Bronx": 0.27,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.75,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4792",
+  "text": [],
+  "clues": "Tall NYCHA brick towers, protected green bike lane, large hospital-like buildings; Midtown skyline visible far to the south suggests East Harlem.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.08,
+   "Queens": 0.01,
+   "Bronx": 0.06,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.795,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4793",
+  "text": [
+   "100 17"
+  ],
+  "clues": "Hyphenated-style address number '100 17' on a light-industrial building (Queens numbering) amid old frame houses.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.75,
+   "Bronx": 0.12,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Corona",
+  "lat": 40.752,
+  "lon": -73.865,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4794",
+  "text": [],
+  "clues": "Leafy street of detached houses with lawns and stepped walks; mostly blurred, no text.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.4,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.625,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4795",
+  "text": [],
+  "clues": "Low brick warehouses and factory lofts with high-rise residential towers visible to the south; Long Island City / Astoria industrial fringe look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.07,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Long Island City",
+  "lat": 40.754,
+  "lon": -73.933,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4796",
+  "text": [],
+  "clues": "Six-story co-op building with parking lot, brick semi-detached houses and a wide two-way avenue; Queens residential style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.6,
+   "Bronx": 0.18,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Rego Park / Forest Hills",
+  "lat": 40.725,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4797",
+  "text": [],
+  "clues": "Rows of brick Cape Cod houses with low brick front walls and overhead wires; typical southeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.8,
+   "Bronx": 0.05,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Cambria Heights / Rosedale",
+  "lat": 40.675,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4798",
+  "text": [
+   "Port Authority Bus Terminal",
+   "FOUR POINTS BY SHERATON",
+   "Fairfield by Marriott"
+  ],
+  "clues": "Port Authority Bus Terminal entrance on the north side, Four Points by Sheraton and Fairfield by Marriott hotels opposite: West 40th Street between 8th and 9th Avenues.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.99,
+   "Brooklyn": 0.0025,
+   "Queens": 0.0025,
+   "Bronx": 0.0025,
+   "Staten Island": 0.0025
+  },
+  "neighborhood": "Midtown / Hell's Kitchen",
+  "lat": 40.7563,
+  "lon": -73.992,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4799",
+  "text": [],
+  "clues": "Long elevated steel highway viaduct beside a park with a red-brick building, brick rowhouses with balconies opposite; matches the RFK/Triborough approach along Hoyt Ave by Astoria Park.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.12,
+   "Queens": 0.7,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.774,
+  "lon": -73.918,
+  "basis": "landmark",
+  "confidence": "medium"
+ }
+]

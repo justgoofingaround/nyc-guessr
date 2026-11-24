@@ -1,0 +1,397 @@
+[
+ {
+  "id": "t_5280",
+  "text": [
+   "24-55 BQE W",
+   "TLC",
+   "POST NO BILLS",
+   "2",
+   "3"
+  ],
+  "clues": "Fence reads '24-55 BQE W' with TLC markings: the TLC inspection facility at 24-55 BQE West in Woodside, beside the sunken expressway.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.03,
+   "Queens": 0.93,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Woodside",
+  "lat": 40.764,
+  "lon": -73.9035,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5281",
+  "text": [
+   "direct"
+  ],
+  "clues": "Six-storey tan-brick prewar apartment blocks with an elevated green girder structure at the end of the street; typical West Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.1,
+   "Queens": 0.1,
+   "Bronx": 0.58,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Highbridge",
+  "lat": 40.84,
+  "lon": -73.925,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5282",
+  "text": [
+   "END",
+   "92"
+  ],
+  "clues": "Detached frame houses with lawns and a dead-end street; suburban look of Staten Island or eastern Queens.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.37,
+   "Bronx": 0.05,
+   "Staten Island": 0.5
+  },
+  "neighborhood": "West Brighton",
+  "lat": 40.63,
+  "lon": -74.11,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5283",
+  "text": [
+   "FedEx",
+   "Merchants",
+   "MERCHANTSFLEET.COM",
+   "866.653.2737"
+  ],
+  "clues": "Loft buildings, northbound avenue with green bike lane on the left, Lower Manhattan towers visible to the south: Tribeca / Hudson Square.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Tribeca",
+  "lat": 40.72,
+  "lon": -74.008,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5284",
+  "text": [
+   "Symphony Music"
+  ],
+  "clues": "Brick rowhouses with small storefronts and a planter painted in Caribbean flag colours; East Flatbush feel.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.7,
+   "Queens": 0.1,
+   "Bronx": 0.16,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.645,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5285",
+  "text": [],
+  "clues": "Wide parkway with tree-lined malls, service road with Citi Bike dock, green ornamental lamp posts and prewar apartments: looks like Eastern Parkway.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.85,
+   "Queens": 0.05,
+   "Bronx": 0.06,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.67,
+  "lon": -73.935,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5286",
+  "text": [],
+  "clues": "Six-storey prewar brick apartments mixed with brick two-family houses with balconies; Kensington/Midwood or Jackson Heights style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.5,
+   "Queens": 0.3,
+   "Bronx": 0.15,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Kensington",
+  "lat": 40.638,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5287",
+  "text": [
+   "SCHOOL",
+   "NO PARKING"
+  ],
+  "clues": "Large brick school building, vacant lots, old smokestacks and a water tower; industrial-edge Brooklyn feel.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.55,
+   "Queens": 0.15,
+   "Bronx": 0.23,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.705,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5288",
+  "text": [],
+  "clues": "Domed Gould Memorial Library and red-brick Victorian campus buildings with brutalist additions: Bronx Community College, University Heights.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.92,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "University Heights",
+  "lat": 40.8585,
+  "lon": -73.9125,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5289",
+  "text": [],
+  "clues": "Frame row houses next to a brick warehouse, Pepsi and Coca-Cola trucks; mixed industrial-residential Queens feel.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.5,
+   "Bronx": 0.17,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.725,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5290",
+  "text": [
+   "SCHOOL"
+  ],
+  "clues": "Avenue with Central Park's rock outcrops and stone wall on the east side and prewar apartment towers on the west: Central Park West, Upper West Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.793,
+  "lon": -73.964,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5291",
+  "text": [],
+  "clues": "Detached and semi-detached houses with lawns and hedges; generic outer-borough suburban style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.45,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Bayside",
+  "lat": 40.76,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5292",
+  "text": [],
+  "clues": "Six-storey red-brick prewar co-ops beside attached brick Tudor-style row houses and a schoolyard; Queens/Brooklyn style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.4,
+   "Queens": 0.45,
+   "Bronx": 0.1,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Jackson Heights",
+  "lat": 40.75,
+  "lon": -73.885,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5293",
+  "text": [],
+  "clues": "Rows of attached one-and-a-half-storey brick houses with porches and awnings; typical East Flatbush / Flatlands.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.2,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.64,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5294",
+  "text": [
+   "58 ...",
+   "ONE WAY"
+  ],
+  "clues": "Partial green street sign starting '58' plus attached brick houses with garages; numbered-street pattern suggests Queens (Maspeth / Middle Village).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.727,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5295",
+  "text": [
+   "156",
+   "IGLESIA DE CRISTO 159"
+  ],
+  "clues": "Wide avenue lined with prewar apartment buildings, Spanish-language church, hills with tall building to the west; Upper Manhattan/West Bronx Dominican-area feel.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.55,
+   "Brooklyn": 0.05,
+   "Queens": 0.02,
+   "Bronx": 0.38,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Inwood",
+  "lat": 40.864,
+  "lon": -73.925,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5296",
+  "text": [
+   "Lucky",
+   "EXIT 23"
+  ],
+  "clues": "Green steel elevated expressway over a street with walk-up buildings and an exit guide sign; looks like the Gowanus Expressway over Third Avenue.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.6,
+   "Queens": 0.13,
+   "Bronx": 0.23,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Sunset Park",
+  "lat": 40.66,
+  "lon": -73.997,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5297",
+  "text": [],
+  "clues": "Large modern detached houses on wooded, landscaped lots on a hilly street; affluent Staten Island hill or northeast Queens style.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.35,
+   "Bronx": 0.05,
+   "Staten Island": 0.55
+  },
+  "neighborhood": "Todt Hill",
+  "lat": 40.597,
+  "lon": -74.105,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5298",
+  "text": [],
+  "clues": "NYCHA red-brick towers around a large beaux-arts institutional building; Manhattan public housing, Lower East Side or East Harlem.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.65,
+   "Brooklyn": 0.17,
+   "Queens": 0.03,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.715,
+  "lon": -73.983,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5299",
+  "text": [
+   "THE BROWNING SCHOOL",
+   "245"
+  ],
+  "clues": "Red entrance canopy reading 'The Browning School', an Upper East Side private boys' school (East 60s).",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.7645,
+  "lon": -73.966,
+  "basis": "text",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,2 @@
+# r9: labels = gated decode + reader replacements (LB 0.77941), top 75%; S pe_l ft5, seeds 6 7
+py $GPU scripts/predict_ens.py --models pe_l_448g8_ft5 --members 6 7 --pseudo $ROOT/pseudo/test_r9_f75.npz --save_dir $ROOT/frozen/sb_pel_ft5_ps9 >> $ROOT/logs/r9_a.log 2>&1

@@ -1,0 +1,412 @@
+[
+ {
+  "id": "t_5580",
+  "text": [],
+  "clues": "Wide road running between flat cemeteries with green iron fences on both sides; suburban outer-borough setting.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.6,
+   "Bronx": 0.05,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Flushing (Mount Hebron Cemetery area)",
+  "lat": 40.737,
+  "lon": -73.833,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5581",
+  "text": [
+   "LANE CLOSED PLEASE MERGE RIGHT"
+  ],
+  "clues": "New mid-rise blue-brick apartment building, construction scaffolding, red-brick public-housing tower in the distance; dense upper Manhattan/Bronx/Brooklyn look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.3,
+   "Queens": 0.1,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.795,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5582",
+  "text": [
+   "BROOKLYN COOPERATIVE",
+   "FEDERAL CREDIT UNION",
+   "1474 MYRTLE AVE.",
+   "718-418-8232",
+   "THD NAILS",
+   "PROFESSIONAL NAILS CARE"
+  ],
+  "clues": "Under the elevated M line; storefront address reads 1474 Myrtle Ave with Brooklyn Cooperative FCU, i.e. Myrtle Ave in Bushwick.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.95,
+   "Queens": 0.05,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.699,
+  "lon": -73.917,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5583",
+  "text": [
+   "Pinnacle Medical Services & Wellness Center",
+   "MULTISPECIALTY - PRIMARY CARE - INTERNAL MEDICINE - FOOT DOCTOR",
+   "Doctor's Office",
+   "WORKER'S COMP",
+   "D II",
+   "deals & discounts"
+  ],
+  "clues": "Large pre-war yellow-brick apartment buildings, wide avenue with MTA buses, typical of the west/central Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.05,
+   "Queens": 0.05,
+   "Bronx": 0.75,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kingsbridge Heights / University Heights",
+  "lat": 40.864,
+  "lon": -73.902,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5584",
+  "text": [],
+  "clues": "Industrial street with truck lots below a wooded rocky slope and a steel overpass structure; no readable text.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.2,
+   "Queens": 0.3,
+   "Bronx": 0.35,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Port Morris / Harlem River industrial",
+  "lat": 40.805,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5585",
+  "text": [
+   "Gardens"
+  ],
+  "clues": "Six-story prewar brick co-op with a named-gardens canopy and tree-lined residential street; typical of Queens co-op districts, but could be Brooklyn.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.3,
+   "Queens": 0.5,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kew Gardens / Forest Hills",
+  "lat": 40.711,
+  "lon": -73.83,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5586",
+  "text": [],
+  "clues": "Converted brick industrial buildings with arched windows and a chimney, new mid-rises and a public-housing tower; north Brooklyn loft-district look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.65,
+   "Queens": 0.15,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg / Greenpoint",
+  "lat": 40.714,
+  "lon": -73.954,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5587",
+  "text": [
+   "Loubet St"
+  ],
+  "clues": "Street sign reads Loubet St; Tudor-style brick attached houses typical of Forest Hills, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.9,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Forest Hills",
+  "lat": 40.715,
+  "lon": -73.85,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5588",
+  "text": [],
+  "clues": "Vinyl-sided frame rowhouses, a large salmon-colored school building and a park; inner Brooklyn/Bronx look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.5,
+   "Queens": 0.15,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.695,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5589",
+  "text": [],
+  "clues": "Attached brick rowhouses with driveways facing six-story red-brick co-ops; outer-borough middle-density look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.3,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midwood / Sheepshead Bay",
+  "lat": 40.61,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5590",
+  "text": [],
+  "clues": "Semi-detached two-family houses with garages and raised stoops, overhead wires, autumn suburban street; classic Staten Island infill.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.1,
+   "Bronx": 0.05,
+   "Staten Island": 0.8
+  },
+  "neighborhood": "Mid-Island",
+  "lat": 40.58,
+  "lon": -74.12,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5591",
+  "text": [],
+  "clues": "Mid-century and prewar brick apartment buildings with red fire escapes, school zone sign, dense residential; west Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.2,
+   "Queens": 0.05,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge / Concourse",
+  "lat": 40.835,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5592",
+  "text": [],
+  "clues": "Detached frame and brick single-family houses with fences and solar panels; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Springfield Gardens / Cambria Heights",
+  "lat": 40.675,
+  "lon": -73.755,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5593",
+  "text": [
+   "HSBC",
+   "Park Av",
+   "E 46 St",
+   "230",
+   "Helmsley Building"
+  ],
+  "clues": "Looking south at the Helmsley Building (230 Park Ave) with its arched portals; we are on Park Ave just north of E 46th St, Midtown.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 1.0,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midtown East",
+  "lat": 40.755,
+  "lon": -73.975,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5594",
+  "text": [
+   "LAUNDROMAT",
+   "BEAUTY SALON",
+   "SHOE REPAIR",
+   "SHOE SHINE"
+  ],
+  "clues": "Six-story red-brick housing blocks along a plane-tree street with a small row of shops and a converted carriage house; could be Manhattan or Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.4,
+   "Queens": 0.15,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Fort Greene",
+  "lat": 40.692,
+  "lon": -73.977,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5595",
+  "text": [
+   "E 156 St",
+   "THE MELROSE SCHOOL",
+   "FOOD",
+   "24",
+   "ONE WAY",
+   "SPEED LIMIT 15"
+  ],
+  "clues": "Street sign E 156 St, The Melrose School, NYCHA towers and Citi Bike dock: Melrose, South Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.98,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Melrose",
+  "lat": 40.82,
+  "lon": -73.915,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5596",
+  "text": [
+   "FDR Dr",
+   "ONE WAY",
+   "East Side Coastal Resiliency Project Area 1"
+  ],
+  "clues": "FDR Dr sign, East Side Coastal Resiliency construction fence, Williamsburg Bridge visible to the south and red-brick public housing: Lower East Side near E Houston St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 1.0,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side (Baruch Houses)",
+  "lat": 40.72,
+  "lon": -73.976,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5597",
+  "text": [
+   "W 160 St",
+   "ONE WAY",
+   "DYNAMIX",
+   "646"
+  ],
+  "clues": "Ornate prewar six-story apartment houses with arched courtyard entrances; street sign appears to read W 160 St: Washington Heights.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.05,
+   "Queens": 0.0,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.836,
+  "lon": -73.941,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5598",
+  "text": [],
+  "clues": "Wide avenue with painted median, red-brick public housing and tall apartment towers, hazy seaside light; Coney Island or the Rockaways look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.5,
+   "Queens": 0.35,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Coney Island",
+  "lat": 40.578,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5599",
+  "text": [
+   "WARNING",
+   "PRIVATE PROPERTY"
+  ],
+  "clues": "Two-story brick garden-apartment complex with parking lot next to a strip of shops; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.55,
+   "Bronx": 0.2,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Bayside / Oakland Gardens",
+  "lat": 40.745,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,4 @@
+# Fold 0: single-backbone 8x8 heads on FROZEN tokens of the backbones that have none yet (PE-G, CLIP-H), 2 heads each. Why: single-backbone heads are diverse members; six of them on
+# fine-tuned PE-L / DINOv3 tokens take the balanced fold-0 mix (H + F12 + FT4, 1.796 km) to 1.685 at x2; ten frozen PE-L / DINOv3 ones to 1.714. Compare with scripts/mixf0.py.
+py $GPU scripts/predict_ens.py --models pe_g_448g8 --cv --seeds 2 --save_dir $ROOT/frozen/v2_peg_g8 > $ROOT/logs/sb_f0_peg.log 2>&1
+py $GPU scripts/predict_ens.py --models clip_h_378g8 --cv --seeds 2 --save_dir $ROOT/frozen/v2_cliph_g8 > $ROOT/logs/sb_f0_cliph.log 2>&1

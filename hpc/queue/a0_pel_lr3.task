@@ -1,0 +1,3 @@
+# Fold 0: PE-L@448 LP-FT, 4 epochs, backbone lr 3e-5 (uniform) instead of 1e-5. Twins with the same seed, cells and LP head:
+# x_pel_448_u1e5 (lr 1e-5, 4 epochs: 2.570 km alone with the leaderboard decode; six heads + it x3 1.809) and x_pel448_e11 (11 epochs: 2.380; 1.739). Heads alone 1.859.
+chain $GPU x_pel448_lr3 m975 '{"lp_epochs": 40, "seed": 1, "fold": 0, "eval_every": 1, "freeze_blocks": 0, "backbone": "pe_l", "size": 448, "lr": 3e-05, "layer_decay": 1.0, "lr_head": 2e-05, "epochs": 4, "locs": [48, 40, 32], "mix": 0}'

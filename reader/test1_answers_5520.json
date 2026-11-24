@@ -1,0 +1,387 @@
+[
+ {
+  "id": "t_5520",
+  "text": [
+   "SCHOOL BUS",
+   "TAG"
+  ],
+  "clues": "Many yellow school buses, large institutional (yeshiva-like) building, fenced playground and tower blocks; look of Williamsburg, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.55,
+   "Queens": 0.1,
+   "Bronx": 0.12,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.704,
+  "lon": -73.956,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5521",
+  "text": [],
+  "clues": "Attached rowhouses with brick fence walls and NYCHA towers nearby; East New York / Brownsville style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.55,
+   "Queens": 0.07,
+   "Bronx": 0.33,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Brownsville",
+  "lat": 40.665,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5522",
+  "text": [],
+  "clues": "Brownstones and Italianate rowhouses, bike lane, leafy; Fort Greene / Clinton Hill style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.78,
+   "Queens": 0.05,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Clinton Hill",
+  "lat": 40.687,
+  "lon": -73.965,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5523",
+  "text": [],
+  "clues": "Rows of 3-storey yellow/tan brick tenements; Ridgewood or Sunset Park style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Sunset Park",
+  "lat": 40.645,
+  "lon": -74.005,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5524",
+  "text": [
+   "9734"
+  ],
+  "clues": "Hyphen-style house number 9734 with attached frame houses and awnings typical of Ozone Park / Richmond Hill, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.83,
+   "Bronx": 0.02,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.683,
+  "lon": -73.842,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5525",
+  "text": [],
+  "clues": "Detached frame houses with lawns on a wide two-way street; eastern Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.08,
+   "Queens": 0.72,
+   "Bronx": 0.07,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.72,
+  "lon": -73.75,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5526",
+  "text": [],
+  "clues": "Post-war 6-7 storey red-brick co-ops with scaffolding plus semi-detached brick houses with garages; Queens/south Brooklyn style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.35,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.75,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5527",
+  "text": [],
+  "clues": "Brick two-family houses and semi-detached houses, wide street, mid-rise apartment block; Bronx (Throgs Neck/Riverdale) or north Queens style.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.15,
+   "Queens": 0.35,
+   "Bronx": 0.43,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Pelham Bay",
+  "lat": 40.845,
+  "lon": -73.835,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5528",
+  "text": [],
+  "clues": "Long Island City high-rise towers seen close by to the south, mix of old tenements and new mid-rises; Dutch Kills / southern Astoria, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.1,
+   "Queens": 0.82,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Dutch Kills",
+  "lat": 40.756,
+  "lon": -73.934,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5529",
+  "text": [
+   "enterprise truck rental",
+   "enterprisetrucks.com"
+  ],
+  "clues": "Modern glass/metal-clad building next to old brick institutional buildings and white towers, school buses; dense Manhattan or Downtown Brooklyn institutional area.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.6,
+   "Brooklyn": 0.3,
+   "Queens": 0.07,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Kips Bay",
+  "lat": 40.74,
+  "lon": -73.977,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5530",
+  "text": [],
+  "clues": "Classic brownstone rows with stoops on a leafy street; Park Slope / Brooklyn brownstone belt.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.8,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.676,
+  "lon": -73.978,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5531",
+  "text": [
+   "Duffield St",
+   "DO NOT ENTER"
+  ],
+  "clues": "Street sign Duffield St, Gothic church with green spire (St. Boniface) and MetroTech-style buildings with skybridge: Downtown Brooklyn near Willoughby St.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.95,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Downtown Brooklyn",
+  "lat": 40.6925,
+  "lon": -73.9846,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5532",
+  "text": [],
+  "clues": "Detached Cape Cod houses on lawns, quiet leafy streets; eastern Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.05,
+   "Queens": 0.8,
+   "Bronx": 0.04,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Bellerose",
+  "lat": 40.733,
+  "lon": -73.725,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5533",
+  "text": [],
+  "clues": "Pre-war 6-storey yellow-brick apartment buildings with fire escapes on a wide street, hilly; Bronx style.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.08,
+   "Queens": 0.07,
+   "Bronx": 0.64,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Highbridge",
+  "lat": 40.84,
+  "lon": -73.922,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5534",
+  "text": [],
+  "clues": "Detached brick and frame houses with lawns, new construction; Fresh Meadows / Bayside, Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.07,
+   "Queens": 0.78,
+   "Bronx": 0.04,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5535",
+  "text": [
+   "251"
+  ],
+  "clues": "Mixed brick walk-ups, vinyl-sided rowhouses and a small brick church with onion domes; Williamsburg/Greenpoint, Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.75,
+   "Queens": 0.17,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.715,
+  "lon": -73.944,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5536",
+  "text": [],
+  "clues": "Mid-rise subsidised brick apartment blocks, playground, NYCHA towers; South Bronx style.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.25,
+   "Queens": 0.03,
+   "Bronx": 0.6,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Morrisania",
+  "lat": 40.828,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5537",
+  "text": [
+   "440"
+  ],
+  "clues": "Cobblestone islands, large red-brick public-housing towers and Mitchell-Lama slabs, MTA buses parked; Lower East Side, Manhattan.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.75,
+   "Brooklyn": 0.12,
+   "Queens": 0.03,
+   "Bronx": 0.09,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.715,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5538",
+  "text": [
+   "Willoughby St",
+   "PIECE OF CAKE MOVING & STORAGE",
+   "212-651-7273",
+   "FOR THE CITY THAT NEVER STOPS MOVING",
+   "mypieceofcakemove.com"
+  ],
+  "clues": "Street sign Willoughby St with Downtown Brooklyn glass towers to the west and south and red-brick NYCHA/LIU buildings: Willoughby St, Downtown Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.04,
+   "Brooklyn": 0.93,
+   "Queens": 0.02,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Downtown Brooklyn",
+  "lat": 40.6925,
+  "lon": -73.98,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5539",
+  "text": [
+   "RESTORATION CORP",
+   "133",
+   "432"
+  ],
+  "clues": "Pre-war elevator buildings and brownstone rowhouses on a leafy side street; Upper West Side, Manhattan style.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.88,
+   "Brooklyn": 0.08,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.785,
+  "lon": -73.976,
+  "basis": "style",
+  "confidence": "medium"
+ }
+]

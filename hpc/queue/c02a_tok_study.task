@@ -1,0 +1,4 @@
+# fold-0 study: aligned token retrieval embedding (PE-L@448, 8x8 grid, 3 augmented copies), 2 heads. Reference v2_pel_g8a3: 2.647 / 2.618, both 2.374 km
+D=$ROOT/frozen/v2_c02a_tok; L=$ROOT/logs/study_c02a_tok.log
+py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --seeds 2 --aug 3 --d_tok 32 --save_dir $D >> $L 2>&1
+echo "== c02a_tok: --aug 3 --d_tok 32" >> $L; py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --merge_dir $D | grep -E '^members' >> $L 2>&1

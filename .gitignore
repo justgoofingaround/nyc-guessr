@@ -13,3 +13,25 @@ __pycache__/
 .rtk/
 .ipynb_checkpoints/
 .env
+.venv/
+colab_upload/
+.DS_Store
+D:*/
+hf_cache/
+
+# competition images / data and derived photo sheets (not redistributable, GBs)
+reader/sheets_t/
+reader/sheets_v/
+reader/train.csv
+reader/dl3/
+reader/*.log
+# per-run intermediates (rebuilt by the round scripts)
+reader/snap_*/
+reader/snapg_*/
+reader/gate_*.json
+# submissions: keep only the final one and the milestones already tracked
+submissions/*
+!submissions/submission_v*_lb*.csv
+!submissions/validation_metrics_*.json
+!submissions/sub_r7_0.78166.csv
+!submissions/sub_sp6_0.78391.csv

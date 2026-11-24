@@ -1,0 +1,5 @@
+# Cross-fitted generation 2 on NEW token sets (see k0_x7_00.task for the scheme): pe_l_448g8_ft0 / dv3_512g8_ft0 = the plain fine-tunes m221 / m223, pe_l_448g8_ft1 = the round-1 fine-tune m231
+# (k1_ext_*.task extract them). S = PE-L single, T = PE-L + DINOv3 + PE-G. Even ids: half x0 -> frozen/x7_0, odd ids: half x1 -> frozen/x7_1.
+# m19 (S): pe_l_448g8_ft0, half x1. Waits up to 15 min for the token files.
+n=0; for f in pe_l_448g8_ft0; do while [ ! -f $ROOT/features/${f}_test.npy ] && [ $n -lt 90 ]; do sleep 10; n=$((n + 1)); done; [ -f $ROOT/features/${f}_test.npy ] || { echo "no ${f}_test.npy after 15 min"; exit 1; }; done
+py $GPU scripts/predict_ens.py --models pe_l_448g8_ft0 --members 19 --pseudo $ROOT/pseudo/test_r7_f75_x1.npz --save_dir $ROOT/frozen/x7_1 >> $ROOT/logs/x7_m19.log 2>&1

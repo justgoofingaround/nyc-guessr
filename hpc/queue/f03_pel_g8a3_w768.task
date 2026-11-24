@@ -1,0 +1,4 @@
+# fold-0 study, 2 seeds: pe_l_448g8 --aug 3 --width 768
+D=$ROOT/frozen/v2_f03_pel_g8a3_w768; L=$ROOT/logs/study_f03_pel_g8a3_w768.log
+py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --seeds 2 --save_dir $D --aug 3 --width 768 >> $L 2>&1
+echo "== f03_pel_g8a3_w768: pe_l_448g8 --aug 3 --width 768" >> $L; py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --merge_dir $D | grep -E '^members' >> $L 2>&1

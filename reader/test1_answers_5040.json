@@ -1,0 +1,394 @@
+[
+ {
+  "id": "t_5040",
+  "text": [],
+  "clues": "Leafy street of detached frame and brick one-family houses with driveways, wooden utility poles; typical eastern Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.718,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5041",
+  "text": [],
+  "clues": "Attached two-family brick and siding row houses with awnings and stoops; Bensonhurst/Dyker style southern Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.606,
+  "lon": -73.993,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5042",
+  "text": [],
+  "clues": "Limestone/brick bay-front row houses with painted cornices and overhead wires; Ridgewood/Bushwick style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.45,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Ridgewood",
+  "lat": 40.704,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5043",
+  "text": [
+   "Friends of Crown Heights Educational Center",
+   "Day Care"
+  ],
+  "clues": "School building signed Friends of Crown Heights Educational Center among pre-war apartment buildings.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.9,
+   "Queens": 0.04,
+   "Bronx": 0.04,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.665,
+  "lon": -73.945,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5044",
+  "text": [],
+  "clues": "Parkway malls with benches and lamp posts running east-west on the south side, limestone row houses, Hasidic pedestrians: Eastern Parkway, Crown Heights.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.9,
+   "Queens": 0.04,
+   "Bronx": 0.04,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.6695,
+  "lon": -73.942,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5045",
+  "text": [
+   "CLAYHOUSE",
+   "Bobi's"
+  ],
+  "clues": "Pre-war tenements with boutiques, painted bike lane, Manhattan towers in the distance to the north; Williamsburg/Greenpoint feel.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.75,
+   "Queens": 0.1,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.714,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5046",
+  "text": [],
+  "clues": "Six-story pre-war brick apartment buildings along a wide avenue with a bus; Rego Park/Forest Hills or Jackson Heights style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.25,
+   "Queens": 0.55,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.727,
+  "lon": -73.858,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5047",
+  "text": [
+   "WONDER LAND",
+   "Pre-School Academy",
+   "Day Care Center",
+   "SCHOOL"
+  ],
+  "clues": "Wonder Land pre-school among new low-rise condos, semi-detached brick houses and a 6-story co-op; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Sheepshead Bay",
+  "lat": 40.596,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5048",
+  "text": [],
+  "clues": "Brick attached row houses with awnings opposite six-story apartment blocks; Jackson Heights/Elmhurst style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.5,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Jackson Heights",
+  "lat": 40.749,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5049",
+  "text": [],
+  "clues": "Service road beside a parkway mall with benches and lamps running east-west to the north, brownstones and limestones: Eastern Parkway south side.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.88,
+   "Queens": 0.05,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.6705,
+  "lon": -73.95,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5050",
+  "text": [],
+  "clues": "Divided highway with concrete median through reeds and scrub, chain fence; West Shore/Staten Island expressway look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.3,
+   "Bronx": 0.1,
+   "Staten Island": 0.4
+  },
+  "neighborhood": "Bloomfield",
+  "lat": 40.608,
+  "lon": -74.18,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5051",
+  "text": [],
+  "clues": "Elevated subway station over a fenced lot beside new brick condo townhouses and semi-detached houses; southern Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.65,
+   "Queens": 0.2,
+   "Bronx": 0.13,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.596,
+  "lon": -73.974,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5052",
+  "text": [
+   "PARKWAY ENTRANCE"
+  ],
+  "clues": "Wide intersection with a bike lane next to a parkway entrance ramp and park land; outer-borough parkway setting.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.4,
+   "Bronx": 0.15,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Kew Gardens Hills",
+  "lat": 40.73,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5053",
+  "text": [
+   "AMBULETTE"
+  ],
+  "clues": "Overpass above a Metro-North-type electrified rail cut with tall brick apartment towers; Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.05,
+   "Queens": 0.05,
+   "Bronx": 0.75,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Tremont",
+  "lat": 40.845,
+  "lon": -73.895,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5054",
+  "text": [],
+  "clues": "Wide bridge deck with MTA bridge police car, Manhattan skyline to the west, red steel rail viaduct to the east and south: RFK/Triborough near Randalls Island.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.5,
+   "Brooklyn": 0.0,
+   "Queens": 0.15,
+   "Bronx": 0.35,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Randalls Island",
+  "lat": 40.8,
+  "lon": -73.922,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5055",
+  "text": [
+   "ASTORIA WEST",
+   "NO PARKING 24/7",
+   "ZEL-A-CAR"
+  ],
+  "clues": "Van marked Astoria West, new mid-rise apartment building near the waterfront, brick Tudor row houses: Astoria.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.05,
+   "Queens": 0.85,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.933,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5056",
+  "text": [
+   "KNISH NOSH",
+   "Knishes & Franks",
+   "LIME & SALT Cantina",
+   "98-102",
+   "98-98",
+   "Halal Marakand Restaurant",
+   "URGENT EYECARE CENTER",
+   "718-275-1575"
+  ],
+  "clues": "Knish Nosh and Queens-style hyphenated addresses 98-102 on a wide boulevard with protected bike lane and service road: Queens Blvd, Rego Park.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.96,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.7268,
+  "lon": -73.853,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5057",
+  "text": [
+   "TEMPLE BETH ABRAHAM",
+   "BASIN PREP PRESCHOOL",
+   "225"
+  ],
+  "clues": "Temple Beth Abraham and a new tower opposite a park with high-rise co-ops; outer-borough waterfront-ish neighbourhood, borough uncertain.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.45,
+   "Queens": 0.2,
+   "Bronx": 0.25,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Sheepshead Bay",
+  "lat": 40.585,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5058",
+  "text": [],
+  "clues": "Large Victorian and four-square frame houses with overhead wires and a brick pre-war apartment building; Flatbush/Ditmas style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.35,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.645,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5059",
+  "text": [],
+  "clues": "Office towers with loading docks and a windowless brick-clad base on a Midtown cross street with skyscrapers: Midtown Manhattan.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midtown East",
+  "lat": 40.756,
+  "lon": -73.972,
+  "basis": "landmark",
+  "confidence": "medium"
+ }
+]

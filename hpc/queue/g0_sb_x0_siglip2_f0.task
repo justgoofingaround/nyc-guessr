@@ -1,0 +1,6 @@
+# Fold 0: single-backbone 8x8 heads on SigLIP2 so400m@512 (pretrained, frozen): the one strong backbone never tried as an 8x8 single (its raw similarity was the most complementary pair signal, +0.031 +- 0.016).
+# Needs ~35 min: on a job with less time left the drain of this job stops (the task goes back to the queue when the job is gone).
+left=$(squeue -h -j $SLURM_JOB_ID -o %L 2>/dev/null); secs=$(echo "$left" | awk -F"[-:]" "{ if (NF == 4) print \$1 * 86400 + \$2 * 3600 + \$3 * 60 + \$4; else if (NF == 3) print \$1 * 3600 + \$2 * 60 + \$3; else if (NF == 2) print \$1 * 60 + \$2; else print 999999 }")
+if [ "${secs:-999999}" -lt 2400 ]; then echo "only $left left in job $SLURM_JOB_ID: this job stops draining"; touch $ROOT/runs/.stopping_$SLURM_JOB_ID; exit 0; fi
+py $GPU hpc/extract_feats.py sig2so_512g8=siglip2_so@512 --grid 8 --splits train > $ROOT/logs/sb_f0_sig2so.log 2>&1
+py $GPU scripts/predict_ens.py --models sig2so_512g8 --cv --seeds 2 --save_dir $ROOT/frozen/v2_sig2so_g8 >> $ROOT/logs/sb_f0_sig2so.log 2>&1

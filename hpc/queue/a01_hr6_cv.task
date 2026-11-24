@@ -1,0 +1,2 @@
+py $GPU scripts/predict_ens.py --models streetclip_grid dv2_518 dv3_512 pe_l_448 pe_g_grid clip_h_dfn_grid --cv --seeds 6 --save_dir $ROOT/frozen/hr6_cv  > $ROOT/logs/frozen_hr6_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models streetclip_grid dv2_518 dv3_512 pe_l_448 pe_g_grid clip_h_dfn_grid --cv --merge_dir $ROOT/frozen/hr6_cv >> $ROOT/logs/frozen_hr6_cv.log 2>&1

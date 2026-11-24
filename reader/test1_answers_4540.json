@@ -1,0 +1,391 @@
+[
+ {
+  "id": "t_4540",
+  "text": [
+   "COMMERCIAL SPACE 2,000-15,000 SQFT",
+   "FOR RENT",
+   "718-399-9300"
+  ],
+  "clues": "Industrial blocks with old factory, rail yard and a skybridge over the street, brownstone row houses beyond; 718 number; looks like north Brooklyn industrial fringe.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.72,
+   "Queens": 0.2,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Williamsburg / Bushwick",
+  "lat": 40.704,
+  "lon": -73.936,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4541",
+  "text": [],
+  "clues": "Detached Tudor-style single-family houses on a wide two-lane street with double yellow line; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.8,
+   "Bronx": 0.05,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Fresh Meadows / Hollis Hills",
+  "lat": 40.735,
+  "lon": -73.77,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4542",
+  "text": [],
+  "clues": "Two-story brick rowhouses and four-story walk-ups with fire escapes, public housing tower to the east; central Brooklyn or Bronx look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.04,
+   "Brooklyn": 0.55,
+   "Queens": 0.13,
+   "Bronx": 0.28,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Brownsville / East Flatbush",
+  "lat": 40.664,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4543",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Detached houses with white vinyl fences, overhead wires, low suburban density; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.72,
+   "Bronx": 0.05,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Bayside / Bellerose",
+  "lat": 40.745,
+  "lon": -73.75,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4544",
+  "text": [],
+  "clues": "Brownstone row and pre-war apartment buildings with postwar balcony towers behind fencing, tree-lined street with bike lane; Upper West Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.88,
+   "Brooklyn": 0.08,
+   "Queens": 0.0,
+   "Bronx": 0.04,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.795,
+  "lon": -73.966,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4545",
+  "text": [],
+  "clues": "Detached and semi-detached brick and stucco two-family houses with garages and manicured front gardens; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.2,
+   "Bronx": 0.05,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Dyker Heights / Bensonhurst",
+  "lat": 40.615,
+  "lon": -74.005,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4546",
+  "text": [],
+  "clues": "Brick two-families with garages, frame houses, overhead wires; outer-borough residential, Queens or northeast Bronx look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.45,
+   "Bronx": 0.3,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Ozone Park / South Ozone Park",
+  "lat": 40.68,
+  "lon": -73.835,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4547",
+  "text": [
+   "PENN STATION",
+   "CHASE",
+   "I love NY"
+  ],
+  "clues": "New Penn Station glass entrance with PENN STATION / CHASE signage to the west, Empire State Building to the east, Hotel Pennsylvania demolition site to the north: W 33rd St between 6th and 7th Avenues.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.99,
+   "Brooklyn": 0.0025,
+   "Queens": 0.0025,
+   "Bronx": 0.0025,
+   "Staten Island": 0.0025
+  },
+  "neighborhood": "Midtown / Penn Station",
+  "lat": 40.7495,
+  "lon": -73.9895,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4548",
+  "text": [],
+  "clues": "Continuous brownstone and Italianate row houses with stoops on a tree-lined street; Bedford-Stuyvesant look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.85,
+   "Queens": 0.02,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.684,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4549",
+  "text": [
+   "HALAL GYRO KING",
+   "Blimpie",
+   "LOVELY BEAUTY",
+   "BORA",
+   "LEVEL UP SNACKS & CONVENIENCE",
+   "Rite Check",
+   "PHOTO NICE Studio",
+   "Bronx Burger",
+   "BR"
+  ],
+  "clues": "Elevated subway station with green steel and station house over a wide commercial avenue; Rite Check cashing, Bronx-style four-story buff brick buildings; looks like the 6 line on Westchester Ave.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.1,
+   "Queens": 0.15,
+   "Bronx": 0.72,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Castle Hill / Parkchester",
+  "lat": 40.8344,
+  "lon": -73.851,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4550",
+  "text": [],
+  "clues": "Brick and siding two-family houses with garages on a tree-lined two-lane street, garden apartments to the west; northeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.6,
+   "Bronx": 0.13,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Whitestone / Bayside",
+  "lat": 40.775,
+  "lon": -73.8,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4551",
+  "text": [],
+  "clues": "Buff-brick walk-ups, row houses with stoops, corner shops; central Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.7,
+   "Queens": 0.12,
+   "Bronx": 0.13,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.67,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4552",
+  "text": [],
+  "clues": "Ornate brownstone and limestone row houses with bow fronts on a tree-lined side street; Upper West Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.14,
+   "Queens": 0.0,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.784,
+  "lon": -73.976,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4553",
+  "text": [
+   "200"
+  ],
+  "clues": "Pre-war walk-ups and row houses, Hasidic residents; south Williamsburg look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.85,
+   "Queens": 0.02,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.706,
+  "lon": -73.957,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4554",
+  "text": [
+   "87 NORTH Albany",
+   "EXIT 7 S",
+   "95 SOUTH Trenton, NJ",
+   "1",
+   "95 NORTH New Haven, CT",
+   "EXIT ONLY"
+  ],
+  "clues": "On the Major Deegan Expressway (I-87) northbound at the Exit 7 signs for I-95 / Cross Bronx, Harlem River and Manhattan bluffs to the west, Bronx apartment buildings to the east.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.04,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.96,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge / University Heights",
+  "lat": 40.839,
+  "lon": -73.93,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4555",
+  "text": [],
+  "clues": "Pre-war buff and red brick five-story apartment buildings with fire escapes and row houses on a tree-lined street; Crown Heights / Flatbush look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.72,
+   "Queens": 0.08,
+   "Bronx": 0.17,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights / Flatbush",
+  "lat": 40.662,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4556",
+  "text": [],
+  "clues": "Interior paths of a NYCHA public housing campus with red-brick towers; could be any borough.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.35,
+   "Queens": 0.1,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "NYCHA houses",
+  "lat": 40.69,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4557",
+  "text": [],
+  "clues": "Detached houses with vinyl siding and white vinyl fences, two-family brick/siding houses, flat low area; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.6,
+   "Bronx": 0.05,
+   "Staten Island": 0.23
+  },
+  "neighborhood": "Rosedale / Springfield Gardens",
+  "lat": 40.665,
+  "lon": -73.75,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4558",
+  "text": [],
+  "clues": "Six- to eight-story postwar red-brick co-ops with balconies on a wide avenue, high-rise tower and green highway guide sign at an overpass to the north; Queens look (hyphenated address plaque not legible).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.15,
+   "Queens": 0.72,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Rego Park / Lefrak City",
+  "lat": 40.735,
+  "lon": -73.865,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4559",
+  "text": [],
+  "clues": "Brownstone row houses with oriel bay windows on a two-way street with double yellow line, vacant lot; Bedford-Stuyvesant / Crown Heights look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.86,
+   "Queens": 0.01,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.683,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

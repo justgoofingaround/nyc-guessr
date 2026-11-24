@@ -1,0 +1,406 @@
+[
+{
+"id": "t_2545",
+"text": [],
+"clues": "Leafy street of detached houses with lawns and driveways, some newer large homes; generic outer-borough suburban look.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.25,
+"Queens": 0.45,
+"Bronx": 0.05,
+"Staten Island": 0.25
+},
+"neighborhood": "Bayside",
+"lat": 40.765,
+"lon": -73.775,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2546",
+"text": [],
+"clues": "Detached frame colonial houses with front lawns and overhead wires, typical of southeast Queens.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.05,
+"Queens": 0.75,
+"Bronx": 0.05,
+"Staten Island": 0.15
+},
+"neighborhood": "Queens Village",
+"lat": 40.718,
+"lon": -73.745,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2547",
+"text": [],
+"clues": "Fenced cemetery with flat stones beside small frame/attached houses; cemetery belt look.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.2,
+"Queens": 0.5,
+"Bronx": 0.1,
+"Staten Island": 0.2
+},
+"neighborhood": "Maspeth",
+"lat": 40.723,
+"lon": -73.905,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2548",
+"text": [],
+"clues": "Red-and-white striped smokestacks of the Ravenswood power station visible to the west, electrical substation, LIC towers to the south: Long Island City/Astoria area.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.03,
+"Brooklyn": 0.02,
+"Queens": 0.93,
+"Bronx": 0.02,
+"Staten Island": 0.0
+},
+"neighborhood": "Dutch Kills / Long Island City",
+"lat": 40.757,
+"lon": -73.934,
+"basis": "landmark",
+"confidence": "medium"
+},
+{
+"id": "t_2549",
+"text": [
+"SCHOOL X-ING"
+],
+"clues": "Detached brick and frame houses with lawns, school crossing markings; northeast Queens look.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.1,
+"Queens": 0.7,
+"Bronx": 0.05,
+"Staten Island": 0.15
+},
+"neighborhood": "Fresh Meadows",
+"lat": 40.74,
+"lon": -73.78,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2550",
+"text": [],
+"clues": "Brick semi-detached multi-family houses with gated forecourts next to an expressway overpass with sound wall.",
+"borough": "Bronx",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.15,
+"Queens": 0.4,
+"Bronx": 0.4,
+"Staten Island": 0.05
+},
+"neighborhood": "Throgs Neck",
+"lat": 40.825,
+"lon": -73.82,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2551",
+"text": [
+"ONE WAY",
+"STOP",
+"DO NOT ENTER"
+],
+"clues": "Wide avenue with planted median, NYC bus, mix of frame two-families and brick walk-ups; Bronx look.",
+"borough": "Bronx",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.15,
+"Queens": 0.25,
+"Bronx": 0.55,
+"Staten Island": 0.05
+},
+"neighborhood": "Williamsbridge",
+"lat": 40.875,
+"lon": -73.86,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2552",
+"text": [
+"STOP"
+],
+"clues": "Mixed detached frame and brick houses with hedges, park/woods at street end; northeast Bronx or Queens look.",
+"borough": "Bronx",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.1,
+"Queens": 0.35,
+"Bronx": 0.4,
+"Staten Island": 0.15
+},
+"neighborhood": "Edenwald",
+"lat": 40.89,
+"lon": -73.84,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2553",
+"text": [],
+"clues": "Fifth Avenue along Central Park: Beaux-Arts mansion and prewar co-ops to the east, Metropolitan Museum facade with plaza trees and flags to the west.",
+"borough": "Manhattan",
+"probs": {
+"Manhattan": 0.98,
+"Brooklyn": 0.01,
+"Queens": 0.0,
+"Bronx": 0.01,
+"Staten Island": 0.0
+},
+"neighborhood": "Upper East Side (Museum Mile)",
+"lat": 40.7785,
+"lon": -73.9618,
+"basis": "landmark",
+"confidence": "high"
+},
+{
+"id": "t_2554",
+"text": [
+"IGLESIA CRISTIANA CRISTO EL LIBERTADOR, INC",
+"POLLOS CHALACO",
+"PERUVIAN CUISINE",
+"LAUNDROMAT",
+"Sun River Health",
+"MEDICAL OFFICE",
+"LAW OFFICE",
+"718-441-1271"
+],
+"clues": "Street under an east-west elevated line with Latino storefronts and a 718-441 (Richmond Hill/Woodhaven) phone number; looks like Jamaica Ave under the J line.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.12,
+"Queens": 0.85,
+"Bronx": 0.03,
+"Staten Island": 0.0
+},
+"neighborhood": "Richmond Hill",
+"lat": 40.696,
+"lon": -73.838,
+"basis": "text",
+"confidence": "medium"
+},
+{
+"id": "t_2555",
+"text": [
+"1271 Jerome Avenue Bronx NY 10452",
+"AUTO GLASS",
+"TINTED WINDOWS",
+"LED LIGHTS",
+"WE REPAIR FOREIGN AND DOMESTIC CARS",
+"WHEEL ALIGNMENT",
+"The Monster AUTO GLASS",
+"NYC BROWNSTONE 611 LONG HILL ROAD, BRIARCLIFF, NEW YORK 10510",
+"DVSS"
+],
+"clues": "Auto-repair strip beside the Jerome Avenue elevated (4 line); a van advertises an auto-glass shop at 1271 Jerome Avenue, Bronx 10452.",
+"borough": "Bronx",
+"probs": {
+"Manhattan": 0.02,
+"Brooklyn": 0.01,
+"Queens": 0.01,
+"Bronx": 0.96,
+"Staten Island": 0.0
+},
+"neighborhood": "Highbridge / Mount Eden (Jerome Ave)",
+"lat": 40.8385,
+"lon": -73.9195,
+"basis": "text",
+"confidence": "high"
+},
+{
+"id": "t_2556",
+"text": [
+"Clarendon Road Church (awning, faint)"
+],
+"clues": "Two-family attached houses and prewar apartment blocks on a wide street with bike lane; church awning appears to read Clarendon Road Church; East Flatbush look.",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.85,
+"Queens": 0.1,
+"Bronx": 0.05,
+"Staten Island": 0.0
+},
+"neighborhood": "East Flatbush",
+"lat": 40.6435,
+"lon": -73.942,
+"basis": "text",
+"confidence": "medium"
+},
+{
+"id": "t_2557",
+"text": [
+"ONE WAY"
+],
+"clues": "Green steel highway bridge passing over a street beside fenced at-grade rail tracks, with a granite arch underpass; resembles the RFK/Hell Gate approaches but not certain.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.15,
+"Brooklyn": 0.05,
+"Queens": 0.5,
+"Bronx": 0.3,
+"Staten Island": 0.0
+},
+"neighborhood": "Astoria (near Astoria Park)",
+"lat": 40.778,
+"lon": -73.923,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2558",
+"text": [],
+"clues": "Road through a large park with a white classical temple-like building and an open colonnade shelter; parkway feel of Riverside Drive or a major park.",
+"borough": "Manhattan",
+"probs": {
+"Manhattan": 0.45,
+"Brooklyn": 0.25,
+"Queens": 0.05,
+"Bronx": 0.25,
+"Staten Island": 0.0
+},
+"neighborhood": "Morningside Heights (Riverside Drive)",
+"lat": 40.812,
+"lon": -73.963,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2559",
+"text": [
+"MAYRICH",
+"Access"
+],
+"clues": "Dense Manhattan streetscape: tenements, red-brick public housing slabs, construction site; two-way avenue.",
+"borough": "Manhattan",
+"probs": {
+"Manhattan": 0.8,
+"Brooklyn": 0.1,
+"Queens": 0.03,
+"Bronx": 0.07,
+"Staten Island": 0.0
+},
+"neighborhood": "Lower East Side",
+"lat": 40.716,
+"lon": -73.985,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2560",
+"text": [],
+"clues": "Detached Tudor and cape houses with lawns and lamp posts; well-off eastern Queens look.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.1,
+"Queens": 0.75,
+"Bronx": 0.05,
+"Staten Island": 0.1
+},
+"neighborhood": "Hollis Hills",
+"lat": 40.735,
+"lon": -73.76,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_2561",
+"text": [
+"100 Av (street sign, partly legible)",
+"STOP"
+],
+"clues": "Detached frame houses and a small apartment building; green street sign appears to read 100 Av, consistent with southeast Queens.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.05,
+"Queens": 0.85,
+"Bronx": 0.03,
+"Staten Island": 0.07
+},
+"neighborhood": "Queens Village",
+"lat": 40.714,
+"lon": -73.748,
+"basis": "text",
+"confidence": "medium"
+},
+{
+"id": "t_2562",
+"text": [],
+"clues": "Ornate new synagogue/yeshiva-style building, porch row houses and brick warehouses with a white institutional tower; Borough Park look.",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.85,
+"Queens": 0.1,
+"Bronx": 0.03,
+"Staten Island": 0.02
+},
+"neighborhood": "Borough Park",
+"lat": 40.638,
+"lon": -73.99,
+"basis": "style",
+"confidence": "medium"
+},
+{
+"id": "t_2563",
+"text": [
+"GRAND BIKE",
+"LIBERTY TAX SERVICE",
+"SUPERMARKET",
+"Nail Salon",
+"GRAND JEWELRY",
+"CAROT"
+],
+"clues": "Grand Bike shop and Grand Jewelry on a street with barrier-protected bike lane and MTA buses: Grand Street, East Williamsburg, Brooklyn.",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.04,
+"Brooklyn": 0.94,
+"Queens": 0.02,
+"Bronx": 0.0,
+"Staten Island": 0.0
+},
+"neighborhood": "East Williamsburg (Grand St)",
+"lat": 40.7115,
+"lon": -73.943,
+"basis": "text",
+"confidence": "high"
+},
+{
+"id": "t_2564",
+"text": [],
+"clues": "Service road with jersey barrier above a sunken highway to the east, brick two-family houses on the west side; Clearview Expressway or Hutchinson Parkway type corridor.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.1,
+"Queens": 0.55,
+"Bronx": 0.3,
+"Staten Island": 0.05
+},
+"neighborhood": "Bayside (Clearview Expwy)",
+"lat": 40.755,
+"lon": -73.785,
+"basis": "style",
+"confidence": "low"
+}
+]

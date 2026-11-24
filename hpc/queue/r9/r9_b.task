@@ -1,0 +1,2 @@
+# r9 P pel_ft5 + dv3_ft5 seeds 6 7
+py $GPU scripts/predict_ens.py --models pe_l_448g8_ft5 dv3_512g8_ft5 --members 6 7 --pseudo $ROOT/pseudo/test_r9_f75.npz --save_dir $ROOT/frozen/p_ps9 >> $ROOT/logs/r9_b.log 2>&1

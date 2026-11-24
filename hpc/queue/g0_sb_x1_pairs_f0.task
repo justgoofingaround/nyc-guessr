@@ -1,0 +1,6 @@
+# Fold 0: heads on PAIRS of backbones (one head per pair, own seed), between the single-backbone heads (diverse, 2.2-2.9 km each) and the six-backbone heads (2.05-2.35, all alike)
+# Needs ~55 min: on a job with less time left the drain of this job stops (the task goes back to the queue when the job is gone).
+left=$(squeue -h -j $SLURM_JOB_ID -o %L 2>/dev/null); secs=$(echo "$left" | awk -F"[-:]" "{ if (NF == 4) print \$1 * 86400 + \$2 * 3600 + \$3 * 60 + \$4; else if (NF == 3) print \$1 * 3600 + \$2 * 60 + \$3; else if (NF == 2) print \$1 * 60 + \$2; else print 999999 }")
+if [ "${secs:-999999}" -lt 3400 ]; then echo "only $left left in job $SLURM_JOB_ID: this job stops draining"; touch $ROOT/runs/.stopping_$SLURM_JOB_ID; exit 0; fi
+s=0; for p in "pe_l_448g8_ftf0 dv3_512g8_ftf0" "pe_l_448g8_ftf0 pe_g_448g8" "dv3_512g8_ftf0 clip_h_378g8" "pe_g_448g8 dv2_518g8" "clip_h_378g8 sclip_336g8" "dv2_518g8 sclip_336g8"; do
+  py $GPU scripts/predict_ens.py --models $p --cv --members $s --save_dir $ROOT/frozen/p2_f0 >> $ROOT/logs/p2_f0.log 2>&1; s=$((s + 1)); done

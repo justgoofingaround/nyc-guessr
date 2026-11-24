@@ -1,0 +1,396 @@
+[
+ {
+  "id": "t_4440",
+  "text": [],
+  "clues": "Brick two-family and detached houses with driveways, overhead wires; outer-borough residential look, no text.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.5,
+   "Bronx": 0.3,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.717,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4441",
+  "text": [],
+  "clues": "Large park lawn with boulders and trees, high-rise apartments seen to the west; no text.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.15,
+   "Queens": 0.25,
+   "Bronx": 0.2,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Randalls Island",
+  "lat": 40.793,
+  "lon": -73.922,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4442",
+  "text": [
+   "THE VINTAGE TWIN",
+   "HARLEY-DAVIDSON OF NYC",
+   "Wilson",
+   "ATHLETA",
+   "GFP",
+   "BUS ONLY"
+  ],
+  "clues": "Cast-iron loft buildings with The Vintage Twin, Harley-Davidson of NYC, Wilson and Athleta stores on a red bus-lane avenue: lower Broadway near NoHo/Greenwich Village.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "NoHo / Greenwich Village (Broadway)",
+  "lat": 40.729,
+  "lon": -73.9935,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4443",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Vinyl-sided two-story row houses, murals, tenements; Bushwick/Ridgewood look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.7,
+  "lon": -73.923,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4444",
+  "text": [
+   "Coastal Towing & Recovery",
+   "631-789-9800",
+   "4 DeForest St Amityville NY"
+  ],
+  "clues": "Multi-lane expressway with wooded margins and a concrete median; truck is a Long Island tow company, not location-specific.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.2,
+   "Queens": 0.45,
+   "Bronx": 0.18,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "South Conduit Ave / Howard Beach",
+  "lat": 40.669,
+  "lon": -73.838,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4445",
+  "text": [
+   "PUMP"
+  ],
+  "clues": "Mixed frame and brick attached houses with driveways, dense narrow street; Maspeth/Ridgewood style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.5,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.724,
+  "lon": -73.906,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4446",
+  "text": [
+   "PORT AUTHORITY BUS TERMINAL",
+   "PROJECT FIND"
+  ],
+  "clues": "Under the Port Authority Bus Terminal ramps with its sign to the east and Hudson Yards towers to the south: 9th Ave near W 41st St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.005,
+   "Queens": 0.005,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Hell's Kitchen / Port Authority",
+  "lat": 40.7577,
+  "lon": -73.9925,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4447",
+  "text": [],
+  "clues": "Curving wooded park drive with NYC Parks sign and stone walls on hilly terrain; no legible text.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.15,
+   "Queens": 0.15,
+   "Bronx": 0.3,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Hudson Heights / Fort Tryon Park",
+  "lat": 40.859,
+  "lon": -73.932,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4448",
+  "text": [
+   "17"
+  ],
+  "clues": "Brick industrial lofts, garages and parking lots with an elevated structure at the end of the street; East Williamsburg/Bushwick industrial look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.6,
+   "Queens": 0.33,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.711,
+  "lon": -73.933,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4449",
+  "text": [],
+  "clues": "Wide avenue lined with NYCHA brick towers and sidewalk sheds, Midtown-like towers far to the south; Upper West Side / Harlem projects look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.75,
+   "Brooklyn": 0.1,
+   "Queens": 0.03,
+   "Bronx": 0.12,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Manhattan Valley (Amsterdam Ave)",
+  "lat": 40.798,
+  "lon": -73.966,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4450",
+  "text": [
+   "1400"
+  ],
+  "clues": "Small bungalows with stone facades on a narrow private lane/alley; looks like a Bronx waterfront bungalow colony (house number 1400).",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0,
+   "Brooklyn": 0.1,
+   "Queens": 0.3,
+   "Bronx": 0.5,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Edgewater Park / Throggs Neck",
+  "lat": 40.8215,
+  "lon": -73.813,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4451",
+  "text": [],
+  "clues": "Converted white industrial lofts and brick warehouses; Manhattan skyline spire visible to the west; Long Island City look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.25,
+   "Queens": 0.68,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Long Island City",
+  "lat": 40.742,
+  "lon": -73.938,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4452",
+  "text": [],
+  "clues": "Four-storey brick garden-apartment co-ops around parking lots on a hilly site; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.55,
+   "Bronx": 0.25,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Oakland Gardens / Bayside",
+  "lat": 40.747,
+  "lon": -73.757,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4453",
+  "text": [],
+  "clues": "Campus road with bollards, low brick buildings and big parking lots; institutional site in an outer borough.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.15,
+   "Queens": 0.4,
+   "Bronx": 0.18,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Creedmoor / Queens Village",
+  "lat": 40.738,
+  "lon": -73.737,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4454",
+  "text": [
+   "TD Bank",
+   "KAMCO"
+  ],
+  "clues": "Postwar white-brick high-rises on a Manhattan avenue corner, construction site; Upper East Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.77,
+  "lon": -73.956,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4455",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Detached and semi-detached brick/frame houses with ornate fences and garages; southern Brooklyn (Marine Park / Dyker Heights) look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Marine Park",
+  "lat": 40.607,
+  "lon": -73.928,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4456",
+  "text": [
+   "RAEEL FIRE PROTECTION",
+   "516-593-2080"
+  ],
+  "clues": "Zaha Hadid's curved-glass 520 West 28th St beside the High Line, which crosses the street to the east: West Chelsea.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.005,
+   "Queens": 0.005,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "West Chelsea",
+  "lat": 40.7513,
+  "lon": -74.004,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4457",
+  "text": [],
+  "clues": "Semi-detached brick-and-siding houses with raised stoops and garages, wide quiet street; eastern Queens or Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0,
+   "Brooklyn": 0.15,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Bayside / Fresh Meadows",
+  "lat": 40.74,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4458",
+  "text": [
+   "EMERGENCY BOILER & PLUMBING SERVICE",
+   "NEXTGEN COLLISION CENTER",
+   "U-HAUL"
+  ],
+  "clues": "Green-girder elevated expressway on concrete piers over a service road with auto shops and walk-up tenements; Bruckner Expressway in the South Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.2,
+   "Queens": 0.15,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Port Morris / Mott Haven",
+  "lat": 40.808,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4459",
+  "text": [],
+  "clues": "Detached frame houses with gable roofs and rear garages; southeastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.715,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,2 @@
+# 60/40 split with self-training: single-backbone 8x8 heads (DINOv3, DINOv2, StreetCLIP), 2 each; see h0_sb_c40_a.task
+for b in dv3_512g8:dv3 dv2_518g8:dv2 sclip_336g8:sclip; do py $GPU scripts/predict_ens.py --models ${b%%:*} --cv --holdout 2 --pseudo $ROOT/pseudo/ps_cv40_r2_f75.npz --seeds 2 --save_dir $ROOT/frozen/sb40_${b##*:}_r2_f75 > $ROOT/logs/sb40_${b##*:}.log 2>&1; done

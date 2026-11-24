@@ -1,0 +1,9 @@
+# Sanity test of weight-averaged ("soup") fine-tuned backbones, fold 0, PE-L@448: average of the plain fine-tune x_pel448_g8 and its self-trained twin x_pel448_g8_ps
+# (the only two fold-0 checkpoints of one backbone). The twin has seen the fold-0 queries with pseudo labels, so this only shows whether averaging keeps the tokens intact:
+# heads on the x_pel448_g8 tokens: pair 2.016 km (frozen/ftf0_pel_g8); here the twin alone (frozen/ftf0_pel_ps) and the average (frozen/ftf0_pel_soup).
+mkdir -p $ROOT/runs/soup
+A=$ROOT/runs/x_pel448_g8/ckpt/final_pe_l_448_f0_s1.pt; B=$(ls $ROOT/runs/x_pel448_g8_ps/ckpt/final_*.pt | head -1)
+py $GPU scripts/soup.py $ROOT/runs/soup/pel_f0_soup2.pt $A $B > $ROOT/logs/soup_f0.log 2>&1
+py $GPU hpc/extract_feats.py pe_l_448g8_sf0=pe_l@448 pe_l_448g8_psf0=pe_l@448 --grid 8 --splits train --weights pe_l_448g8_sf0=$ROOT/runs/soup/pel_f0_soup2.pt pe_l_448g8_psf0=$B >> $ROOT/logs/soup_f0.log 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_448g8_sf0 --cv --seeds 2 --save_dir $ROOT/frozen/ftf0_pel_soup >> $ROOT/logs/soup_f0.log 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_448g8_psf0 --cv --seeds 2 --save_dir $ROOT/frozen/ftf0_pel_ps >> $ROOT/logs/soup_f0.log 2>&1

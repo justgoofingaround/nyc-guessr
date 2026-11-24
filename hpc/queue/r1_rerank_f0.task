@@ -1,0 +1,2 @@
+# fold 0: cross-encoder re-ranker over the heads' top-200 candidates (tokens of three 8x8 backbones)
+py $GPU rerank.py --models pe_l_448g8 dv3_512g8 dv2_518g8 --cand_dir $ROOT/frozen/six8_cv --cv --epochs 16 --eval_every 4 --out $ROOT/rerank/r1_f0.npz >> $ROOT/logs/rerank_r1_f0.log 2>&1

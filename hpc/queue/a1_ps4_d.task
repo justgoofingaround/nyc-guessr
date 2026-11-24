@@ -1,0 +1,3 @@
+# Self-training round 4 (full data): six-backbone 8x8 heads, seeds 33 34 35, trained on all train rows + the test photos labelled by the orientation-aware mix s6_o10 (LB 0.74545; pseudo/test_r4_f100.npz)
+M="pe_l_448g8 dv3_512g8 dv2_518g8 pe_g_448g8 clip_h_378g8 sclip_336g8"
+py $GPU scripts/predict_ens.py --models $M --members 33 34 35 --test_cpu --pseudo $ROOT/pseudo/test_r4_f100.npz --save_dir $ROOT/frozen/six8_full_ps4 >> $ROOT/logs/six8ps4_d.log 2>&1

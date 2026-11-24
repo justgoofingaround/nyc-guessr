@@ -1,0 +1,406 @@
+[
+ {
+  "id": "t_4320",
+  "text": [
+   "ALEXANDRIA",
+   "amazon"
+  ],
+  "clues": "Smokestack lettered ALEXANDRIA on a white former factory amid industrial blocks with towers to the west: Alexandria's life-science campus at 30-02 48th Ave, Long Island City.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.07,
+   "Queens": 0.85,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Long Island City",
+  "lat": 40.741,
+  "lon": -73.937,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4321",
+  "text": [
+   "STARBUCKS",
+   "POPEYES",
+   "Burlington",
+   "BANK OF AMERICA",
+   "five BELOW",
+   "7-ELEVEN",
+   "GREEN HOUSE",
+   "ORGANIC AMERICAN EUROPEAN",
+   "CANNABOLOGY"
+  ],
+  "clues": "Busy commercial strip under a curving elevated line with chain stores and a green boro taxi; no street name readable.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.25,
+   "Queens": 0.27,
+   "Bronx": 0.44,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Longwood / Westchester Ave",
+  "lat": 40.824,
+  "lon": -73.892,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4322",
+  "text": [],
+  "clues": "Red-brick public housing towers beside attached rowhouses with front garages on a wide treed avenue; generic outer-borough look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.42,
+   "Queens": 0.25,
+   "Bronx": 0.27,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Canarsie",
+  "lat": 40.638,
+  "lon": -73.893,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4323",
+  "text": [],
+  "clues": "Frame houses and walk-up apartments next to a stone retaining wall carrying a raised rail/highway; generic look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.33,
+   "Queens": 0.22,
+   "Bronx": 0.4,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Hunts Point / Longwood",
+  "lat": 40.815,
+  "lon": -73.899,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4324",
+  "text": [],
+  "clues": "Detached brick ranch and two-storey houses with lawns on a quiet wide street: eastern Queens suburban style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.72,
+   "Bronx": 0.07,
+   "Staten Island": 0.13
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.72,
+  "lon": -73.742,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4325",
+  "text": [],
+  "clues": "Unbroken rows of brownstone and brick rowhouses with stoops on a tree-lined street: classic central Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.8,
+   "Queens": 0.04,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.684,
+  "lon": -73.933,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4326",
+  "text": [],
+  "clues": "Mix of attached brick rowhouses with patterned brick, frame houses and a bike-laned street; generic outer-borough look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.5,
+   "Queens": 0.2,
+   "Bronx": 0.26,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.645,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4327",
+  "text": [
+   "Famous COLFAX DELI GROCERY",
+   "718-217-6666",
+   "QUEENS TABERNACLE CHURCH",
+   "Duct work"
+  ],
+  "clues": "Corner deli named after Colfax St with a 718-217 number and a Queens Tabernacle Church next door, in low-density detached housing: Queens Village area.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.04,
+   "Queens": 0.9,
+   "Bronx": 0.03,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.712,
+  "lon": -73.748,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4328",
+  "text": [],
+  "clues": "Tall red-brick apartment towers on rocky bedrock outcrops with hilly streets: northwest Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.03,
+   "Queens": 0.04,
+   "Bronx": 0.66,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "University Heights / Kingsbridge",
+  "lat": 40.858,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4329",
+  "text": [
+   "THE Top Knot SALON",
+   "72-47",
+   "72-49",
+   "718-894-3600",
+   "Lovely Bloom Decorations",
+   "WE DELIVER",
+   "72-51",
+   "NEW BEGINNINGS",
+   "POSITIVE"
+  ],
+  "clues": "Queens-style hyphenated addresses 72-47/72-49 and a 718-894 (Middle Village/Maspeth) phone number on a commercial avenue with brick two-family rows beside a park/cemetery edge.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.04,
+   "Queens": 0.94,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.712,
+  "lon": -73.877,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4330",
+  "text": [],
+  "clues": "Narrow, leafy street of 19th-century red-brick walk-ups and a small playground: brownstone Brooklyn or the Village.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.58,
+   "Queens": 0.04,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Cobble Hill / Boerum Hill",
+  "lat": 40.687,
+  "lon": -73.993,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4331",
+  "text": [
+   "ANDAMIO",
+   "34-66"
+  ],
+  "clues": "Queens-style hyphenated building number 34-66 on a street of brick six-storey apartments with new mid-rise towers: northwest Queens (Astoria).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.04,
+   "Queens": 0.91,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.756,
+  "lon": -73.923,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4332",
+  "text": [],
+  "clues": "Brick attached rowhouses and small apartment buildings with plane trees: generic Brooklyn/Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.5,
+   "Queens": 0.32,
+   "Bronx": 0.14,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.623,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4333",
+  "text": [],
+  "clues": "Continuous rows of Italianate brownstones on a wide bike-laned street: Fort Greene / Clinton Hill style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.84,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Clinton Hill",
+  "lat": 40.688,
+  "lon": -73.965,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4334",
+  "text": [],
+  "clues": "Brick Cape Cods with lawns and awnings on a quiet wide street: eastern Queens suburban style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.06,
+   "Queens": 0.78,
+   "Bronx": 0.05,
+   "Staten Island": 0.11
+  },
+  "neighborhood": "Bellerose",
+  "lat": 40.731,
+  "lon": -73.72,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4335",
+  "text": [],
+  "clues": "Frame rowhouses with stoops facing a sunken expressway trench and a plaza, with brick apartment blocks: Bronx look along the Cross Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.25,
+   "Queens": 0.12,
+   "Bronx": 0.56,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Tremont",
+  "lat": 40.841,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4336",
+  "text": [],
+  "clues": "Ornate brownstone and limestone rowhouses with bays and stoops on a leafy one-way street: Park Slope / Crown Heights style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.88,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.672,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4337",
+  "text": [
+   "West Cuisine",
+   "99c",
+   "DISCOUNT",
+   "FOR LEASE",
+   "718-437-6180",
+   "AHEAD"
+  ],
+  "clues": "Brick walk-up apartments over shops with a West Indian/Guyanese eatery and a 718-437 phone number: Flatbush-area Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.6,
+   "Queens": 0.12,
+   "Bronx": 0.25,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.644,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4338",
+  "text": [
+   "MIDWOOD FLATS",
+   "573A",
+   "Rambo Style",
+   "LAW OFFICE",
+   "HARDWARE"
+  ],
+  "clues": "The Midwood Flats bar on a corner of Flatbush Ave (store number 573A) with prewar apartment blocks and a tall postwar tower: Flatbush Ave at Midwood St, Prospect Lefferts Gardens.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.96,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Prospect Lefferts Gardens",
+  "lat": 40.6588,
+  "lon": -73.9605,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4339",
+  "text": [],
+  "clues": "Closely spaced small detached frame houses with fences on a narrow street: southeast Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.72,
+   "Bronx": 0.05,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "South Jamaica",
+  "lat": 40.69,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

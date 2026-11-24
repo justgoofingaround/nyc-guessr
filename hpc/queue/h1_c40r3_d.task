@@ -1,0 +1,2 @@
+# 60/40 split, generation 2: DINOv3 single-backbone heads with the r3 labels (top 75%); twin: frozen/sb40_dv3_r2_f75. See h1_c40r3_a.task.
+py $GPU scripts/predict_ens.py --models dv3_512g8 --cv --holdout 2 --pseudo $ROOT/pseudo/ps_cv40_r3_f75.npz --seeds 2 --save_dir $ROOT/frozen/sb40_dv3_r3_f75 > $ROOT/logs/sb40r3_dv3.log 2>&1

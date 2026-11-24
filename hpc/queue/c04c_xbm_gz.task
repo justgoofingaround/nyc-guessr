@@ -1,0 +1,4 @@
+# fold-0 study: contrastive loss with whole-training-set negatives / a grey zone (--xbm 8 --neg_min 1.0). PE-L@448 8x8 + 3 augmented copies; reference v2_pel_g8a3: 2.647 / 2.618, both 2.374 km
+D=$ROOT/frozen/v2_c04c_xbm_gz; L=$ROOT/logs/study_c04c_xbm_gz.log
+py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --seeds 2 --aug 3 --xbm 8 --neg_min 1.0 --save_dir $D >> $L 2>&1
+echo "== c04c_xbm_gz: --xbm 8 --neg_min 1.0" >> $L; py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --merge_dir $D | grep -E '^members' >> $L 2>&1

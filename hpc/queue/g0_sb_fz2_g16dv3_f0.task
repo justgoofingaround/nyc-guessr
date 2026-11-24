@@ -1,0 +1,4 @@
+# Fold 0: single-backbone heads on FINE-TUNED DINOv3 tokens at 16x16 per view (8x8 pair: 2.281 km, frozen/ftf0_dv3_g8)
+W=$ROOT/runs/x_dv3_512_g8/ckpt/final_dinov3_l_512_f0_s1.pt
+py $GPU hpc/extract_feats.py dv3_512g16_ftf0=dinov3_l@512 --grid 16 --splits train --weights dv3_512g16_ftf0=$W > $ROOT/logs/ftf0_dv3_g16.log 2>&1
+py $GPU scripts/predict_ens.py --models dv3_512g16_ftf0 --cv --seeds 2 --save_dir $ROOT/frozen/ftf0_dv3_g16 >> $ROOT/logs/ftf0_dv3_g16.log 2>&1

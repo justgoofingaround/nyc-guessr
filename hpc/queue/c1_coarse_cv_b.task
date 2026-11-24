@@ -1,0 +1,3 @@
+# Fold 0: six-backbone 8x8 heads with COARSE cells (32 256 instead of 768-1536), seeds 52 53: region classifiers for a hierarchical decode (gate the candidates by the region probability; scripts/coarse_gate.py)
+M="pe_l_448g8 dv3_512g8 dv2_518g8 pe_g_448g8 clip_h_378g8 sclip_336g8"
+py $GPU scripts/predict_ens.py --models $M --cv --members 52 53 --cell_sizes 32 256 --save_dir $ROOT/frozen/six8_cv_coarse >> $ROOT/logs/six8_cv_coarse_b.log 2>&1

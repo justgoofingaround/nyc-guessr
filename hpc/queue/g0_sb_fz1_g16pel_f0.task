@@ -1,0 +1,4 @@
+# Fold 0: single-backbone heads on FINE-TUNED PE-L tokens at 16x16 per view (8x8 pair: 2.016 km, frozen/ftf0_pel_g8; frozen 16x16 pair 2.358 vs frozen 8x8 2.503)
+W=$ROOT/runs/x_pel448_g8/ckpt/final_pe_l_448_f0_s1.pt
+py $GPU hpc/extract_feats.py pe_l_448g16_ftf0=pe_l@448 --grid 16 --splits train --weights pe_l_448g16_ftf0=$W > $ROOT/logs/ftf0_pel_g16.log 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_448g16_ftf0 --cv --seeds 2 --save_dir $ROOT/frozen/ftf0_pel_g16 >> $ROOT/logs/ftf0_pel_g16.log 2>&1

@@ -1,0 +1,2 @@
+# Full data, second family of FINE-TUNED tokens (other fine-tune runs than the *_ft3 features, for diversity): 8x8 tokens from runs/p_dv2_518_e4_ps/ckpt/final_dinov2_l_518_all_s1.pt, train + test (a finished file is skipped).
+py $GPU hpc/extract_feats.py dv2_518g8_ft1=dinov2_l@518 --grid 8 --weights dv2_518g8_ft1=$ROOT/runs/p_dv2_518_e4_ps/ckpt/final_dinov2_l_518_all_s1.pt >> $ROOT/logs/ftfeat_b_dv2.log 2>&1

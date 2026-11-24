@@ -1,0 +1,409 @@
+[
+ {
+  "id": "t_5740",
+  "text": [
+   "LUCERO PRODUCE",
+   "Tel: 718-590-9683",
+   "www.luceroproduce.com",
+   "PARKING",
+   "Cabrera's Produce Llc",
+   "347-610-2362"
+  ],
+  "clues": "Lucero Produce wholesale warehouse with a 718-590 (Bronx) number in a dense produce/food-distribution industrial block, typical of Hunts Point.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.08,
+   "Bronx": 0.8,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Hunts Point",
+  "lat": 40.813,
+  "lon": -73.889,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5741",
+  "text": [
+   "amazon"
+  ],
+  "clues": "Brick mid-rise housing-project towers with scaffolding on a leafy residential street; no decisive text.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.35,
+   "Queens": 0.15,
+   "Bronx": 0.3,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "unknown",
+  "lat": 40.67,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5742",
+  "text": [],
+  "clues": "Pre-war brick apartment buildings and semi-attached brick houses with balustrades, typical of south/central Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.65,
+   "Queens": 0.2,
+   "Bronx": 0.1,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Midwood / Bensonhurst",
+  "lat": 40.62,
+  "lon": -73.97,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5743",
+  "text": [
+   "NO PARKING ANYTIME"
+  ],
+  "clues": "Rows of tan-brick three-storey tenements with cornices and a church, typical of Bushwick / Ridgewood.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.7,
+   "Queens": 0.22,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.696,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5744",
+  "text": [
+   "CORLEARS JUN(IOR HIGH SCHOOL)"
+  ],
+  "clues": "Corlears Junior High School (JHS 56) on Henry Street, Lower East Side; tenements with fire escapes, downtown towers to the west.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.04,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.7137,
+  "lon": -73.986,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5745",
+  "text": [
+   "SELF STORAGE"
+  ],
+  "clues": "Art-deco building converted to self storage next to a park, low brick industrial-residential street with bike lane; looks like Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.55,
+   "Queens": 0.15,
+   "Bronx": 0.12,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "unknown",
+  "lat": 40.685,
+  "lon": -73.97,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5746",
+  "text": [],
+  "clues": "Wide two-way residential street with pre-war apartment buildings and brick semi-detached houses with porches, south Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.7,
+   "Queens": 0.18,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.62,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5747",
+  "text": [],
+  "clues": "Leafy street of ornate brownstone row houses, classic Park Slope / Prospect Heights.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.83,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.674,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5748",
+  "text": [
+   "ONE WAY"
+  ],
+  "clues": "Mobile-home park with white picket fences beside a wide suburban road and woods; NYC's trailer parks are in western Staten Island.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.07,
+   "Bronx": 0.03,
+   "Staten Island": 0.87
+  },
+  "neighborhood": "Bloomfield / Goethals",
+  "lat": 40.63,
+  "lon": -74.17,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5749",
+  "text": [
+   "MAVIS DISCOUNT TIRE",
+   "McDonald's",
+   "Budget",
+   "ONE WAY"
+  ],
+  "clues": "Wide auto-oriented arterial with dealerships, gas station, Mavis and McDonald's; apartment towers to the south; outer-borough look only.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.2,
+   "Queens": 0.35,
+   "Bronx": 0.2,
+   "Staten Island": 0.23
+  },
+  "neighborhood": "unknown",
+  "lat": 40.73,
+  "lon": -73.85,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5750",
+  "text": [],
+  "clues": "Leafy street of Italianate brick and brownstone row houses, typical of Cobble Hill / Boerum Hill / Carroll Gardens.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.8,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Cobble Hill / Boerum Hill",
+  "lat": 40.687,
+  "lon": -73.993,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5751",
+  "text": [
+   "HUB-LIC",
+   "hub-lic.com",
+   "KND Management Company"
+  ],
+  "clues": "Banner 'HUB-LIC' (Long Island City) on a multi-storey industrial loft building amid low brick factories.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.85,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Long Island City",
+  "lat": 40.74,
+  "lon": -73.933,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5752",
+  "text": [
+   "BISHOP BOARDMAN RESIDENCES"
+  ],
+  "clues": "Bishop Boardman Residences senior building beside red-brick and brownstone row houses; Brooklyn brownstone belt.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.85,
+   "Queens": 0.03,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Crown Heights / Prospect Heights",
+  "lat": 40.676,
+  "lon": -73.955,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5753",
+  "text": [],
+  "clues": "Detached frame and brick houses with porches on a two-way street with overhead wires; outer-borough residential look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.4,
+   "Queens": 0.33,
+   "Bronx": 0.22,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.645,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5754",
+  "text": [
+   "VIDA PHARMACY",
+   "FARMACIA",
+   "212-923-3524",
+   "FREE DELIVERY",
+   "Western Union",
+   "1620",
+   "CARIDAD RESTAURANT",
+   "LOTTERY"
+  ],
+  "clues": "Pharmacy with a 212-923 phone number (Washington Heights exchange), Dominican 'Caridad Restaurant', pre-war apartment blocks on an avenue.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.72,
+   "Brooklyn": 0.03,
+   "Queens": 0.03,
+   "Bronx": 0.21,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.854,
+  "lon": -73.93,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5755",
+  "text": [
+   "RED CARPET",
+   "ALL SIZES",
+   "CUSTOM SIZES",
+   "JANUS et Cie",
+   "VICTOR GALLERY",
+   "DECORATIVE ARTS",
+   "232",
+   "THE FINE ARTS BUILDING",
+   "232 East 59th"
+  ],
+  "clues": "The Fine Arts Building at 232 East 59th Street (Janus et Cie, decorator showrooms), Midtown East near the Queensboro Bridge approach.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.96,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Midtown East / Sutton area",
+  "lat": 40.761,
+  "lon": -73.9643,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5756",
+  "text": [],
+  "clues": "Post-Sandy rebuilt frame houses, flat coastal terrain, elevated structure to the south and tall brick apartment blocks: Rockaway peninsula look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.72,
+   "Bronx": 0.03,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Arverne / Edgemere (Rockaway)",
+  "lat": 40.595,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5757",
+  "text": [],
+  "clues": "Wide avenue with high-rise apartment towers, MTA buses and glass skyscrapers to the north-east; East Midtown / Murray Hill near First Avenue.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.04,
+   "Queens": 0.04,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Murray Hill / Turtle Bay",
+  "lat": 40.747,
+  "lon": -73.972,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5758",
+  "text": [],
+  "clues": "Six-storey pre-war beige and brick apartment buildings with fire escapes on a street with a bike lane; Bronx / upper Manhattan look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.15,
+   "Queens": 0.13,
+   "Bronx": 0.4,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.83,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5759",
+  "text": [],
+  "clues": "Wooded hillside parking lot below brick high-rise co-op towers, typical of Riverdale.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.08,
+   "Queens": 0.15,
+   "Bronx": 0.6,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Riverdale",
+  "lat": 40.885,
+  "lon": -73.911,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

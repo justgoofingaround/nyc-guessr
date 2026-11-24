@@ -1,0 +1,3 @@
+# Cross-fitted generation 2, more P heads (PE-L FT + DINOv3 FT tokens) on other pairings of the token sets (scheme: k0_x7_00.task). They train on the GPUs while the evening's
+# mixes are built on the CPU cores of the same node (hpc/jobs/m1.sbatch). m29 (P): pe_l_448g8_ft0 dv3_512g8_ft1, half x1.
+py $GPU scripts/predict_ens.py --models pe_l_448g8_ft0 dv3_512g8_ft1 --members 29 --pseudo $ROOT/pseudo/test_r7_f75_x1.npz --save_dir $ROOT/frozen/x7_1 >> $ROOT/logs/x7_m29.log 2>&1

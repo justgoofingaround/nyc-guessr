@@ -1,0 +1,413 @@
+[
+ {
+  "id": "t_5760",
+  "text": [
+   "234 E 4th St",
+   "Gnoccheria by Luzzo's",
+   "PIZZA",
+   "U-HAUL",
+   "$19.95"
+  ],
+  "clues": "Awning of Gnoccheria at 234 E 4th St with Citi Bike dock and tenements: East Village between Avenues A and B.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Village",
+  "lat": 40.7225,
+  "lon": -73.9832,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5761",
+  "text": [],
+  "clues": "Detached Tudor-style houses on leafy streets with overhead wires; typical of eastern Queens (Queens Village/Hollis/Bellerose).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.6,
+   "Bronx": 0.1,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.723,
+  "lon": -73.744,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5762",
+  "text": [
+   "PERFIC AUTO",
+   "COLLISION CENTER",
+   "FRONTLINE AUTOMOTIVE INC."
+  ],
+  "clues": "Light-industrial block with auto body shops and a converted loft school building; South Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.3,
+   "Queens": 0.15,
+   "Bronx": 0.5,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Port Morris / Mott Haven",
+  "lat": 40.808,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5763",
+  "text": [
+   "B 108 St",
+   "SPEED LIMIT 30",
+   "TACOS",
+   "PIZZA"
+  ],
+  "clues": "Street sign B 108 St with Jamaica Bay behind the fence to the north: Beach Channel Dr, Rockaway Park.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.97,
+   "Bronx": 0.0,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Rockaway Park",
+  "lat": 40.585,
+  "lon": -73.8265,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5764",
+  "text": [
+   "CUSTOM CABINETRY",
+   "COUNTERTOP",
+   "929.762.9204",
+   "New Sunrise Tile",
+   "133-09",
+   "GM CABINET",
+   "WHOLESALE",
+   "133-05 35 Ave",
+   "EASY KITCHEN & BATH INC",
+   "Pit Stop Garage Inc",
+   "718-"
+  ],
+  "clues": "Address 133-05 35 Ave on GM Cabinet and Chinese-language cabinet/tile shops: Flushing west of Prince St near College Point Blvd.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.97,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.7636,
+  "lon": -73.8378,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5765",
+  "text": [],
+  "clues": "Brick and sided Cape Cod houses on a quiet grid; eastern Queens suburban style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Bellerose / Glen Oaks",
+  "lat": 40.735,
+  "lon": -73.725,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5766",
+  "text": [],
+  "clues": "Narrow residential street of frame and brick one/two-family houses with front fences; south Brooklyn or southern Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Midwood / Flatlands",
+  "lat": 40.625,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5767",
+  "text": [
+   "641"
+  ],
+  "clues": "Six-storey prewar brick apartment houses, an elevated train crossing to the south and a red-brick public-housing tower; Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.15,
+   "Queens": 0.05,
+   "Bronx": 0.65,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse / Highbridge",
+  "lat": 40.835,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5768",
+  "text": [
+   "52 Av",
+   "NO VEHICLES OVER 3 TONS",
+   "STOP"
+  ],
+  "clues": "Street sign reading 52 Av (Queens hyphen-style avenue) with attached brick rowhouses typical of Maspeth/Woodside.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.9,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Maspeth / Woodside",
+  "lat": 40.735,
+  "lon": -73.899,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5769",
+  "text": [
+   "272 E 7TH STREET NEW YORK, NY 10009",
+   "URBAN HOMESTEADING ASSISTANCE BOARD",
+   "Skyline Scaffolding",
+   "(718) 517-0481"
+  ],
+  "clues": "Banner '272 E 7th Street New York NY 10009' with public-housing towers to the east: E 7th St between Avenues C and D.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.0,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Village / Alphabet City",
+  "lat": 40.7232,
+  "lon": -73.9785,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5770",
+  "text": [],
+  "clues": "Steel Park Avenue Metro-North viaduct running north-south with parking beneath and brownstones to the west: East Harlem.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.03,
+   "Queens": 0.02,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.8,
+  "lon": -73.9425,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5771",
+  "text": [
+   "COFFEE SHOP",
+   "718-",
+   "One Pup Two Pup"
+  ],
+  "clues": "Low brick commercial buildings, a mural, a school smokestack and mid-rise housing; outer-borough working-class area, 718 number.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.2,
+   "Bronx": 0.3,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "East New York",
+  "lat": 40.67,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5772",
+  "text": [
+   "41-53"
+  ],
+  "clues": "Queens-style hyphenated address 41-53 on a 1920s apartment house among detached frame houses; Elmhurst/Flushing look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.8,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Elmhurst",
+  "lat": 40.743,
+  "lon": -73.879,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5773",
+  "text": [
+   "DO NOT ENTER"
+  ],
+  "clues": "Low-rise red-brick public housing with lawns and plane trees, a tall tower in the distance to the south; outer-borough style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.35,
+   "Queens": 0.4,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria / Ravenswood",
+  "lat": 40.765,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5774",
+  "text": [],
+  "clues": "Detached brick colonials and Cape Cods with lawns; eastern Queens (Fresh Meadows/Hollis Hills) style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5775",
+  "text": [
+   "BUMP",
+   "EMERGENCY"
+  ],
+  "clues": "Large mid-century brick co-op slabs on pilotis along a wide street; Mitchell-Lama style complex, borough unclear.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.3,
+   "Queens": 0.1,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.716,
+  "lon": -73.983,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5776",
+  "text": [],
+  "clues": "Detached frame and newer brick houses on a tree-lined grid; Flushing or Midwood style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.5,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Flushing / Murray Hill",
+  "lat": 40.76,
+  "lon": -73.81,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5777",
+  "text": [
+   "FOOD"
+  ],
+  "clues": "Wide divided boulevard with a park/athletic field on one side and a strip shopping centre with supermarket plus co-op towers on the other; Starrett City / Canarsie look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.2,
+   "Bronx": 0.25,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Spring Creek / East New York",
+  "lat": 40.655,
+  "lon": -73.885,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5778",
+  "text": [],
+  "clues": "Detached brick Tudor and frame houses with an early-20th-century brick public school; southeast Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "St. Albans / Hollis",
+  "lat": 40.7,
+  "lon": -73.765,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5779",
+  "text": [],
+  "clues": "Attached brick two-family houses with red tile roofs and an arched railway viaduct crossing the street to the north, resembling the Hell Gate approach in Astoria.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria (Ditmars)",
+  "lat": 40.774,
+  "lon": -73.908,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

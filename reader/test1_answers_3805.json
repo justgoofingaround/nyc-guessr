@@ -1,0 +1,392 @@
+[
+ {
+  "id": "t_3805",
+  "text": [
+   "B69",
+   "Vanderbilt",
+   "Van Leeuwen"
+  ],
+  "clues": "Street sign Vanderbilt and a B69 bus (Vanderbilt Ave route) with new Pacific Park towers to the north: Prospect Heights, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.95,
+   "Queens": 0.02,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Prospect Heights",
+  "lat": 40.68,
+  "lon": -73.9688,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3806",
+  "text": [],
+  "clues": "Brick capes and Tudor-style detached houses with low brick fences on a wide two-lane street; typical southeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Cambria Heights",
+  "lat": 40.692,
+  "lon": -73.738,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3807",
+  "text": [],
+  "clues": "Detached suburban houses opposite a brick school and schoolyard, a low plane overhead; looks like southeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.7,
+   "Bronx": 0.06,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Springfield Gardens",
+  "lat": 40.675,
+  "lon": -73.755,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3808",
+  "text": [],
+  "clues": "Two-storey brick garden apartments facing a large park with a green bike lane; eastern Queens garden-apartment style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.72,
+   "Bronx": 0.12,
+   "Staten Island": 0.06
+  },
+  "neighborhood": "Oakland Gardens",
+  "lat": 40.743,
+  "lon": -73.757,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3809",
+  "text": [],
+  "clues": "Rows of detached two-storey frame houses with stoops and overhead wires on a narrow street; south Brooklyn or Queens style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.42,
+   "Bronx": 0.03,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.62,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3810",
+  "text": [
+   "NO STANDING Anytime"
+  ],
+  "clues": "Hilly street with terraced lawns, Belgian-block curbs and large frame houses: Staten Island North/East Shore style.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.1,
+   "Bronx": 0.07,
+   "Staten Island": 0.75
+  },
+  "neighborhood": "Grasmere",
+  "lat": 40.602,
+  "lon": -74.082,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3811",
+  "text": [
+   "KEY 4U",
+   "V V&C TRANSPORTATION",
+   "STOP",
+   "72"
+  ],
+  "clues": "School buses parked by a school next to a park with high-rise housing towers behind; generic outer-borough look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.32,
+   "Queens": 0.2,
+   "Bronx": 0.38,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Soundview",
+  "lat": 40.825,
+  "lon": -73.865,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3812",
+  "text": [
+   "SPEED LIMIT 30"
+  ],
+  "clues": "Whitney Museum to the east, the Standard hotel and Hudson River park to the north/west on West Street: Meatpacking District at Gansevoort St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.005,
+   "Queens": 0.005,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Meatpacking District",
+  "lat": 40.7394,
+  "lon": -74.0102,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3813",
+  "text": [],
+  "clues": "Six-storey brick co-op apartment buildings with landscaped corners and newer infill; typical of central Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.25,
+   "Queens": 0.55,
+   "Bronx": 0.16,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.725,
+  "lon": -73.856,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3814",
+  "text": [],
+  "clues": "Pre-war walk-up tenements and a newer mid-rise with a bike lane; Brooklyn brownstone-belt style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.6,
+   "Queens": 0.1,
+   "Bronx": 0.2,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.672,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3815",
+  "text": [
+   "N.Y. 1115",
+   "PARAMEDIC"
+  ],
+  "clues": "Brownstones and a tenement next to a schoolyard with brick public-housing towers to the north; central Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.6,
+   "Queens": 0.05,
+   "Bronx": 0.21,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.686,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3816",
+  "text": [
+   "PARK 24",
+   "PARKING SPECIAL $10"
+  ],
+  "clues": "New dark-brick loft-style rentals beside a glass institutional building and low industrial buildings; looks like Long Island City or north Brooklyn.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.4,
+   "Queens": 0.48,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Long Island City",
+  "lat": 40.747,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3817",
+  "text": [
+   "NYPH",
+   "NewYork-Presbyterian",
+   "STAY AMAZING",
+   "PACE UNIVERSITY",
+   "24 hr. Parking",
+   "A&L"
+  ],
+  "clues": "NewYork-Presbyterian Lower Manhattan Hospital entrance with NYPH barriers and a Pace University tower to the north: Gold/William St area of Lower Manhattan.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Financial District / Civic Center",
+  "lat": 40.7105,
+  "lon": -74.0048,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3818",
+  "text": [],
+  "clues": "Romanesque brownstone rowhouses and pre-war apartment buildings on a tree-lined side street ending at a park: Upper West Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.12,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.787,
+  "lon": -73.976,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3819",
+  "text": [],
+  "clues": "Hilly, leafy street with Belgian-block curbs, detached houses and small brick apartment houses; Staten Island or Riverdale style.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.06,
+   "Queens": 0.1,
+   "Bronx": 0.25,
+   "Staten Island": 0.58
+  },
+  "neighborhood": "Stapleton Heights",
+  "lat": 40.628,
+  "lon": -74.085,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3820",
+  "text": [],
+  "clues": "Elevated expressway beside a rail yard on the Harlem River with the High Bridge, its water tower and the Washington Bridge to the north and a wooded bluff to the east: Major Deegan Expressway, Highbridge, Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.92,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge",
+  "lat": 40.83,
+  "lon": -73.9325,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3821",
+  "text": [],
+  "clues": "Brick attached houses with red tile awnings and dense overhead wires on a street with a painted bike lane; south Brooklyn or Queens style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.35,
+   "Bronx": 0.12,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.597,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3822",
+  "text": [
+   "AMIGO'S 43",
+   "PHARMACY",
+   "41"
+  ],
+  "clues": "Old 19th-century frame and brick houses on a hilly street with a bike lane and a small strip of shops; Staten Island North Shore look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.05,
+   "Bronx": 0.1,
+   "Staten Island": 0.8
+  },
+  "neighborhood": "Port Richmond",
+  "lat": 40.636,
+  "lon": -74.13,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3823",
+  "text": [],
+  "clues": "Attached brick houses with Tudor gables on a leafy street with a six-storey apartment building behind; Midwood/Flatbush or central Queens style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.625,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3824",
+  "text": [],
+  "clues": "Large new detached mansions mixed with brick colonials and capes on wide quiet streets; northeast Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.72,
+   "Bronx": 0.05,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

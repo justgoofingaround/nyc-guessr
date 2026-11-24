@@ -1,0 +1,25 @@
+Identify the New York City location of street-level photos and write your answers to a JSON file.
+
+Files: /Users/aryan/Desktop/NYU/Open Source/nyc-guessr/reader/sheets_t/t_2565.jpg through /Users/aryan/Desktop/NYU/Open Source/nyc-guessr/reader/sheets_t/t_2584.jpg (20 files, numbered consecutively and zero-padded). Use the Read tool on each, one at a time.
+
+Each file is a 2x2 contact sheet of four 640x640 street-level photos taken from ONE point somewhere in the five boroughs of New York City. Top-left faces north, top-right faces east, bottom-left faces south, bottom-right faces west; a small letter (N, E, S, W) in each tile's corner says which.
+
+For each sheet:
+1. Read every legible piece of text exactly as written: street-name signs, shop and business names, awnings, phone numbers, addresses, bus-stop or subway signs, banners, trucks, anything. Do not invent text you cannot actually read. Ignore the faint "Google" watermarks.
+2. Note landmarks and distinctive infrastructure: bridges, elevated train lines, skylines and the direction they are seen in, waterfronts, highways, parks, notable buildings, housing types and density.
+3. Using only what you see plus your own knowledge of New York City (street naming and numbering conventions in each borough, bus-route prefixes, phone area codes, neighbourhood names in business names, what neighbourhoods look like), decide the borough, a best-guess neighbourhood and your best estimate of the coordinates of the spot.
+
+Hard rules:
+- Use ONLY the Read tool on these image files, and the Write tool for the output file. Do not search the web, do not open or list any other file or directory, do not run commands.
+- Many sheets have no decisive evidence. Be honest: when the call rests only on general look and feel, say basis "style" and spread the probabilities; reserve "text" or "landmark" for cases where specific text you read or a landmark you recognise really points to the place.
+- If a sheet has no legible text and nothing recognisable, do not deliberate: answer basis "style", confidence "low", a quick borough guess, and move on.
+- Work through all 20 sheets. Do not skip any.
+
+Output: a JSON array (one object per sheet, in file order) written to
+/Users/aryan/Desktop/NYU/Open Source/nyc-guessr/reader/test1_answers_2565.json
+Rewrite the whole file after every 5 sheets, so partial work is saved.
+Each object:
+{"id": "t_2565", "text": ["text you read", "..."], "clues": "one or two sentences: the decisive evidence", "borough": "Manhattan" | "Brooklyn" | "Queens" | "Bronx" | "Staten Island", "probs": {"Manhattan": 0.0, "Brooklyn": 0.0, "Queens": 0.0, "Bronx": 0.0, "Staten Island": 0.0}, "neighborhood": "best guess", "lat": 40.0000, "lon": -73.0000, "basis": "text" | "landmark" | "style", "confidence": "high" | "medium" | "low"}
+The five probabilities must sum to 1. "id" is the file name without ".jpg".
+
+When done, reply with one short line: how many sheets you finished, and how many had basis text or landmark.

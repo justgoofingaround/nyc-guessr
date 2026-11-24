@@ -1,0 +1,395 @@
+[
+ {
+  "id": "t_5560",
+  "text": [
+   "STOP",
+   "5"
+  ],
+  "clues": "Campus-style parking lot ringed by woodland, 5 mph sign; looks like a college/hospital campus, typical of Staten Island.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.1,
+   "Queens": 0.25,
+   "Bronx": 0.18,
+   "Staten Island": 0.45
+  },
+  "neighborhood": "Willowbrook",
+  "lat": 40.602,
+  "lon": -74.149,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5561",
+  "text": [
+   "ONLY"
+  ],
+  "clues": "Six-storey prewar brick apartment houses with fire escapes, bus shelter, broad avenue; classic Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.15,
+   "Queens": 0.1,
+   "Bronx": 0.58,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Fordham / Kingsbridge",
+  "lat": 40.862,
+  "lon": -73.897,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5562",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Leafy street with large detached older houses and a low brick apartment building; suburban-style enclave.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.2,
+   "Queens": 0.4,
+   "Bronx": 0.28,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Jamaica Estates",
+  "lat": 40.717,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5563",
+  "text": [
+   "SPEED BUMP",
+   "15 MPH",
+   "BUMP"
+  ],
+  "clues": "Tree-lined block of brick two-family rowhouses, 6-storey walkup and a new infill building; Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.6,
+   "Queens": 0.15,
+   "Bronx": 0.2,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Borough Park",
+  "lat": 40.635,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5564",
+  "text": [
+   "END SCHOOL SPEED LIMIT"
+  ],
+  "clues": "Narrow lots of detached frame houses with solar panels, overhead wires; typical southern Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.68,
+   "Bronx": 0.07,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "South Ozone Park",
+  "lat": 40.675,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5565",
+  "text": [],
+  "clues": "Mix of prewar 5-storey walkups, newer mid-rise brick and a small ornate 3-storey; could be Bronx or central Brooklyn.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.35,
+   "Queens": 0.08,
+   "Bronx": 0.45,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Kingsbridge Heights",
+  "lat": 40.868,
+  "lon": -73.899,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5566",
+  "text": [
+   "OFFICE FOR LEASE",
+   "FOR RENT",
+   "MOBILE"
+  ],
+  "clues": "Brownstone-era 3-storey buildings, commercial avenue with Chinese-character signage; looks like Sunset Park, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.6,
+   "Queens": 0.2,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Sunset Park",
+  "lat": 40.64,
+  "lon": -74.008,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5567",
+  "text": [
+   "PARKCHESTER HOUSE & HOME",
+   "Citizens",
+   "POLICE",
+   "1499",
+   "Entrance"
+  ],
+  "clues": "Store named 'Parkchester House & Home' in the ground floor of red-brick Parkchester-style towers with Citizens bank.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.03,
+   "Queens": 0.03,
+   "Bronx": 0.9,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Parkchester",
+  "lat": 40.837,
+  "lon": -73.859,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5568",
+  "text": [],
+  "clues": "Newer semi-detached houses with driveways next to an industrial lot, wide quiet street; Staten Island or SE Brooklyn style.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.3,
+   "Bronx": 0.07,
+   "Staten Island": 0.38
+  },
+  "neighborhood": "Midland Beach",
+  "lat": 40.575,
+  "lon": -74.095,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5569",
+  "text": [],
+  "clues": "Massive concrete arches of the Hell Gate Bridge viaduct over park paths and ballfields, Triborough truss span visible; Randall's Island.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.0,
+   "Queens": 0.1,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Randall's Island",
+  "lat": 40.795,
+  "lon": -73.918,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5570",
+  "text": [],
+  "clues": "Cluster of ~25-storey tan-brick towers with balconies on a landscaped superblock, smokestack and low brick buildings to the south; Mitchell-Lama style complex.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.28,
+   "Brooklyn": 0.27,
+   "Queens": 0.08,
+   "Bronx": 0.35,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Concourse Village",
+  "lat": 40.825,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5571",
+  "text": [],
+  "clues": "Expressway ramp with grassy landfill-like mounds and overpass with green guide sign; resembles West Shore Expressway by Fresh Kills.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.2,
+   "Queens": 0.2,
+   "Bronx": 0.08,
+   "Staten Island": 0.5
+  },
+  "neighborhood": "Fresh Kills / Travis",
+  "lat": 40.58,
+  "lon": -74.19,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5572",
+  "text": [],
+  "clues": "Seven-storey red-brick co-op blocks on lawns and a low 1950s public school, wide tree-lined street; outer-borough garden-apartment style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.33,
+   "Queens": 0.4,
+   "Bronx": 0.2,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5573",
+  "text": [
+   "M-B BAIT"
+  ],
+  "clues": "Bungalows on raised lots, boats on trailers, narrow lanes on flat bay terrain; typical of Broad Channel / Rockaway bay communities.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.8,
+   "Bronx": 0.02,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Broad Channel",
+  "lat": 40.605,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5574",
+  "text": [],
+  "clues": "Identical red-brick cruciform towers, cobblestone curbs, interior loop roads and blue lamppost banners: Stuyvesant Town / Peter Cooper Village.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.04,
+   "Queens": 0.03,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Stuyvesant Town",
+  "lat": 40.732,
+  "lon": -73.978,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5575",
+  "text": [
+   "BUMP"
+  ],
+  "clues": "Prewar 6-storey Tudor/Romanesque apartment houses lining a tree-lined side street; Inwood/Washington Heights or west Bronx look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.38,
+   "Brooklyn": 0.12,
+   "Queens": 0.18,
+   "Bronx": 0.3,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Inwood",
+  "lat": 40.866,
+  "lon": -73.923,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5576",
+  "text": [
+   "EQUIPMENT RENTAL",
+   "...MBING WORLD"
+  ],
+  "clues": "Warehouses and converted loft buildings with roll-down gates; industrial-loft district like East Williamsburg/Bushwick.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.55,
+   "Queens": 0.35,
+   "Bronx": 0.06,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.712,
+  "lon": -73.932,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5577",
+  "text": [],
+  "clues": "Ornate brick and brownstone rowhouses and 3-storey buff-brick walkups along a bike-laned street; classic central Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.85,
+   "Queens": 0.05,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.685,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5578",
+  "text": [
+   "NOW LEASING",
+   "access"
+  ],
+  "clues": "New glass tower across from a large wooded park behind a low stone wall, prewar apartment buildings beyond; could be Broadway along Van Cortlandt Park.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.3,
+   "Queens": 0.05,
+   "Bronx": 0.38,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Kingsbridge",
+  "lat": 40.885,
+  "lon": -73.899,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5579",
+  "text": [],
+  "clues": "Large public-housing towers around a blue-and-white school/gym building; generic NYCHA superblock.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.32,
+   "Queens": 0.06,
+   "Bronx": 0.35,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Mott Haven",
+  "lat": 40.813,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

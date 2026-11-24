@@ -1,0 +1,396 @@
+[
+ {
+  "id": "t_4520",
+  "text": [],
+  "clues": "Red-brick NYCHA towers next to a sports field with tall netting and a new glass infill tower; Midtown supertalls seen far to the south. Fits Holmes Towers / Asphalt Green on the Upper East Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.07,
+   "Queens": 0.05,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Yorkville (Upper East Side)",
+  "lat": 40.7808,
+  "lon": -73.9465,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4521",
+  "text": [],
+  "clues": "Victorian frame houses mixed with six-storey brick apartment buildings; Flatbush-like look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.2,
+   "Bronx": 0.25,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.64,
+  "lon": -73.962,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4522",
+  "text": [],
+  "clues": "Detached frame houses on a wide street, church steeple; generic outer-borough look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.45,
+   "Bronx": 0.1,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Jamaica",
+  "lat": 40.7,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4523",
+  "text": [],
+  "clues": "Low garden apartments opposite an industrial yard, new bike lane, wide open roads.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.35,
+   "Bronx": 0.1,
+   "Staten Island": 0.4
+  },
+  "neighborhood": "Mariners Harbor",
+  "lat": 40.633,
+  "lon": -74.155,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4524",
+  "text": [
+   "USPS",
+   "freshdirect"
+  ],
+  "clues": "Industrial loading sheds with USPS sign and FreshDirect trailers, tall slit-windowed industrial buildings and smokestacks, a small wind turbine; looks like the Brooklyn Navy Yard, but Bronx Harlem River Yards also possible.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.5,
+   "Queens": 0.1,
+   "Bronx": 0.37,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Brooklyn Navy Yard",
+  "lat": 40.701,
+  "lon": -73.97,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4525",
+  "text": [],
+  "clues": "Attached two-storey brick two-family houses with stoops on tree-lined streets; Queens/Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.5,
+   "Bronx": 0.12,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.718,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4526",
+  "text": [
+   "AmerisourceBergen",
+   "AmerisourceBergen World Courier",
+   "CATERING"
+  ],
+  "clues": "Two-way protected bike lane behind jersey barriers (Crescent St style) with Long Island City / Court Square towers seen to the south; mixed light industry and frame houses.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.07,
+   "Queens": 0.88,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Long Island City / Astoria",
+  "lat": 40.7555,
+  "lon": -73.933,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4527",
+  "text": [],
+  "clues": "Rows of six-storey prewar brick apartment buildings; Queens (Rego Park/Jackson Heights) or Bronx look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.2,
+   "Queens": 0.45,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.726,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4528",
+  "text": [
+   "DENTURE WORLD",
+   "APARTMENTS AVAILABLE",
+   "SPEED LIMIT 15"
+  ],
+  "clues": "Five-storey brick apartment blocks with an elevated train line visible to the east; no locating text.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.4,
+   "Queens": 0.33,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.61,
+  "lon": -73.995,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4529",
+  "text": [
+   "SPEED LIMIT 40"
+  ],
+  "clues": "On the FDR Drive beside NYCHA towers, East River and Brooklyn waterfront to the south, Manhattan and Brooklyn Bridges plus One Manhattan Square to the west.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.04,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side (Corlears Hook)",
+  "lat": 40.7118,
+  "lon": -73.9795,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4530",
+  "text": [],
+  "clues": "Wide two-way street with Victorian frame houses and six-storey brick apartment buildings; Flatbush/Midwood look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.25,
+   "Bronx": 0.2,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.635,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4531",
+  "text": [],
+  "clues": "Suburban ranch houses with lawns and two-storey garden co-ops; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.7,
+   "Bronx": 0.07,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Oakland Gardens / Bayside",
+  "lat": 40.745,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4532",
+  "text": [],
+  "clues": "Detached and semi-detached frame houses with siding on narrow lots; Queens/south Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.5,
+   "Bronx": 0.08,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.68,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4533",
+  "text": [
+   "West St"
+  ],
+  "clues": "West Street / Route 9A boulevard with the Hudson River Park bikeway and the river to the west, West Village apartment buildings to the east.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "West Village",
+  "lat": 40.733,
+  "lon": -74.01,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4534",
+  "text": [
+   "170 & JEROME ELECTRONICS",
+   "Habibi",
+   "Yankee Jewelry",
+   "SUBWAY",
+   "CAPS UNLIMITED",
+   "CHIPOTLE",
+   "T-Mobile Authorized Retailer",
+   "800 PAIN LAW",
+   "VAULT"
+  ],
+  "clues": "Store named '170 & Jerome Electronics' beside the elevated 4 line station at 170 St; commercial 170th Street east of Jerome Ave.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.97,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge / Mount Eden",
+  "lat": 40.8398,
+  "lon": -73.9165,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4535",
+  "text": [
+   "SCHOOL XING"
+  ],
+  "clues": "Raised-ranch and high-ranch semi-detached brick/siding houses with lawns and garages; Staten Island / southeast Queens look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.35,
+   "Bronx": 0.05,
+   "Staten Island": 0.4
+  },
+  "neighborhood": "New Springville",
+  "lat": 40.59,
+  "lon": -74.16,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4536",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Detached Tudor/colonial houses with fenced front yards on quiet streets; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.7,
+   "Bronx": 0.06,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Cambria Heights",
+  "lat": 40.695,
+  "lon": -73.74,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4537",
+  "text": [],
+  "clues": "Six-storey brick apartment blocks mixed with newer brick multi-family buildings with balconies and a high-rise to the east; south Brooklyn or Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.4,
+   "Bronx": 0.12,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Sheepshead Bay",
+  "lat": 40.59,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4538",
+  "text": [
+   "Bergen MINIMARKET #1",
+   "Bergen St",
+   "718",
+   "Seventh-day Adventist"
+  ],
+  "clues": "Bodega named Bergen Minimarket with a Bergen St address and 718 number, next to NYCHA brick towers and a bus shelter; fits Bergen St by the Kingsborough Houses in Crown Heights.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.95,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights / Weeksville",
+  "lat": 40.6758,
+  "lon": -73.922,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4539",
+  "text": [],
+  "clues": "Brick and brownstone rowhouses with high stoops and a painted bike lane; classic brownstone Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.8,
+   "Queens": 0.05,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.675,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

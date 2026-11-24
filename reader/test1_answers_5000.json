@@ -1,0 +1,396 @@
+[
+ {
+  "id": "t_5000",
+  "text": [
+   "D. LANKENAU"
+  ],
+  "clues": "Large cemetery with German Lutheran names north of a wide road, big brick school-like building across the road to the south: Lutheran All Faiths Cemetery on Metropolitan Ave opposite Christ the King HS.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.8,
+   "Bronx": 0.04,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.7118,
+  "lon": -73.8795,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5001",
+  "text": [
+   "Parkville Food Store",
+   "STOP"
+  ],
+  "clues": "Corner grocery named Parkville, a Brooklyn neighbourhood around Ocean Pkwy and Avenue H; low brick row houses.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.88,
+   "Queens": 0.07,
+   "Bronx": 0.02,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Parkville / Midwood",
+  "lat": 40.629,
+  "lon": -73.97,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5002",
+  "text": [],
+  "clues": "Pre-war brick apartment blocks, green bike lane, elevated rail bridge to the east, church with Ukrainian flag; looks like western Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.3,
+   "Queens": 0.45,
+   "Bronx": 0.15,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Sunnyside",
+  "lat": 40.7435,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5003",
+  "text": [],
+  "clues": "Wooded lots, overhead wires, detached houses with fences: typical Staten Island.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.04,
+   "Queens": 0.12,
+   "Bronx": 0.05,
+   "Staten Island": 0.78
+  },
+  "neighborhood": "Great Kills",
+  "lat": 40.548,
+  "lon": -74.16,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5004",
+  "text": [
+   "Lenox",
+   "LIFE CARE PHARMACY",
+   "Baptist Church",
+   "BUS LANE"
+  ],
+  "clues": "Street sign Lenox (Lenox Rd, Flatbush) at a N-S avenue with red bus lane, pre-war brick apartment blocks.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.82,
+   "Queens": 0.03,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.652,
+  "lon": -73.95,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5005",
+  "text": [],
+  "clues": "Highway ramps and expressway interchange in flat open land with a lattice tower: looks like the JFK airport area.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.2,
+   "Queens": 0.55,
+   "Bronx": 0.13,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "JFK / Springfield Gardens",
+  "lat": 40.665,
+  "lon": -73.8,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5006",
+  "text": [],
+  "clues": "Narrow lane with stone walls, hedges and estate fences, wooden utility poles: Riverdale/Fieldston or Todt Hill style.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.02,
+   "Queens": 0.12,
+   "Bronx": 0.5,
+   "Staten Island": 0.35
+  },
+  "neighborhood": "Riverdale",
+  "lat": 40.896,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5007",
+  "text": [],
+  "clues": "Attached brick row houses with garages below, low commercial building, flat land: southern Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Canarsie",
+  "lat": 40.637,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5008",
+  "text": [
+   "DENTAL"
+  ],
+  "clues": "Mix of brick row houses, frame houses and new narrow infill apartment blocks, overhead wires: Queens or southern Brooklyn style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.4,
+   "Queens": 0.45,
+   "Bronx": 0.12,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Elmhurst",
+  "lat": 40.74,
+  "lon": -73.878,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5009",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Brownstone row houses on a tree-lined street ending at a wide avenue with three-storey brick commercial rows: Bed-Stuy / Crown Heights style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.78,
+   "Queens": 0.03,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.683,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5010",
+  "text": [],
+  "clues": "Wide concrete boardwalk with ocean beach and dunes to the south, mid-rise apartment blocks to the north: Rockaway Beach boardwalk.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.85,
+   "Bronx": 0.0,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Rockaway / Arverne",
+  "lat": 40.588,
+  "lon": -73.81,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5011",
+  "text": [],
+  "clues": "Six-storey pre-war brick co-ops with columned entrance on a leafy N-S street: Forest Hills / Rego Park / Jackson Heights style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.2,
+   "Queens": 0.55,
+   "Bronx": 0.15,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Forest Hills",
+  "lat": 40.722,
+  "lon": -73.848,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5012",
+  "text": [
+   "SPEED LIMIT 15"
+  ],
+  "clues": "Two-storey brick semi-detached houses with awnings and porches, overhead wires: East Flatbush / Canarsie or northeast Bronx style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.25,
+   "Bronx": 0.22,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.645,
+  "lon": -73.925,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5013",
+  "text": [
+   "ROAD NARROWS"
+  ],
+  "clues": "On the Williamsburg Bridge roadway (red truss walkways, tower to the east over the East River) above the Grand Street co-op towers of the Lower East Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.1,
+   "Queens": 0.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.716,
+  "lon": -73.98,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5014",
+  "text": [
+   "HOMEMADE Taqueria",
+   "718-25?-1349",
+   "FARMERS Insurance"
+  ],
+  "clues": "One-storey commercial strip with a taqueria (718 number) and Farmers Insurance, low brick industrial buildings and a 6-storey apartment block: Queens/Brooklyn outer-borough style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.35,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5015",
+  "text": [
+   "We Deliver For You",
+   "MEATBALL",
+   "...CUBA CANTINA",
+   "GRILL",
+   "DELI",
+   "WINE"
+  ],
+  "clues": "Wide Manhattan avenue lined with tenements and new towers; pyramid-topped Worldwide Plaza tower seen to the south-east and Midtown towers: Ninth Ave in Hell's Kitchen around W 53rd St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Hell's Kitchen",
+  "lat": 40.766,
+  "lon": -73.988,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5016",
+  "text": [
+   "HAJ",
+   "MARKET DISTRIBUTORS 718-991-5800"
+  ],
+  "clues": "Truck-heavy N-S expressway with grass verges and brick housing-complex towers behind a red wall to the east: Bronx expressway style.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.12,
+   "Queens": 0.3,
+   "Bronx": 0.5,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Soundview / Bruckner Expwy",
+  "lat": 40.83,
+  "lon": -73.85,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5017",
+  "text": [],
+  "clues": "Winding paved paths through woods with a parking area: a large park or garden grounds, nothing specific.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.15,
+   "Queens": 0.3,
+   "Bronx": 0.3,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Bronx Park",
+  "lat": 40.86,
+  "lon": -73.877,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5018",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Mixed frame and brick houses, roll-up garages, dense overhead wires, Puerto Rican flag: Queens (Maspeth/Corona) or Bronx style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.25,
+   "Queens": 0.45,
+   "Bronx": 0.25,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Corona",
+  "lat": 40.748,
+  "lon": -73.862,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5019",
+  "text": [],
+  "clues": "Brick two-family houses with stoops, new construction behind green fencing, six-storey apartment block down the street: southern Brooklyn (Gravesend/Homecrest) style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.65,
+   "Queens": 0.25,
+   "Bronx": 0.06,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.6,
+  "lon": -73.965,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

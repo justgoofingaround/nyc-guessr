@@ -1,0 +1,4 @@
+# Fold 0: is the six-backbone head held back by its input bottleneck (6 x 512 features per token -> one linear layer -> width 512)? One head at width 1024 on the fine-tuned token set;
+# twin at width 512: frozen/six8ft_cv/m0 (2.054 km). If fusion with more room is much better, wide fused heads are the next member kind.
+M="pe_l_448g8_ftf0 dv3_512g8_ftf0 dv2_518g8 pe_g_448g8 clip_h_378g8 sclip_336g8"
+py $GPU scripts/predict_ens.py --models $M --cv --members 0 --width 1024 --save_dir $ROOT/frozen/six8ft_w1024_cv > $ROOT/logs/six8ft_w1024.log 2>&1

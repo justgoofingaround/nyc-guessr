@@ -1,0 +1,416 @@
+[
+ {
+  "id": "t_3165",
+  "text": [
+   "228",
+   "SUPER LAUNDROMAT & DRY CLEANERS",
+   "FAMILY 22"
+  ],
+  "clues": "Elevated subway structure running east-west over a wide street with tall brick public-housing blocks; low address 228 fits an outer-borough el avenue such as Livonia Ave in Brownsville.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.5,
+   "Queens": 0.12,
+   "Bronx": 0.33,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Brownsville",
+  "lat": 40.6628,
+  "lon": -73.9065,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3166",
+  "text": [
+   "K LINE LOGISTICS",
+   "KWE"
+  ],
+  "clues": "Air-cargo forwarders K Line Logistics and KWE in low truck-dock warehouses: the JFK cargo district of Springfield Gardens/Rosedale.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.04,
+   "Queens": 0.91,
+   "Bronx": 0.02,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Springfield Gardens (JFK cargo area)",
+  "lat": 40.6655,
+  "lon": -73.763,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3167",
+  "text": [
+   "BUMP",
+   "SPEED BUMP 15"
+  ],
+  "clues": "Attached brick two-family row houses with garages and low apartment blocks; generic outer-borough look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.3,
+   "Queens": 0.3,
+   "Bronx": 0.35,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Williamsbridge",
+  "lat": 40.87,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3168",
+  "text": [
+   "GASOLINA",
+   "ONE WAY",
+   "EL TAQUERO"
+  ],
+  "clues": "Wide junction with a memorial column in a small plaza, NYCHA towers, articulated buses, ornate old bank building and an elevated highway to the south; looks like Mott Haven near the Bruckner/Third Ave.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.07,
+   "Queens": 0.03,
+   "Bronx": 0.54,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Mott Haven",
+  "lat": 40.81,
+  "lon": -73.9268,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3169",
+  "text": [
+   "INSURANCE AUTO HOME BUSINESS",
+   "TEL 718 364-2020",
+   "INCOME TAX",
+   "B.H GOURMET DELI",
+   "SCHOOL BUS"
+  ],
+  "clues": "Insurance office phone 718-364 is a Bronx exchange; six-storey prewar walk-ups and a school fit the west Bronx (Fordham/University Heights).",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.06,
+   "Queens": 0.04,
+   "Bronx": 0.84,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Fordham",
+  "lat": 40.86,
+  "lon": -73.902,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3170",
+  "text": [
+   "Lexington",
+   "MIND YOUR BOD",
+   "BUS ONLY",
+   "PILATES"
+  ],
+  "clues": "Street sign Lexington at the corner, southbound avenue with red bus lane, prewar apartment houses and brownstone side street: Lexington Ave on the Upper East Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper East Side / Carnegie Hill",
+  "lat": 40.7838,
+  "lon": -73.9515,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3171",
+  "text": [],
+  "clues": "Large brick and frame single-family houses with gated front walls; affluent low-density outer-borough look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.3,
+   "Queens": 0.5,
+   "Bronx": 0.07,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3172",
+  "text": [
+   "QUEENSBORO MEDICAL GRO",
+   "HARDWARE",
+   "SCHOOL"
+  ],
+  "clues": "Avenue with raised median, low commercial strip, six-storey apartment block and an office building; Queensboro Medical Group sign suggests Queens (Jamaica area).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.78,
+   "Bronx": 0.07,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Jamaica",
+  "lat": 40.709,
+  "lon": -73.795,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3173",
+  "text": [],
+  "clues": "Tree-lined block of attached Tudor-style brick houses with raised stoops; typical of central Queens or southwest Brooklyn.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.35,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.722,
+  "lon": -73.858,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3174",
+  "text": [
+   "S.LINY",
+   "STOP HERE ON RED SIGNAL"
+  ],
+  "clues": "Cable-stayed Kosciuszko Bridge tower visible to the south behind an elevated expressway, with a fieldstone cemetery wall topped by razor wire: Woodside/Maspeth near Calvary Cemetery and the LIE.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.85,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Woodside / Maspeth",
+  "lat": 40.7365,
+  "lon": -73.907,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3175",
+  "text": [
+   "BUMP"
+  ],
+  "clues": "Detached frame foursquare houses with driveways and lawns; eastern Queens or Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.1,
+   "Queens": 0.55,
+   "Bronx": 0.04,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Bellerose",
+  "lat": 40.728,
+  "lon": -73.718,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3176",
+  "text": [
+   "NEW GARDEN RESTAURANT",
+   "CHINESE FOOD TO TAKE OUT",
+   "4317",
+   "TEL 718-337-"
+  ],
+  "clues": "Restaurant at number 4317 with a 718-337 (Far Rockaway) phone on a wide flat avenue with vacant lots and mid-rise blocks: Rockaway Beach Blvd near Beach 43rd St, Edgemere/Arverne.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.04,
+   "Queens": 0.92,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Edgemere / Arverne",
+  "lat": 40.5945,
+  "lon": -73.7745,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3177",
+  "text": [
+   "15"
+  ],
+  "clues": "Fenced park lawn with an elevated green railway structure visible to the east and apartment towers; a Bronx park setting by look only.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.25,
+   "Queens": 0.12,
+   "Bronx": 0.45,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Morrisania",
+  "lat": 40.83,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3178",
+  "text": [
+   "HUDSON LOCAL",
+   "JEEP",
+   "RAM",
+   "RIGHT LANE MUST TURN"
+  ],
+  "clues": "Old warehouse loading docks beside new glass residential towers, a Jeep/Ram dealership showroom and Midtown skyline to the east: Far West Side of Manhattan (Hell's Kitchen/West Chelsea).",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.06,
+   "Queens": 0.03,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Hell's Kitchen (far west)",
+  "lat": 40.768,
+  "lon": -73.9915,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3179",
+  "text": [
+   "ONLY"
+  ],
+  "clues": "Hilly wooded parkland along a two-lane road with a turn lane; could be Staten Island greenbelt or a Queens park edge.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.4,
+   "Bronx": 0.15,
+   "Staten Island": 0.35
+  },
+  "neighborhood": "Alley Pond / Douglaston",
+  "lat": 40.75,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3180",
+  "text": [],
+  "clues": "Park plaza with flagpole beside a bridge viaduct, stadium light towers and the Midtown skyline to the southwest: Randall's Island near the RFK Bridge (or Astoria Park).",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.58,
+   "Brooklyn": 0.02,
+   "Queens": 0.35,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Randall's Island",
+  "lat": 40.793,
+  "lon": -73.922,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3181",
+  "text": [],
+  "clues": "Wide curving residential road lined with raised-ranch houses and lawns; suburban Staten Island or northeast Queens look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.05,
+   "Queens": 0.44,
+   "Bronx": 0.05,
+   "Staten Island": 0.45
+  },
+  "neighborhood": "Great Kills",
+  "lat": 40.55,
+  "lon": -74.155,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3182",
+  "text": [],
+  "clues": "Detached two-storey frame houses with porches on tree-lined streets; southern Queens or central Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.42,
+   "Queens": 0.48,
+   "Bronx": 0.06,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Richmond Hill",
+  "lat": 40.695,
+  "lon": -73.83,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3183",
+  "text": [
+   "East 40 St",
+   "Nathan's THE FLAVOR OF NEW YORK",
+   "BRASSERIE COGNAC",
+   "Library",
+   "BOOK"
+  ],
+  "clues": "New York Public Library main building and Bryant Park to the northwest, Stavros Niarchos library with red banners, East 40 St sign: Fifth Avenue at East 40th Street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.005,
+   "Queens": 0.005,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Midtown (Fifth Ave & E 40th St)",
+  "lat": 40.7521,
+  "lon": -73.9812,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3184",
+  "text": [],
+  "clues": "Small beach bungalows next to new mid-rise apartments and brick public-housing towers with open sky toward the ocean to the south: Far Rockaway/Edgemere peninsula.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.15,
+   "Queens": 0.8,
+   "Bronx": 0.02,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Far Rockaway",
+  "lat": 40.596,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "medium"
+ }
+]

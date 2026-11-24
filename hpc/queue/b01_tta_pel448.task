@@ -1,0 +1,12 @@
+# Is test-time augmentation (averaging with zoomed views) worth it? Fold 0, PE-L@448 run of last night:
+# redo its last epoch from the saved state (the final weights were not kept), then write members with and without zoom views.
+S=$ROOT/runs/x_pel_448_u1e5; D=$ROOT/runs/x_pel448_tta; T=pe_l_448_f0_s1; mkdir -p $D/ckpt
+if [ ! -f $D/ckpt/final_$T.pt ] && [ ! -f $D/ckpt/state_$T.pt ]; then ln $S/ckpt_bak/state_$T.pt $D/ckpt/ 2>/dev/null || cp $S/ckpt_bak/state_$T.pt $D/ckpt/; fi
+[ -f $D/choices.json ] || cp $S/choices.json $D/
+ls -la $D/ckpt
+chain $GPU x_pel448_tta m964 '{"lp_epochs": 40, "seed": 1, "fold": 0, "eval_every": 1, "freeze_blocks": 0, "backbone": "pe_l", "size": 448, "lr": 1e-05, "layer_decay": 1.0, "lr_head": 2e-05, "epochs": 4, "locs": [48, 40, 32]}'
+tail -5 $D/run_1.log
+A="--backbone pe_l --freeze_blocks 0 --eval_locs 72 --io_threads 12 --lr 1e-05 --seed 1 --cells 1024 --size 448 --layer_decay 1.0 --lr_head 2e-05 --locs 48 --epochs 4 --fold 0 --ckpt_dir $D/ckpt --embed_only"
+py $GPU finetune_geo.py $A --tta_zooms 1.15 --out $D/m965.npz 2>&1 | grep -E "^CV fold|embed only|Error|error"
+py $GPU finetune_geo.py $A --tta_zooms 1.15,1.3 --out $D/m966.npz 2>&1 | grep -E "^CV fold|embed only|Error|error"
+py $GPU finetune_geo.py $A --out $D/m968.npz 2>&1 | grep -E "^CV fold|embed only|Error|error"

@@ -1,0 +1,6 @@
+# Cross-fitted generation 2 (test set). Labels r7 = the top 75% of s9a (LB 0.76647), split in halves by row parity: pseudo/test_r7_f75_x<k>.npz = the labels of the rows with row % 2 != k.
+# A head trained with half x<k> is a regular self-trained member that is LABEL-FREE on the other half of the confident queries (predict_ens.py --labels / --lf_weight).
+# Kinds: P = PE-L FT + DINOv3 FT tokens, Q = PE-L FT + PE-G, T = PE-L FT + DINOv3 FT + PE-G (fold 0: one P, one Q and one T at x2 add +0.043 +- 0.019 to the best mix, 1.685 -> 1.642),
+#        S = PE-L FT single, A = six backbones with three fine-tuned (family a), Z = six frozen backbones. Even ids: half x0 -> frozen/x7_0, odd ids: half x1 -> frozen/x7_1.
+# m7 (T): pe_l_448g8_ft3 dv3_512g8_ft3 pe_g_448g8, half x1
+py $GPU scripts/predict_ens.py --models pe_l_448g8_ft3 dv3_512g8_ft3 pe_g_448g8 --members 7 --pseudo $ROOT/pseudo/test_r7_f75_x1.npz --save_dir $ROOT/frozen/x7_1 >> $ROOT/logs/x7_m7.log 2>&1

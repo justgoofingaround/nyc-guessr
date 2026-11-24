@@ -1,0 +1,2 @@
+# Tokens of the PLAIN DINOv3 fine-tune m223 (runs/p_dv3_512_g8), train + test, 8x8 grid -> features/dv3_512g8_ft0_{train,test}.npy (~12 min).
+py $GPU hpc/extract_feats.py dv3_512g8_ft0=dinov3_l@512 --grid 8 --weights dv3_512g8_ft0=$ROOT/runs/p_dv3_512_g8/ckpt/final_dinov3_l_512_all_s1.pt > $ROOT/logs/ft0feat_dv3.log 2>&1

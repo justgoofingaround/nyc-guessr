@@ -1,0 +1,2 @@
+# Tokens of the round-5 self-trained PE-L fine-tune m251 (runs/p_pel448_g8_ps5), train + test, 8x8 grid -> features/pe_l_448g8_ft5_{train,test}.npy (~13 min). Heads: g0_sb_q/s_pel_ft5_*.task (queued once the files exist).
+py $GPU hpc/extract_feats.py pe_l_448g8_ft5=pe_l@448 --grid 8 --weights pe_l_448g8_ft5=$ROOT/runs/p_pel448_g8_ps5/ckpt/final_pe_l_448_all_s5.pt > $ROOT/logs/ft5feat_pel.log 2>&1

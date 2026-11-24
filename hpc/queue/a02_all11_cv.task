@@ -1,0 +1,2 @@
+py $GPU scripts/predict_ens.py --models streetclip_grid dinov2_l_grid dinov3_l_grid pe_l_grid pe_g_grid clip_h_dfn_grid pe_l_448 dv3_512 dv2_518 sig2_512 dv3_640 --cv --seeds 6 --save_dir $ROOT/frozen/all11_cv  > $ROOT/logs/frozen_all11_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models streetclip_grid dinov2_l_grid dinov3_l_grid pe_l_grid pe_g_grid clip_h_dfn_grid pe_l_448 dv3_512 dv2_518 sig2_512 dv3_640 --cv --merge_dir $ROOT/frozen/all11_cv >> $ROOT/logs/frozen_all11_cv.log 2>&1

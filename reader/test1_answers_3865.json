@@ -1,0 +1,391 @@
+[
+ {
+  "id": "t_3865",
+  "text": [],
+  "clues": "Snowy street of attached brick two-storey rowhouses with small front gardens and a painted bike lane; generic outer-borough look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.4,
+   "Bronx": 0.2,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.717,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3866",
+  "text": [],
+  "clues": "Detached frame and brick single-family houses with gardens and a prewar apartment block in the distance; Victorian-style houses suggest central Brooklyn or Queens.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.35,
+   "Bronx": 0.08,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.625,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3867",
+  "text": [],
+  "clues": "Three-storey vinyl-sided frame row houses, fenced park on the east side, restaurant outdoor-dining shed; looks like north Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.7,
+   "Queens": 0.2,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Greenpoint",
+  "lat": 40.724,
+  "lon": -73.944,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3868",
+  "text": [
+   "Fittings",
+   "Backflow",
+   "Grooved Fittings",
+   "Fire Sprinkler Devices",
+   "STOP"
+  ],
+  "clues": "Low brick industrial buildings, box truck and a large multi-storey parking garage; industrial zone, borough unclear.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.4,
+   "Queens": 0.45,
+   "Bronx": 0.1,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.725,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3869",
+  "text": [],
+  "clues": "Attached brick rowhouses with colourful aluminium awnings, high stoops, dense overhead wiring on wooden poles; typical of the east Bronx or Queens.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.3,
+   "Bronx": 0.45,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Throgs Neck",
+  "lat": 40.825,
+  "lon": -73.825,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3870",
+  "text": [
+   "STOP"
+  ],
+  "clues": "New mid-rise condo buildings beside low industrial buildings and a tall residential tower to the west; a rezoned industrial area, borough uncertain.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Gowanus",
+  "lat": 40.678,
+  "lon": -73.988,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3871",
+  "text": [
+   "ONE WAY",
+   "STOP"
+  ],
+  "clues": "Two tall power-plant smokestacks to the north (looks like the Con Ed East River station at E 14th St) above brick public-housing towers and a school; Lower East Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.75,
+   "Brooklyn": 0.08,
+   "Queens": 0.07,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.721,
+  "lon": -73.979,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3872",
+  "text": [],
+  "clues": "Cape Cod and brick detached houses with white vinyl fences and wooden utility poles; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.6,
+   "Bronx": 0.12,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3873",
+  "text": [],
+  "clues": "Highbridge Water Tower to the west, the High Bridge arch over the roadway to the south and the Alexander Hamilton Bridge to the east: Harlem River Drive in Highbridge Park.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights (Highbridge Park)",
+  "lat": 40.844,
+  "lon": -73.9295,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3874",
+  "text": [
+   "Puppy Loft",
+   "212.924.9131",
+   "Grooming-Daycare-Boarding-Dog Walking",
+   "233",
+   "248",
+   "West Chelsea Veterinary",
+   "Shulman Paper Co",
+   "Paper Outlet Inc"
+  ],
+  "clues": "212 number, 'West Chelsea Veterinary' at No. 248 and Puppy Loft on a westbound cross street with a green bike lane: W 18th St between 7th and 8th Aves, Chelsea.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Chelsea",
+  "lat": 40.742,
+  "lon": -73.9995,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3875",
+  "text": [],
+  "clues": "Tudor-style and Cape Cod detached houses on lawns with wide quiet streets; classic eastern Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.72,
+   "Bronx": 0.08,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Bayside",
+  "lat": 40.755,
+  "lon": -73.77,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3876",
+  "text": [],
+  "clues": "Rows of brownstones and limestone townhouses with stoops plus a prewar walk-up; Park Slope / Prospect Heights type.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.8,
+   "Queens": 0.03,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.672,
+  "lon": -73.978,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3877",
+  "text": [],
+  "clues": "Mix of old frame houses and newer brick multi-family infill with balconies, painted bike lane; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.72,
+   "Queens": 0.2,
+   "Bronx": 0.05,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.597,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3878",
+  "text": [
+   "Gourmet Market"
+  ],
+  "clues": "On a blue riveted steel through-truss swing bridge with graffiti-covered walls of industrial lots; possibly the Grand Street Bridge over Newtown Creek, but not certain.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.35,
+   "Queens": 0.3,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Williamsburg (Grand St Bridge)",
+  "lat": 40.7155,
+  "lon": -73.9225,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3879",
+  "text": [
+   "NYPD"
+  ],
+  "clues": "Metropolitan Correctional Center and NYPD vans to the north, Municipal Building and 8 Spruce St tower to the west, roadway dipping under the Brooklyn Bridge approach: Park Row by One Police Plaza.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.02,
+   "Queens": 0.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Civic Center",
+  "lat": 40.7125,
+  "lon": -74.001,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3880",
+  "text": [],
+  "clues": "Converted brick-and-beige loft/school building opposite a red-brick six-storey apartment block; dense urban, borough unclear.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.25,
+   "Queens": 0.1,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.795,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3881",
+  "text": [],
+  "clues": "Detached frame houses with gables and porches beside brick two-family semi-detached houses, wooden poles; Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.6,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.718,
+  "lon": -73.875,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3882",
+  "text": [],
+  "clues": "Golf-course cart path through fairways and woods (2011 imagery); one of the city's public golf courses, no other evidence.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.35,
+   "Bronx": 0.25,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Douglaston",
+  "lat": 40.76,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3883",
+  "text": [],
+  "clues": "Vinyl-sided frame two-family houses and semi-detached brick/siding pairs with lattice fences and overhead wires; Queens or Bronx look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.5,
+   "Bronx": 0.22,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3884",
+  "text": [
+   "Nail Salon",
+   "LAUNDRY",
+   "Full Service Self Service",
+   "ONLY"
+  ],
+  "clues": "Large prewar six-storey apartment buildings on a wide avenue with a nail salon and laundromat, park railing to the northwest; typical west/central Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.07,
+   "Queens": 0.03,
+   "Bronx": 0.7,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bedford Park",
+  "lat": 40.87,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "medium"
+ }
+]

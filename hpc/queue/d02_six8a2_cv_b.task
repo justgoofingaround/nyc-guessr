@@ -1,0 +1,4 @@
+# six-backbone 8x8 frozen heads trained on the features + 2 augmented copies, cv, members 3 4 5
+M="pe_l_448g8 dv3_512g8 dv2_518g8 pe_g_448g8 clip_h_378g8 sclip_336g8"
+for m in $M; do for s in train test train_aug1 train_aug2; do while [ ! -f $ROOT/features/${m}_$s.npy ]; do sleep 20; done; done; done
+py $GPU scripts/predict_ens.py --models $M --cv --members 3 4 5 --aug 2 --aug_cpu --save_dir $ROOT/frozen/six8a2_cv >> $ROOT/logs/six8_d02_six8a2_cv_b.log 2>&1

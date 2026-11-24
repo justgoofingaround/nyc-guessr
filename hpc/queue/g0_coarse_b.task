@@ -1,0 +1,5 @@
+# Region classifiers for the gated decode (scripts/coarse_gate.py: fold 0 1.860 -> 1.76-1.78 km): six-backbone 8x8 heads with COARSE cells (32 256 regions), seeds 52 53.
+# 1) full training data, for the test queries (no pseudo labels: a gate must not have seen the mix's own labels of the queries it gates); 2) the 60/40 split, to validate.
+M="pe_l_448g8 dv3_512g8 dv2_518g8 pe_g_448g8 clip_h_378g8 sclip_336g8"
+py $GPU scripts/predict_ens.py --models $M --members 52 53 --cell_sizes 32 256 --test_cpu --save_dir $ROOT/frozen/six8_full_coarse >> $ROOT/logs/six8_full_coarse_b.log 2>&1
+py $GPU scripts/predict_ens.py --models $M --cv --holdout 2 --members 52 53 --cell_sizes 32 256 --save_dir $ROOT/frozen/six8_cv40_coarse >> $ROOT/logs/six8_cv40_coarse_b.log 2>&1

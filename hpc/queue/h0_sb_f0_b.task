@@ -1,0 +1,3 @@
+# Fold 0: single-backbone 8x8 heads on FROZEN tokens (DINOv2, StreetCLIP), 2 heads each; see h0_sb_f0_a.task
+py $GPU scripts/predict_ens.py --models dv2_518g8 --cv --seeds 2 --save_dir $ROOT/frozen/v2_dv2_g8 > $ROOT/logs/sb_f0_dv2.log 2>&1
+py $GPU scripts/predict_ens.py --models sclip_336g8 --cv --seeds 2 --save_dir $ROOT/frozen/v2_sclip_g8 > $ROOT/logs/sb_f0_sclip.log 2>&1

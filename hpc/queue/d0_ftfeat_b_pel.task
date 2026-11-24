@@ -1,0 +1,2 @@
+# Full data, second family of FINE-TUNED tokens (other fine-tune runs than the *_ft3 features, for diversity): 8x8 tokens from runs/p_pel448_e4_ps3/ckpt/final_pe_l_448_all_s3.pt, train + test (a finished file is skipped).
+py $GPU hpc/extract_feats.py pe_l_448g8_ft3b=pe_l@448 --grid 8 --weights pe_l_448g8_ft3b=$ROOT/runs/p_pel448_e4_ps3/ckpt/final_pe_l_448_all_s3.pt >> $ROOT/logs/ftfeat_b_pel.log 2>&1

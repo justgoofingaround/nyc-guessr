@@ -1,0 +1,2 @@
+# Single-backbone 8x8 heads on the (frozen) PE-G tokens, full data, self-training round 6 (f50 labels), members 2 3 -> frozen/sb_peg_ps6; see g0_sb_m_peg_f75.task
+py $GPU scripts/predict_ens.py --models pe_g_448g8 --members 2 3 --pseudo $ROOT/pseudo/test_r6_f50.npz --save_dir $ROOT/frozen/sb_peg_ps6 >> $ROOT/logs/sb_peg_ps6.log 2>&1

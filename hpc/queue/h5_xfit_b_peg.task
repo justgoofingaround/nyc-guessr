@@ -1,0 +1,5 @@
+# 60/40 split, CROSS-FITTED self-training: heads trained with the r3 labels (top 75%) of only ONE HALF of the queries (row parity; pseudo/ps_cv40_r3_f75_x<k>.npz = labels of the rows with
+# row % 2 != k), so that every query has self-trained members that never saw a label for it. Why: scripts/echo40.py: decoding each query with its label-free members only gives
+# 1.989 -> 1.936 km with the existing members, but the confident half (band A, 0.918 km) stays frozen at the plain mix: only plain members are label-free there.
+# PE-G single-backbone heads: x0 seed 0, x1 seed 1 (~18 min)
+for k in 0 1; do py $GPU scripts/predict_ens.py --models pe_g_448g8 --cv --holdout 2 --pseudo $ROOT/pseudo/ps_cv40_r3_f75_x$k.npz --members $k --save_dir $ROOT/frozen/sb40_peg_r3_x$k > $ROOT/logs/xfit_peg_x$k.log 2>&1; done

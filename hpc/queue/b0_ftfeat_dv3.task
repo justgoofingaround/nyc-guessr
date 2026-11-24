@@ -1,0 +1,3 @@
+# Full data: 8x8 token features of a FINE-TUNED backbone (round-3 self-trained fine-tune, runs/p_dv3_512_g8_ps3/ckpt/final_dinov3_l_512_all_s2.pt), train + test, for heads on fine-tuned tokens.
+# Fold 0 (job t1): heads on fine-tuned tokens are 8-14% better than on the pretrained tokens (six-backbone head 2.246 -> 2.054 km; PE-L pair 2.209 -> 2.016; DINOv3 pair 2.663 -> 2.281).
+py $GPU hpc/extract_feats.py dv3_512g8_ft3=dinov3_l@512 --grid 8 --weights dv3_512g8_ft3=$ROOT/runs/p_dv3_512_g8_ps3/ckpt/final_dinov3_l_512_all_s2.pt > $ROOT/logs/ftfeat_full_dv3.log 2>&1

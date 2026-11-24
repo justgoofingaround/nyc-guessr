@@ -1,0 +1,2 @@
+# Tokens of the round-5 self-trained DINOv3 fine-tune m253 (runs/p_dv3_512_g8_ps5), train + test, 8x8 grid -> features/dv3_512g8_ft5_{train,test}.npy (~13 min). Heads: g0_sb_r/t_dv3_ft5_*.task (queued once the files exist).
+py $GPU hpc/extract_feats.py dv3_512g8_ft5=dinov3_l@512 --grid 8 --weights dv3_512g8_ft5=$ROOT/runs/p_dv3_512_g8_ps5/ckpt/final_dinov3_l_512_all_s5.pt > $ROOT/logs/ft5feat_dv3.log 2>&1

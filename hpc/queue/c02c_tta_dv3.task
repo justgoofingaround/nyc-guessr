@@ -1,0 +1,4 @@
+# fold-0 study: test-time augmentation with the augmented feature copies (dv3_512g8 --tta 3); each member prints its result with and without
+D=$ROOT/frozen/v2_c02c_tta_dv3; L=$ROOT/logs/study_c02c_tta_dv3.log
+py $GPU scripts/predict_ens.py --models dv3_512g8 --cv --seeds 2 --tta 3 --save_dir $D >> $L 2>&1
+echo "== c02c_tta_dv3: dv3_512g8 --tta 3" >> $L; py $GPU scripts/predict_ens.py --models dv3_512g8 --cv --merge_dir $D | grep -E '^members' >> $L 2>&1

@@ -1,0 +1,407 @@
+[
+ {
+  "id": "t_3605",
+  "text": [
+   "DON'T LITTER",
+   "SAFETY SERVICE SUSTAINABILITY",
+   "NO PARKING Active Drive",
+   "71A-018",
+   "CAUTION"
+  ],
+  "clues": "DSNY sanitation garage with glass-block walls; hilly terrain with high-rise apartments on a ridge suggests the Bronx (or upper Manhattan).",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.1,
+   "Queens": 0.1,
+   "Bronx": 0.5,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Highbridge / Harlem River area",
+  "lat": 40.84,
+  "lon": -73.925,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3606",
+  "text": [],
+  "clues": "Elevated expressway with the Hell Gate viaduct to the east, RFK Triborough Bridge to the south and the Midtown skyline to the southwest; tan public-housing towers beside the road.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.0,
+   "Queens": 0.12,
+   "Bronx": 0.8,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Port Morris / Mott Haven (Bruckner Expwy)",
+  "lat": 40.808,
+  "lon": -73.918,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3607",
+  "text": [
+   "DUNKIN'",
+   "Mobil"
+  ],
+  "clues": "Parkway service area with Mobil gas and Dunkin' beside a wooded divided parkway; generic.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.25,
+   "Queens": 0.3,
+   "Bronx": 0.35,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Hutchinson River Pkwy / Pelham Bay",
+  "lat": 40.858,
+  "lon": -73.832,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3608",
+  "text": [],
+  "clues": "Limestone bowfront rowhouses and brick attached houses, Orthodox Jewish pedestrian; typical southern Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.85,
+   "Queens": 0.1,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Midwood / Borough Park",
+  "lat": 40.62,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3609",
+  "text": [],
+  "clues": "Detached frame houses on quiet residential streets with overhead wires; outer Queens or Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.715,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3610",
+  "text": [
+   "Double Green Produce Inc",
+   "D&T INTERNATIONAL",
+   "I NY",
+   "ALL SHOPPING BAGS & GARBAGE BAGS"
+  ],
+  "clues": "Chinese wholesale produce and bag distributors in a graffiti-covered industrial block; fits the East Williamsburg/Bushwick industrial zone.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.68,
+   "Queens": 0.25,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Williamsburg industrial park",
+  "lat": 40.712,
+  "lon": -73.928,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3611",
+  "text": [],
+  "clues": "Park paths under the RFK (Triborough) Bridge viaduct with ballfields, school buses and a brick hospital campus with smokestack: Randall's Island.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.0,
+   "Queens": 0.08,
+   "Bronx": 0.07,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Randall's Island",
+  "lat": 40.793,
+  "lon": -73.925,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3612",
+  "text": [
+   "ALMA BANK",
+   "TAE-KWON-DO",
+   "IRISH WHISKEY BAR",
+   "LAUNDROMAT",
+   "DUNLOP"
+  ],
+  "clues": "Green elevated line over a two-way street with station stairs and an Alma Bank (Greek-American bank in Astoria): the N/W el on 31st Street, Astoria.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.9,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria (31 St el, near 30 Av)",
+  "lat": 40.7666,
+  "lon": -73.9213,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3613",
+  "text": [
+   "McDonald's",
+   "DUANE reade by Walgreens",
+   "PRET A MANGER",
+   "SOMO",
+   "ANDAMIO"
+  ],
+  "clues": "Wide avenue with planted median, Midtown office loft buildings and yellow cabs: Park Avenue South.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "NoMad / Murray Hill (Park Ave S)",
+  "lat": 40.7445,
+  "lon": -73.9845,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3614",
+  "text": [],
+  "clues": "Leafy suburban street beside a park field with water beyond and large detached houses; northeast Queens shoreline look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.55,
+   "Bronx": 0.15,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Bayside / Douglaston",
+  "lat": 40.77,
+  "lon": -73.74,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3615",
+  "text": [],
+  "clues": "Industrial street with corrugated fences, a fenced treatment/utility plant and a brick smokestack; generic waterfront industry.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.35,
+   "Queens": 0.25,
+   "Bronx": 0.35,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Hunts Point",
+  "lat": 40.808,
+  "lon": -73.884,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3616",
+  "text": [],
+  "clues": "Brick walk-ups with fire escapes, vinyl-sided frame houses and small brick light-industrial buildings; Greenpoint/East Williamsburg or Ridgewood look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.55,
+   "Queens": 0.4,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Greenpoint / East Williamsburg",
+  "lat": 40.718,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3617",
+  "text": [],
+  "clues": "Yellow-brick two-family rowhouses with arched windows and tree-lined streets, typical of Bushwick/Ridgewood.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.37,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.697,
+  "lon": -73.917,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3618",
+  "text": [
+   "90-17"
+  ],
+  "clues": "Hyphenated house number and detached frame houses with gated front yards typical of Woodhaven/Richmond Hill, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.85,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Woodhaven / Richmond Hill",
+  "lat": 40.692,
+  "lon": -73.855,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3619",
+  "text": [
+   "B41",
+   "7945",
+   "New York City Bus",
+   "PHYSIQUE 57"
+  ],
+  "clues": "MTA bus apparently signed B41 among Downtown Brooklyn civic/office towers and older white terracotta buildings with a planted median: Downtown Brooklyn near Cadman Plaza / Joralemon.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.75,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Downtown Brooklyn",
+  "lat": 40.6925,
+  "lon": -73.99,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3620",
+  "text": [
+   "25FB-450"
+  ],
+  "clues": "Brick semi-attached houses and low apartment blocks with ground-floor garages on a wide residential street; Bronx Throgs Neck or northeast Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.45,
+   "Bronx": 0.38,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Whitestone / Flushing",
+  "lat": 40.77,
+  "lon": -73.81,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3621",
+  "text": [
+   "156 St"
+  ],
+  "clues": "Street sign 156 St among detached frame and brick attached houses; numbered 'St' at 156 fits Flushing/Murray Hill, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.9,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Flushing / Murray Hill",
+  "lat": 40.758,
+  "lon": -73.81,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3622",
+  "text": [
+   "830",
+   "HIDDEN DRIVEWAY"
+  ],
+  "clues": "Six-storey brick co-op (No. 830) on a curving wooded hillside road; Grymes Hill (Staten Island) or Riverdale (Bronx) look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.03,
+   "Queens": 0.07,
+   "Bronx": 0.4,
+   "Staten Island": 0.45
+  },
+  "neighborhood": "Grymes Hill",
+  "lat": 40.615,
+  "lon": -74.095,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3623",
+  "text": [
+   "W 57 St",
+   "JERK HOUSE",
+   "Starbucks",
+   "SAFETY SERVICE SUSTAINABILITY"
+  ],
+  "clues": "W 57 St sign with Billionaires' Row supertalls looking east along 57th; Hell's Kitchen tenements and an avenue crossing.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.0,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Hell's Kitchen (W 57 St & 10 Av)",
+  "lat": 40.7695,
+  "lon": -73.9873,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3624",
+  "text": [],
+  "clues": "Flat coastal landscape with pitch pines, ballfields, green bike lane and two-storey townhouse complex; Spring Creek/Starrett City or south-shore Staten Island look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.25,
+   "Bronx": 0.05,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Spring Creek",
+  "lat": 40.652,
+  "lon": -73.877,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

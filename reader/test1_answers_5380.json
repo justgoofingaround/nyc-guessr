@@ -1,0 +1,403 @@
+[
+ {
+  "id": "t_5380",
+  "text": [],
+  "clues": "Brick high-rise towers with a power plant with three tall stacks behind fence; looks like Co-op City (Riverbay plant) or Starrett City.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.37,
+   "Queens": 0.08,
+   "Bronx": 0.5,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Co-op City",
+  "lat": 40.87,
+  "lon": -73.827,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5381",
+  "text": [],
+  "clues": "Elegant brick and limestone townhouses on a tree-lined one-way side street; classic Upper East Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.08,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.7695,
+  "lon": -73.965,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5382",
+  "text": [],
+  "clues": "Vinyl-sided walk-ups mixed with brick tenements and graffiti; Bushwick/East Williamsburg look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.75,
+   "Queens": 0.17,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.7,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5383",
+  "text": [],
+  "clues": "New mid-rise condo buildings next to a low brick school/community building; North Brooklyn feel.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.65,
+   "Queens": 0.25,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.708,
+  "lon": -73.948,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5384",
+  "text": [],
+  "clues": "Brick garden apartments and detached brick houses on a wide street with plane trees; outer-borough residential.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.22,
+   "Queens": 0.55,
+   "Bronx": 0.17,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5385",
+  "text": [
+   "BEN HUR MOVING & STORAGE INC.",
+   "595-3000",
+   "www.benhur.com",
+   "LOCAL & LONG DISTANCE",
+   "RESIDENTIAL & COMMERCIAL",
+   "24 HRS A DAY 7 DAYS A WEEK",
+   "LAST MINUTE JOBS"
+  ],
+  "clues": "Under a wide riveted steel railroad bridge with stone abutments and graffiti; parked moving trucks of Ben Hur Moving; industrial underpass.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.3,
+   "Queens": 0.45,
+   "Bronx": 0.15,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Long Island City",
+  "lat": 40.745,
+  "lon": -73.935,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5386",
+  "text": [],
+  "clues": "Detached frame houses with porches and an elevated train line crossing at the end of the street to the north; Woodhaven/Richmond Hill or southern Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.37,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Woodhaven",
+  "lat": 40.692,
+  "lon": -73.856,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5387",
+  "text": [],
+  "clues": "Rows of attached brick two-family houses with gables and stoops; East Flatbush style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.58,
+   "Queens": 0.25,
+   "Bronx": 0.14,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.65,
+  "lon": -73.935,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5388",
+  "text": [
+   "FedEx Office",
+   "114",
+   "STARR ROCK",
+   "891 Seneca Way Stroudsburg PA"
+  ],
+  "clues": "Midtown office towers; granite building numbered 114 (114 W 47th St) facing a FedEx Office in a 6th Ave tower.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.01,
+   "Queens": 0.005,
+   "Bronx": 0.0025,
+   "Staten Island": 0.0025
+  },
+  "neighborhood": "Midtown",
+  "lat": 40.758,
+  "lon": -73.9827,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5389",
+  "text": [],
+  "clues": "Large cemetery with rows of flat headstones and apartment blocks beyond; Queens cemetery belt.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.07,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Flushing (Mount Hebron Cemetery)",
+  "lat": 40.7395,
+  "lon": -73.8435,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5390",
+  "text": [
+   "SCHOOL BUS",
+   "39",
+   "38"
+  ],
+  "clues": "Prewar brick apartment buildings, a large old school building and many school buses; Borough Park feel.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.6,
+   "Queens": 0.2,
+   "Bronx": 0.15,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Borough Park",
+  "lat": 40.634,
+  "lon": -73.993,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5391",
+  "text": [
+   "LAUNDROMAT"
+  ],
+  "clues": "Brownstones and brick rowhouses with stoops on a tree-lined street; Carroll Gardens/Cobble Hill style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.85,
+   "Queens": 0.03,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Carroll Gardens",
+  "lat": 40.68,
+  "lon": -73.995,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5392",
+  "text": [],
+  "clues": "Brick rowhouses and a converted building, with a Downtown Brooklyn residential tower rising to the north; Boerum Hill/Fort Greene look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.85,
+   "Queens": 0.03,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Boerum Hill",
+  "lat": 40.686,
+  "lon": -73.984,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5393",
+  "text": [
+   "SLOW SCHOOL X-ING"
+  ],
+  "clues": "Wide avenue with brick garden apartment blocks and semi-detached red-roof brick houses; outer-borough lower density.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.25,
+   "Queens": 0.45,
+   "Bronx": 0.25,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.75,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5394",
+  "text": [
+   "127 St",
+   "MING FURNITURE",
+   "Cellino Law",
+   "CALL 8",
+   "888-888-8888",
+   "Repair Auto Body Insurance Tuning Camera"
+  ],
+  "clues": "Street sign 127 St beside an expressway viaduct, Chinese and Korean signage and auto shops: Flushing/College Point area near the Whitestone Expressway.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.02,
+   "Queens": 0.95,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Flushing / College Point",
+  "lat": 40.762,
+  "lon": -73.841,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5395",
+  "text": [
+   "SUBWAY"
+  ],
+  "clues": "Strip shopping center with large parking lot, tan high-rise apartment towers and wooden utility poles; Far Rockaway/Coney Island style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.33,
+   "Queens": 0.45,
+   "Bronx": 0.17,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Far Rockaway",
+  "lat": 40.599,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5396",
+  "text": [
+   "32-45"
+  ],
+  "clues": "Hyphenated address 32-45 on a prewar apartment building: Queens numbering; dense walk-ups typical of Astoria.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.04,
+   "Queens": 0.92,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.76,
+  "lon": -73.92,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5397",
+  "text": [
+   "CASSONE"
+  ],
+  "clues": "New mid-rise affordable housing, a construction site with site trailer, distant brick public-housing towers; South/Central Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.2,
+   "Queens": 0.1,
+   "Bronx": 0.6,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Morrisania",
+  "lat": 40.83,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5398",
+  "text": [
+   "disFruta",
+   "BARBERSHOP",
+   "Benjamin Moore",
+   "WINES & LIQUORS",
+   "SCHOOL BUS",
+   "PHOTO"
+  ],
+  "clues": "Wide avenue lined with 5-6 storey prewar brick apartment buildings and ground-floor shops, Spanish-language shop name; Bronx/Upper Manhattan look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.12,
+   "Queens": 0.08,
+   "Bronx": 0.55,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kingsbridge / Bedford Park",
+  "lat": 40.87,
+  "lon": -73.895,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5399",
+  "text": [],
+  "clues": "Belt Parkway along the shore of Gravesend Bay with the Verrazzano-Narrows Bridge visible to the west and garden apartments to the north.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.95,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Bath Beach / Bensonhurst",
+  "lat": 40.598,
+  "lon": -74.005,
+  "basis": "landmark",
+  "confidence": "high"
+ }
+]

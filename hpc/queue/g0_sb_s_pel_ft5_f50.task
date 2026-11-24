@@ -1,0 +1,5 @@
+# Single-backbone 8x8 heads on the tokens of the round-5 self-trained fine-tune (pe_l_448g8_ft5), full data, self-training round 6 (pseudo/test_r6_f50.npz), members 2 3 -> frozen/sb_pel_ft5_ps6. Needs ~36 min.
+left=$(squeue -h -j $SLURM_JOB_ID -o %L 2>/dev/null); secs=$(echo "$left" | awk -F"[-:]" "{ if (NF == 4) print \$1 * 86400 + \$2 * 3600 + \$3 * 60 + \$4; else if (NF == 3) print \$1 * 3600 + \$2 * 60 + \$3; else if (NF == 2) print \$1 * 60 + \$2; else print 999999 }")
+if [ "${secs:-999999}" -lt 2280 ]; then echo "only $left left in job $SLURM_JOB_ID: this job stops draining"; touch $ROOT/runs/.stopping_$SLURM_JOB_ID; exit 0; fi
+n=0; while [ ! -f $ROOT/features/pe_l_448g8_ft5_test.npy ] && [ $n -lt 36 ]; do sleep 10; n=$((n + 1)); done; [ -f $ROOT/features/pe_l_448g8_ft5_test.npy ] || { echo "no pe_l_448g8_ft5_test.npy after 6 min"; exit 1; }
+py $GPU scripts/predict_ens.py --models pe_l_448g8_ft5 --members 2 3 --pseudo $ROOT/pseudo/test_r6_f50.npz --save_dir $ROOT/frozen/sb_pel_ft5_ps6 >> $ROOT/logs/sb_pel_ft5_ps6.log 2>&1

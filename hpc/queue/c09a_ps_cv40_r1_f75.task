@@ -1,0 +1,3 @@
+# 60/40 split, self-training variants (ps_cv40_r1_f75): six-backbone 8x8 heads. Reference: no pseudo labels 2.481 km for 3 heads; round 1 with the confident half 2.237
+M="pe_l_448g8 dv3_512g8 dv2_518g8 pe_g_448g8 clip_h_378g8 sclip_336g8"
+py $GPU scripts/predict_ens.py --models $M --cv --holdout 2 --pseudo $ROOT/pseudo/ps_cv40_r1_f75.npz --members 0 1 2 --save_dir $ROOT/frozen/six8_cv40_ps_cv40_r1_f75 >> $ROOT/logs/six8_c09a_ps_cv40_r1_f75.log 2>&1

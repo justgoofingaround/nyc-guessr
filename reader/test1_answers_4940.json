@@ -1,0 +1,406 @@
+[
+ {
+  "id": "t_4940",
+  "text": [],
+  "clues": "Dense rows of detached frame houses with dormers and overhead wires, typical of Ozone Park / Woodhaven in Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.683,
+  "lon": -73.848,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4941",
+  "text": [],
+  "clues": "Large park with baseball fields beside brick semi-detached and low houses; outer-borough low density.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.35,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Marine Park",
+  "lat": 40.61,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4942",
+  "text": [],
+  "clues": "Graffiti-covered industrial walls, new condo buildings, old brick tenements: Bushwick/East Williamsburg style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.7,
+   "Queens": 0.22,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.704,
+  "lon": -73.927,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4943",
+  "text": [],
+  "clues": "Three-story brick multi-family buildings with ground garages, typical of southern Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.601,
+  "lon": -73.992,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4944",
+  "text": [],
+  "clues": "Suburban detached houses with lawns, driveways and a boat; SE Queens or Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.6,
+   "Bronx": 0.05,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Rosedale",
+  "lat": 40.662,
+  "lon": -73.74,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4945",
+  "text": [
+   "Chesterfield",
+   "CLEANERS & TAILORS",
+   "...ANA BHAVAN",
+   "...SAGAT",
+   "CAT",
+   "JLJ SV36"
+  ],
+  "clues": "Saravana Bhavan restaurant and Chesterfield Cleaners on a one-way northbound pre-war avenue: Amsterdam Ave near W 79th-80th St, Upper West Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.7837,
+  "lon": -73.9775,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4946",
+  "text": [
+   "Hotel Mulberry",
+   "HOTEL MULBERRY",
+   "酒店",
+   "大"
+  ],
+  "clues": "Hotel Mulberry sign with Chinese characters next to Columbus Park: Mulberry St in Chinatown.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Chinatown",
+  "lat": 40.7152,
+  "lon": -73.9993,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4947",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Detached frame houses with lawns and wide streets; SE Queens look (Queens Village / St. Albans).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.08,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.715,
+  "lon": -73.75,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4948",
+  "text": [],
+  "clues": "Long rows of attached brick houses with gabled dormers and porches, typical East Flatbush / Flatbush Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.65,
+   "Queens": 0.3,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.645,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4949",
+  "text": [],
+  "clues": "Industrial waterfront with a large concrete grain elevator and cranes to the east and big parking lots; resembles Red Hook near the Grain Terminal.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.6,
+   "Queens": 0.13,
+   "Bronx": 0.1,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Red Hook",
+  "lat": 40.674,
+  "lon": -74.007,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4950",
+  "text": [
+   "FedEx"
+  ],
+  "clues": "Red-brick mid-rise complex with internal parking lots and red-painted curbs, resembling Parkchester.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.15,
+   "Queens": 0.15,
+   "Bronx": 0.6,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Parkchester",
+  "lat": 40.836,
+  "lon": -73.858,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4951",
+  "text": [
+   "GRAND OPENING"
+  ],
+  "clues": "New brick apartment block facing a graffiti-covered warehouse (Statue of Liberty mural), industrial street with elevated structure in the distance: Bushwick/East Williamsburg style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.6,
+   "Queens": 0.25,
+   "Bronx": 0.13,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.706,
+  "lon": -73.925,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4952",
+  "text": [],
+  "clues": "Wide parkway with tree malls and a service road, brownstones, a large ornate terracotta building and a colonnaded civic building: looks like Eastern Parkway.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.7,
+   "Queens": 0.03,
+   "Bronx": 0.22,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.671,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4953",
+  "text": [],
+  "clues": "Service road beside a highway with tall sound-barrier walls, detached and semi-detached houses with balustrade fences.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.5,
+   "Bronx": 0.12,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Howard Beach",
+  "lat": 40.665,
+  "lon": -73.84,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4954",
+  "text": [],
+  "clues": "NYCHA red-brick towers, a Gothic-style school building, and a suspension bridge tower visible at the end of the street to the south: Lower East Side / Two Bridges.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.1,
+   "Queens": 0.02,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side / Two Bridges",
+  "lat": 40.7135,
+  "lon": -73.99,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4955",
+  "text": [
+   "STOP",
+   "USDOT"
+  ],
+  "clues": "Low detached and semi-attached houses with brick fences and statues, flat open area; Howard Beach / southern Brooklyn / Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.4,
+   "Bronx": 0.05,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Howard Beach",
+  "lat": 40.66,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4956",
+  "text": [
+   "T Mobile",
+   "458",
+   "spear",
+   "SALEM",
+   "1-800-44-SALEM",
+   "Red Moon Wellness",
+   "Webster Bank",
+   "5 Av",
+   "BAGELS",
+   "BAGEL HOUSE",
+   "Walgreens"
+  ],
+  "clues": "Street sign reading 5 Av with T-Mobile at no. 458, Webster Bank, Walgreens and four-storey brick walk-ups: 5th Ave in Park Slope, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.8,
+   "Queens": 0.12,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.6685,
+  "lon": -73.9865,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4957",
+  "text": [
+   "farm.one",
+   "GROWING FOR NYC SINCE 2015",
+   "FARMERS",
+   "...PARK"
+  ],
+  "clues": "Farm.One storefront in a converted low industrial building, brick rowhouses opposite and new towers to the north; looks like Prospect Heights near Pacific Park.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.75,
+   "Queens": 0.08,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Prospect Heights",
+  "lat": 40.681,
+  "lon": -73.969,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4958",
+  "text": [
+   "CONSIGLI"
+  ],
+  "clues": "Lower Manhattan: Financial District towers, the FDR/bridge ramp at the end of the street, low old brick Seaport buildings and a large Consigli construction site (250 Water St area).",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.04,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "South Street Seaport",
+  "lat": 40.7082,
+  "lon": -74.0025,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4959",
+  "text": [
+   "...ET LAUNDRY",
+   "OPEN 7 DAYS",
+   "DRY CLEAN SERVICE"
+  ],
+  "clues": "Vinyl-sided three-family frame houses with stoops and a commercial avenue to the west; Brooklyn/Queens/Bronx look, nothing decisive.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.3,
+   "Bronx": 0.22,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Kensington",
+  "lat": 40.64,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

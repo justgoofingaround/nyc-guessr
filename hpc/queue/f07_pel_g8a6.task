@@ -1,0 +1,5 @@
+# fold-0 study: PE-L@448 8x8 heads on the features + 6 augmented copies (3 more copies than fz2b made)
+L=$ROOT/logs/study_f07_pel_g8a6.log; D=$ROOT/frozen/v2_f07_pel_g8a6
+py $GPU hpc/extract_feats.py pe_l_448g8=pe_l@448 --grid 8 --only_aug --aug 6 >> $L 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --seeds 2 --aug 6 --save_dir $D >> $L 2>&1
+echo "== f07_pel_g8a6: --aug 6" >> $L; py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --merge_dir $D | grep -E '^members' >> $L 2>&1

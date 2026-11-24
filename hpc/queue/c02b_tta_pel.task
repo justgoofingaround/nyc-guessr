@@ -1,0 +1,4 @@
+# fold-0 study: test-time augmentation with the augmented feature copies (pe_l_448g8 --aug 3 --tta 3); each member prints its result with and without
+D=$ROOT/frozen/v2_c02b_tta_pel; L=$ROOT/logs/study_c02b_tta_pel.log
+py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --seeds 2 --aug 3 --tta 3 --save_dir $D >> $L 2>&1
+echo "== c02b_tta_pel: pe_l_448g8 --aug 3 --tta 3" >> $L; py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --merge_dir $D | grep -E '^members' >> $L 2>&1

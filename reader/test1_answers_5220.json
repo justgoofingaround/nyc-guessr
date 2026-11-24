@@ -1,0 +1,404 @@
+[
+ {
+  "id": "t_5220",
+  "text": [],
+  "clues": "Detached brick and frame houses, wide two-lane street with double yellow line, 25 mph sign; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.72,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Cambria Heights",
+  "lat": 40.693,
+  "lon": -73.74,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5221",
+  "text": [],
+  "clues": "Affluent detached Tudor and colonial houses with lawns, quiet tree-lined street; typical of eastern Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.15,
+   "Queens": 0.7,
+   "Bronx": 0.06,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Jamaica Estates / Hollis Hills",
+  "lat": 40.718,
+  "lon": -73.775,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5222",
+  "text": [],
+  "clues": "Detached two-family frame houses with high stoops and shared driveways, dense; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.62,
+   "Queens": 0.3,
+   "Bronx": 0.04,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.62,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5223",
+  "text": [],
+  "clues": "Tall brick residential towers with granite base, park with playground and steel fence, cobbled sidewalk edge, lampposts: Battery Park City.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.05,
+   "Queens": 0.02,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Battery Park City",
+  "lat": 40.716,
+  "lon": -74.014,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5224",
+  "text": [
+   "LAUNDROMAT"
+  ],
+  "clues": "Brick attached two-family houses with front garages and a walk-up apartment building with fire escapes; northwest Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.3,
+   "Queens": 0.55,
+   "Bronx": 0.12,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5225",
+  "text": [],
+  "clues": "Suburban detached colonials and Tudors with lawns and driveways, wide quiet streets; far eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.78,
+   "Bronx": 0.05,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Bellerose / Glen Oaks",
+  "lat": 40.735,
+  "lon": -73.725,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5226",
+  "text": [],
+  "clues": "Low brick warehouses, rail yard with dumpster containers to the east, wide industrial streets.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.4,
+   "Bronx": 0.22,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5227",
+  "text": [
+   "MIDLAND STEEL WHSE. CORP"
+  ],
+  "clues": "Industrial avenue with brick warehouses and trucks; 'Midland Steel Whse. Corp' sign, not enough to pin location.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.4,
+   "Bronx": 0.17,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.722,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5228",
+  "text": [
+   "EQUINOX",
+   "GAP",
+   "DAVIDOFF LAW",
+   "New York City Bus"
+  ],
+  "clues": "Wide Manhattan avenue with red bus lane, articulated MTA bus, high-rise apartments, Equinox and Gap stores; Upper East Side avenue.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.776,
+  "lon": -73.953,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5229",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Detached brick and frame houses with lawns and garages, low density; north/east Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.72,
+   "Bronx": 0.08,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Whitestone",
+  "lat": 40.785,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5230",
+  "text": [
+   "Randalls Is",
+   "EXIT 46A"
+  ],
+  "clues": "Elevated highway beside the Hell Gate Bridge viaduct with stone towers, exit sign to Randalls Island, Manhattan skyline across the river: Triborough/RFK Bridge approach in Astoria.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.0,
+   "Queens": 0.92,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.776,
+  "lon": -73.917,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5231",
+  "text": [
+   "NO PARKING"
+  ],
+  "clues": "Mix of detached frame homes and new brick houses with front garages, construction fences; southern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.07,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Howard Beach",
+  "lat": 40.662,
+  "lon": -73.84,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5232",
+  "text": [
+   "CAFE SALAMANCA RESTAURANT",
+   "2187"
+  ],
+  "clues": "Attached brick two-family houses with awnings, low commercial building with 'Cafe Salamanca Restaurant'; outer-borough rowhouse block.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.42,
+   "Queens": 0.25,
+   "Bronx": 0.28,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.605,
+  "lon": -73.995,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5233",
+  "text": [],
+  "clues": "Victorian frame houses mixed with brick attached rows and London plane trees; Kensington/Midwood Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.2,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Kensington",
+  "lat": 40.638,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5234",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Hilly street of detached houses with stone stairs and retaining walls; north-east Queens or Bronx/Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.47,
+   "Bronx": 0.22,
+   "Staten Island": 0.23
+  },
+  "neighborhood": "Douglaston",
+  "lat": 40.765,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5235",
+  "text": [
+   "verizon",
+   "SUBWAY",
+   "Metropolitan Lithotripter Associates, P.C.",
+   "ONE WAY",
+   "ALL TRAFFIC",
+   "Staples"
+  ],
+  "clues": "Commercial avenue with a three-storey shopping/medical complex, chain stores, ballfield light towers nearby; outer-borough strip, no place-specific text.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.45,
+   "Bronx": 0.15,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.795,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5236",
+  "text": [
+   "POLAR BEAR SIGN INC",
+   "Baldor",
+   "LIU FU KITCHEN SUPPLY",
+   "ONLY"
+  ],
+  "clues": "Chinatown tenements with Chinese signage, red bus lane and bike lane beside the fenced Sara D. Roosevelt Park on the east side, cupola tower (Jarmulowsky Bank) to the south: Chrystie St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.96,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Chinatown / Lower East Side",
+  "lat": 40.7185,
+  "lon": -73.9945,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5237",
+  "text": [
+   "ROYAL",
+   "718-526-26..",
+   "...ETPLACE",
+   "44 LAUNDER CENTER",
+   "NYC LAUNDRY INC"
+  ],
+  "clues": "Six-storey pre-war brick apartment blocks with fire escapes and Tudor touches, supermarket and laundromats on a wide street with a bike lane; Jackson Heights/Elmhurst or west Bronx look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.12,
+   "Queens": 0.55,
+   "Bronx": 0.28,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Jackson Heights",
+  "lat": 40.752,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5238",
+  "text": [
+   "NYC RUNS ON TACHE NOW",
+   "TACHE Pistachio Milk"
+  ],
+  "clues": "Red Venetian-style former Astor Library (The Public Theater) with banners on the east side of the street, cast-iron loft buildings: Lafayette St at Astor Place.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "NoHo",
+  "lat": 40.729,
+  "lon": -73.9921,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5239",
+  "text": [],
+  "clues": "Elevated roadway by the harbour with the Battery Maritime Building to the south, Brooklyn Bridge and FDR to the east, Battery Park Underpass tunnel to the west, Financial District towers.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Financial District (South St / Battery)",
+  "lat": 40.702,
+  "lon": -74.011,
+  "basis": "landmark",
+  "confidence": "high"
+ }
+]

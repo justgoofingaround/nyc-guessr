@@ -1,0 +1,9 @@
+# Fold 0: heads on the tokens of a FINE-TUNED backbone (PE-L@448 after the 4-epoch LP-FT run x_pel448_g8, trained on the fold-0 training rows only).
+# The fine-tune's own head is trained with 48 locations per step (46 negatives); a head on cached tokens gets 254. Member of the fine-tune: 2.831 km; frozen-token pair v2_pel_g8 2.503, v2_pel_g8a3 2.374.
+W=$ROOT/runs/x_pel448_g8/ckpt/final_pe_l_448_f0_s1.pt
+py $GPU hpc/extract_feats.py pe_l_448g8_ftf0=pe_l@448 --grid 8 --splits train --aug 2 --weights pe_l_448g8_ftf0=$W > $ROOT/logs/ftf0_pel.log 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_448g8_ftf0 --cv --seeds 2 --save_dir $ROOT/frozen/ftf0_pel_g8 >> $ROOT/logs/ftf0_pel.log 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_448g8_ftf0 --cv --seeds 2 --aug 2 --save_dir $ROOT/frozen/ftf0_pel_g8a2 >> $ROOT/logs/ftf0_pel.log 2>&1
+while [ ! -f $ROOT/features/dv3_512g8_ftf0_train.npy ]; do sleep 20; done
+M="pe_l_448g8_ftf0 dv3_512g8_ftf0 dv2_518g8 pe_g_448g8 clip_h_378g8 sclip_336g8"
+py $GPU scripts/predict_ens.py --models $M --cv --members 2 --save_dir $ROOT/frozen/six8ft_cv >> $ROOT/logs/ftf0_six_b.log 2>&1

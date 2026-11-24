@@ -1,0 +1,3 @@
+# Fold 0: heads on PAIRS of backbones (one head per pair, own seed), between the single-backbone heads (diverse, 2.2-2.9 km each) and the six-backbone heads (2.05-2.35, all alike)
+s=0; for p in "pe_l_448g8_ftf0 dv3_512g8_ftf0" "pe_l_448g8_ftf0 pe_g_448g8" "dv3_512g8_ftf0 clip_h_378g8" "pe_g_448g8 dv2_518g8" "clip_h_378g8 sclip_336g8" "dv2_518g8 sclip_336g8"; do
+  py $GPU scripts/predict_ens.py --models $p --cv --members $s --save_dir $ROOT/frozen/p2_f0 >> $ROOT/logs/p2_f0.log 2>&1; s=$((s + 1)); done

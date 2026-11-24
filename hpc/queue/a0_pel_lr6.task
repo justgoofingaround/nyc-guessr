@@ -1,0 +1,2 @@
+# Fold 0: PE-L@448 LP-FT, 4 epochs, backbone lr 6e-5 for the top block with layer decay 0.9 (bottom block x0.08), head lr 6e-5. Twins: see a0_pel_lr3.task.
+chain $GPU x_pel448_lr6ld9 m976 '{"lp_epochs": 40, "seed": 1, "fold": 0, "eval_every": 1, "freeze_blocks": 0, "backbone": "pe_l", "size": 448, "lr": 6e-05, "layer_decay": 0.9, "lr_head": 6e-05, "epochs": 4, "locs": [48, 40, 32], "mix": 0}'

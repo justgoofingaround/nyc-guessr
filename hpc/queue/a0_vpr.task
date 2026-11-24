@@ -1,0 +1,2 @@
+# Place-recognition descriptors (MegaLoc, pretrained) of every train and test photo, for predict_ens.py --vpr (fold 0: 1.793 -> 1.744 km on top of the orientation decode)
+py $GPU scripts/vpr_feats.py train test >> $ROOT/logs/vpr_feats.log 2>&1

@@ -1,0 +1,384 @@
+[
+ {
+  "id": "t_5820",
+  "text": [],
+  "clues": "Dense prewar Tudor/castellated brick apartment buildings with garden-court gate on a hilly street; looks like Hudson Heights / Washington Heights.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.6,
+   "Brooklyn": 0.05,
+   "Queens": 0.1,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Hudson Heights",
+  "lat": 40.853,
+  "lon": -73.9375,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5821",
+  "text": [],
+  "clues": "Brick and limestone rowhouses with cornices, 3-story walkups; typical Bushwick/Ridgewood/Bed-Stuy.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.65,
+   "Queens": 0.27,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.693,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5822",
+  "text": [],
+  "clues": "Brick 3-family houses with garages, 6-story elevator buildings, frame houses and dense overhead wires; typical Elmhurst/Corona Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Elmhurst",
+  "lat": 40.742,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5823",
+  "text": [
+   "ARTISTRY AWNING CORP",
+   "9-04 MAIN AVE.",
+   "ASTORIA N.Y.",
+   "718-626-..."
+  ],
+  "clues": "Awning shop sign and van read Artistry Awning Corp, 9-04 Main Ave, Astoria; playground and East River nearby (Astoria Houses / Hallets Point).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.02,
+   "Queens": 0.95,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria (Hallets Point)",
+  "lat": 40.7735,
+  "lon": -73.9345,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5824",
+  "text": [
+   "sanitation",
+   "Bk.6",
+   "25DY-325",
+   "SAFETY SERVICE SUSTAINABILITY",
+   "NJDEP 20947 25 CU YDS"
+  ],
+  "clues": "DSNY truck marked Bk.6 parked by a sanitation/salt lot in an industrial waterfront area: Brooklyn district 6 (Gowanus/Red Hook).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.75,
+   "Queens": 0.1,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Red Hook / Gowanus",
+  "lat": 40.674,
+  "lon": -74.006,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5825",
+  "text": [
+   "... Memorial Ramp"
+  ],
+  "clues": "On the Brooklyn Bridge Manhattan approach ramp with the Municipal Building directly north and Civic Center buildings around.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.05,
+   "Queens": 0.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Civic Center",
+  "lat": 40.711,
+  "lon": -74.0015,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5826",
+  "text": [],
+  "clues": "Wide industrial street with distribution warehouse and loading bays, trailers; generic outer-borough industrial zone.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.45,
+   "Bronx": 0.15,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.726,
+  "lon": -73.912,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5827",
+  "text": [],
+  "clues": "Detached brick ranch houses and large lawns, wide quiet streets: eastern Queens suburban look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Bellerose",
+  "lat": 40.735,
+  "lon": -73.725,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5828",
+  "text": [],
+  "clues": "Brick and stone-faced 2-3 family houses, art-deco brick multi-family, apartment tower in distance; Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.25,
+   "Bronx": 0.5,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Williamsbridge",
+  "lat": 40.878,
+  "lon": -73.862,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5829",
+  "text": [],
+  "clues": "Vinyl-sided frame rowhouses, leafy narrow streets, small fenced playground; North Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Greenpoint",
+  "lat": 40.727,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5830",
+  "text": [],
+  "clues": "Brick rowhouses and walk-ups with new mid-rise construction; Astoria look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.766,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5831",
+  "text": [],
+  "clues": "Attached brick rowhouses with columned porches, frame two-families, dense wires; Woodhaven/Ozone Park look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Woodhaven",
+  "lat": 40.69,
+  "lon": -73.858,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5832",
+  "text": [],
+  "clues": "Attached two-family frame and brick houses with carports, low-rise; Maspeth/Middle Village look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.722,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5833",
+  "text": [
+   "Zion"
+  ],
+  "clues": "Grand prewar Upper West Side apartment buildings and mansions on a wide crosstown street ending at Riverside Park to the west.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.0,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.7895,
+  "lon": -73.978,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5834",
+  "text": [
+   "Henry Hudson Pkwy"
+  ],
+  "clues": "Street sign Henry Hudson Pkwy on the service road beside the parkway, red-brick apartment towers: Riverdale.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.95,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Riverdale",
+  "lat": 40.883,
+  "lon": -73.9075,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5835",
+  "text": [],
+  "clues": "Brooklyn Bridge Manhattan approach ramp: stone arches, Municipal Building to the north, 8 Spruce St and One WTC to the west, bridge tower to the east.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.03,
+   "Queens": 0.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Civic Center / Two Bridges",
+  "lat": 40.7105,
+  "lon": -74.001,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5836",
+  "text": [],
+  "clues": "Six-story brick co-op apartment buildings on a tree-lined avenue with bike lane; Rego Park/Forest Hills look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.13,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.722,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5837",
+  "text": [],
+  "clues": "Attached brick two/three-family houses with ground-floor garages facing a school athletic field; generic outer-borough look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.33,
+   "Queens": 0.37,
+   "Bronx": 0.27,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Corona",
+  "lat": 40.748,
+  "lon": -73.863,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5838",
+  "text": [
+   "Pegasus Services",
+   "ASTORIA CAR SERVICES"
+  ],
+  "clues": "Small sign reading Astoria car services on a corner of brick rowhouses and 3-story mixed-use buildings typical of Astoria.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.83,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.91,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5839",
+  "text": [
+   "PARK"
+  ],
+  "clues": "Manhattan tenement and prewar brick apartment side street with a parking garage and a glass tower to the west; Upper East Side/Yorkville look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.08,
+   "Queens": 0.04,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Yorkville",
+  "lat": 40.775,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

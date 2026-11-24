@@ -1,0 +1,2 @@
+# Fold 0: single-backbone PE-L head on fine-tuned tokens at width 1024 (twins at 512: frozen/ftf0_pel_g8/m0, m1 = 2.191 / 2.282 km)
+py $GPU scripts/predict_ens.py --models pe_l_448g8_ftf0 --cv --members 0 1 --width 1024 --save_dir $ROOT/frozen/ftf0_pel_g8_w1024 > $ROOT/logs/ftf0_pel_w1024.log 2>&1

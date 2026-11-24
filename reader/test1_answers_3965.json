@@ -1,0 +1,395 @@
+[
+{
+"id": "t_3965",
+"text": [
+"Church",
+"FOR LEASE",
+"Caribbean Cuisine",
+"Babe Ariday",
+"Ariday",
+"PHARMACY"
+],
+"clues": "Street sign reading Church at a wide avenue with Caribbean businesses and red-brick tenements: Church Avenue in Flatbush/East Flatbush.",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.02,
+"Brooklyn": 0.9,
+"Queens": 0.04,
+"Bronx": 0.03,
+"Staten Island": 0.01
+},
+"neighborhood": "Flatbush",
+"lat": 40.6505,
+"lon": -73.953,
+"basis": "text",
+"confidence": "medium"
+},
+{
+"id": "t_3966",
+"text": [],
+"clues": "Waterfront park with new high-rise towers and the Manhattan skyline across the river to the west: Hunters Point South, Long Island City.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.08,
+"Brooklyn": 0.07,
+"Queens": 0.83,
+"Bronx": 0.01,
+"Staten Island": 0.01
+},
+"neighborhood": "Hunters Point, Long Island City",
+"lat": 40.7425,
+"lon": -73.959,
+"basis": "landmark",
+"confidence": "medium"
+},
+{
+"id": "t_3967",
+"text": [
+"Frederick Douglass Blvd",
+"W 155 St"
+],
+"clues": "Highway with rock cliff and overhead sign for Frederick Douglass Blvd / W 155 St: Harlem River Drive just north of 155th St.",
+"borough": "Manhattan",
+"probs": {
+"Manhattan": 0.9,
+"Brooklyn": 0.01,
+"Queens": 0.01,
+"Bronx": 0.07,
+"Staten Island": 0.01
+},
+"neighborhood": "Washington Heights / Harlem River Drive",
+"lat": 40.834,
+"lon": -73.936,
+"basis": "text",
+"confidence": "high"
+},
+{
+"id": "t_3968",
+"text": [],
+"clues": "Tree-lined block of ornate brownstone rowhouses typical of Park Slope.",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.12,
+"Brooklyn": 0.82,
+"Queens": 0.03,
+"Bronx": 0.02,
+"Staten Island": 0.01
+},
+"neighborhood": "Park Slope",
+"lat": 40.672,
+"lon": -73.976,
+"basis": "style",
+"confidence": "medium"
+},
+{
+"id": "t_3969",
+"text": [
+"Extra Space Storage",
+"CubeSmart"
+],
+"clues": "Mixed industrial and rowhouse avenue with storage facilities and Downtown Brooklyn towers visible to the north: likely Gowanus / 3rd Ave area.",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.03,
+"Brooklyn": 0.82,
+"Queens": 0.12,
+"Bronx": 0.02,
+"Staten Island": 0.01
+},
+"neighborhood": "Gowanus",
+"lat": 40.673,
+"lon": -73.99,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3970",
+"text": [],
+"clues": "Detached frame houses with small lawns and overhead wires, typical of eastern Queens.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.12,
+"Queens": 0.65,
+"Bronx": 0.08,
+"Staten Island": 0.15
+},
+"neighborhood": "Queens Village",
+"lat": 40.715,
+"lon": -73.75,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3971",
+"text": [],
+"clues": "NYCHA red-brick tower complex with water tank visible; generic public housing.",
+"borough": "Manhattan",
+"probs": {
+"Manhattan": 0.4,
+"Brooklyn": 0.3,
+"Queens": 0.08,
+"Bronx": 0.2,
+"Staten Island": 0.02
+},
+"neighborhood": "East Harlem",
+"lat": 40.795,
+"lon": -73.94,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3972",
+"text": [
+"STOP"
+],
+"clues": "Two-storey attached rowhouses with brick-pillar gates and overhead wires, like 1980s-90s infill homes in East New York or the South Bronx.",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.45,
+"Queens": 0.15,
+"Bronx": 0.35,
+"Staten Island": 0.05
+},
+"neighborhood": "East New York",
+"lat": 40.665,
+"lon": -73.885,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3973",
+"text": [
+"manhattan mini storage"
+],
+"clues": "Elevated FDR Drive along the East River with the Brooklyn Bridge to the south and Manhattan Bridge to the east, NYCHA towers alongside: Two Bridges, Lower Manhattan.",
+"borough": "Manhattan",
+"probs": {
+"Manhattan": 0.95,
+"Brooklyn": 0.03,
+"Queens": 0.01,
+"Bronx": 0.005,
+"Staten Island": 0.005
+},
+"neighborhood": "Two Bridges",
+"lat": 40.709,
+"lon": -73.9965,
+"basis": "landmark",
+"confidence": "high"
+},
+{
+"id": "t_3974",
+"text": [],
+"clues": "Mix of old frame houses and brick semi-attached homes with garages under overhead wires; Astoria/Queens style.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.0,
+"Brooklyn": 0.25,
+"Queens": 0.5,
+"Bronx": 0.22,
+"Staten Island": 0.03
+},
+"neighborhood": "Astoria",
+"lat": 40.77,
+"lon": -73.905,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3975",
+"text": [
+"SCHOOL BUS"
+],
+"clues": "School bus depot along a wide road beside wooded hills and stone retaining walls; looks like the northwest Bronx.",
+"borough": "Bronx",
+"probs": {
+"Manhattan": 0.05,
+"Brooklyn": 0.12,
+"Queens": 0.15,
+"Bronx": 0.5,
+"Staten Island": 0.18
+},
+"neighborhood": "Kingsbridge",
+"lat": 40.885,
+"lon": -73.895,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3976",
+"text": [],
+"clues": "Rows of brownstones and limestone rowhouses on a tree-lined street, typical of Bedford-Stuyvesant / Crown Heights.",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.1,
+"Brooklyn": 0.85,
+"Queens": 0.02,
+"Bronx": 0.02,
+"Staten Island": 0.01
+},
+"neighborhood": "Bedford-Stuyvesant",
+"lat": 40.683,
+"lon": -73.94,
+"basis": "style",
+"confidence": "medium"
+},
+{
+"id": "t_3977",
+"text": [],
+"clues": "Stone tower and steel truss of the RFK/Triborough Bridge approach viaduct to the south, park to the north and west, NYCHA buildings: Astoria Park edge.",
+"borough": "Queens",
+"probs": {
+"Manhattan": 0.08,
+"Brooklyn": 0.02,
+"Queens": 0.85,
+"Bronx": 0.04,
+"Staten Island": 0.01
+},
+"neighborhood": "Astoria",
+"lat": 40.7765,
+"lon": -73.9205,
+"basis": "landmark",
+"confidence": "medium"
+},
+{
+"id": "t_3978",
+"text": [
+"TKR",
+"428"
+],
+"clues": "Brick and brownstone rowhouses beside 4-5 storey walk-ups with corner shops: typical central Brooklyn.",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.08,
+"Brooklyn": 0.8,
+"Queens": 0.07,
+"Bronx": 0.04,
+"Staten Island": 0.01
+},
+"neighborhood": "Crown Heights",
+"lat": 40.672,
+"lon": -73.957,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3979",
+"text": [],
+"clues": "Dense 6-storey pre-war apartment blocks on a hilly street with an elevated line visible in the distance to the west: Bronx look.",
+"borough": "Bronx",
+"probs": {
+"Manhattan": 0.25,
+"Brooklyn": 0.05,
+"Queens": 0.05,
+"Bronx": 0.64,
+"Staten Island": 0.01
+},
+"neighborhood": "University Heights",
+"lat": 40.855,
+"lon": -73.91,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3980",
+"text": [
+"LOCKSMITH",
+"ALL SECURITY"
+],
+"clues": "Brownstones, red-brick walk-ups and a public school on a tree-lined street: brownstone Brooklyn (Park Slope / Prospect Heights).",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.15,
+"Brooklyn": 0.8,
+"Queens": 0.03,
+"Bronx": 0.01,
+"Staten Island": 0.01
+},
+"neighborhood": "Prospect Heights",
+"lat": 40.676,
+"lon": -73.969,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3981",
+"text": [],
+"clues": "Vinyl-sided and brick row houses with a large church and convent; Bushwick/Ridgewood style.",
+"borough": "Brooklyn",
+"probs": {
+"Manhattan": 0.02,
+"Brooklyn": 0.5,
+"Queens": 0.42,
+"Bronx": 0.05,
+"Staten Island": 0.01
+},
+"neighborhood": "Bushwick",
+"lat": 40.7,
+"lon": -73.92,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3982",
+"text": [
+"Oxford Av",
+"DEAD END",
+"3615"
+],
+"clues": "Street sign Oxford Av among hilly mid-rise co-op and new apartment towers: Oxford Avenue in Riverdale.",
+"borough": "Bronx",
+"probs": {
+"Manhattan": 0.04,
+"Brooklyn": 0.03,
+"Queens": 0.05,
+"Bronx": 0.87,
+"Staten Island": 0.01
+},
+"neighborhood": "Riverdale",
+"lat": 40.8845,
+"lon": -73.9075,
+"basis": "text",
+"confidence": "medium"
+},
+{
+"id": "t_3983",
+"text": [
+"PARKING"
+],
+"clues": "Mix of NYCHA-like towers, modern high-rises and a parking garage on a wide two-way street: Lower Manhattan / Lower East Side look.",
+"borough": "Manhattan",
+"probs": {
+"Manhattan": 0.7,
+"Brooklyn": 0.17,
+"Queens": 0.08,
+"Bronx": 0.04,
+"Staten Island": 0.01
+},
+"neighborhood": "Lower East Side",
+"lat": 40.715,
+"lon": -73.985,
+"basis": "style",
+"confidence": "low"
+},
+{
+"id": "t_3984",
+"text": [
+"2 AV"
+],
+"clues": "Street sign 2 Av at an industrial corner with depots and cranes, East Harlem towers to the south and a park/river edge to the east: 2nd Ave near E 127th St.",
+"borough": "Manhattan",
+"probs": {
+"Manhattan": 0.75,
+"Brooklyn": 0.15,
+"Queens": 0.05,
+"Bronx": 0.04,
+"Staten Island": 0.01
+},
+"neighborhood": "East Harlem",
+"lat": 40.803,
+"lon": -73.933,
+"basis": "text",
+"confidence": "medium"
+}
+]

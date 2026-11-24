@@ -1,0 +1,10 @@
+py $GPU scripts/predict_ens.py --models dinov2_l_grid --cv --seeds 1 --save_dir $ROOT/frozen/s_dinov2_l_grid_cv  > $ROOT/logs/frozen_s_dinov2_l_grid_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models dinov2_l_grid --cv --merge_dir $ROOT/frozen/s_dinov2_l_grid_cv >> $ROOT/logs/frozen_s_dinov2_l_grid_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_grid --cv --seeds 1 --save_dir $ROOT/frozen/s_pe_l_grid_cv  > $ROOT/logs/frozen_s_pe_l_grid_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_grid --cv --merge_dir $ROOT/frozen/s_pe_l_grid_cv >> $ROOT/logs/frozen_s_pe_l_grid_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models clip_h_dfn_grid --cv --seeds 1 --save_dir $ROOT/frozen/s_clip_h_dfn_grid_cv  > $ROOT/logs/frozen_s_clip_h_dfn_grid_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models clip_h_dfn_grid --cv --merge_dir $ROOT/frozen/s_clip_h_dfn_grid_cv >> $ROOT/logs/frozen_s_clip_h_dfn_grid_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models dv3_512 --cv --seeds 1 --save_dir $ROOT/frozen/s_dv3_512_cv  > $ROOT/logs/frozen_s_dv3_512_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models dv3_512 --cv --merge_dir $ROOT/frozen/s_dv3_512_cv >> $ROOT/logs/frozen_s_dv3_512_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models sig2_512 --cv --seeds 1 --save_dir $ROOT/frozen/s_sig2_512_cv  > $ROOT/logs/frozen_s_sig2_512_cv.log 2>&1
+py $GPU scripts/predict_ens.py --models sig2_512 --cv --merge_dir $ROOT/frozen/s_sig2_512_cv >> $ROOT/logs/frozen_s_sig2_512_cv.log 2>&1

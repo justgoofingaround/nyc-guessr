@@ -1,0 +1,388 @@
+[
+ {
+  "id": "t_4060",
+  "text": [
+   "ONE WAY"
+  ],
+  "clues": "Park Avenue with planted median, Midtown office towers and prewar co-ops; curved modernist corner building, looking north up Park Ave.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Midtown East (Park Ave ~E 57th St)",
+  "lat": 40.7625,
+  "lon": -73.9705,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4061",
+  "text": [],
+  "clues": "Tree-lined block of brick semi-detached two-family houses with awnings and front stoops; typical southern Brooklyn or Queens.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.5,
+   "Queens": 0.35,
+   "Bronx": 0.12,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.605,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4062",
+  "text": [
+   "FIFTYLAN",
+   "MAISON",
+   "PINK BAR",
+   "ESPRESSO"
+  ],
+  "clues": "Old St. Patrick's Cathedral with its brick churchyard wall, Nolita tenements with boutiques on Mott Street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.005,
+   "Bronx": 0.003,
+   "Staten Island": 0.002
+  },
+  "neighborhood": "Nolita",
+  "lat": 40.7237,
+  "lon": -73.9948,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4063",
+  "text": [],
+  "clues": "Ramp over the Harlem River next to the Macombs Dam swing bridge with its turreted towers; large parking lots and Major Deegan to the east.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.85,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge / Yankee Stadium area",
+  "lat": 40.8275,
+  "lon": -73.9325,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4064",
+  "text": [
+   "NO PARKING"
+  ],
+  "clues": "Six-storey brick garden co-op complex with lawns and garage rows; eastern Queens or Bronx style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.13,
+   "Queens": 0.55,
+   "Bronx": 0.25,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Bay Terrace",
+  "lat": 40.78,
+  "lon": -73.778,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4065",
+  "text": [
+   "ACTION FENCING",
+   "COMMERCIAL AND RESIDENTIAL",
+   "718-"
+  ],
+  "clues": "Mixed industrial-residential block with old brick and frame houses, 718 business, high-rise towers nearby; Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.6,
+   "Queens": 0.2,
+   "Bronx": 0.17,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bushwick / East Williamsburg",
+  "lat": 40.701,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4066",
+  "text": [
+   "57 IRVING PL",
+   "CAFE",
+   "BAR",
+   "RESTAURANT",
+   "AIR STREAM"
+  ],
+  "clues": "Awning reads 57 Irving Pl; Washington Irving house-style corner, Gramercy area.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.01,
+   "Queens": 0.005,
+   "Bronx": 0.003,
+   "Staten Island": 0.002
+  },
+  "neighborhood": "Gramercy (Irving Pl & E 17th St)",
+  "lat": 40.7363,
+  "lon": -73.9876,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4067",
+  "text": [
+   "Atlantic Av",
+   "METROPOLITAN RECYCLING"
+  ],
+  "clues": "Atlantic Av street sign, fenced rail yard with new Pacific Park towers to the south and Downtown Brooklyn towers west.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.97,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Prospect Heights (Atlantic Ave & Vanderbilt Ave)",
+  "lat": 40.6822,
+  "lon": -73.969,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4068",
+  "text": [],
+  "clues": "Wooded parkway ramp beside a multilane highway; no text.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.13,
+   "Queens": 0.45,
+   "Bronx": 0.2,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Alley Pond area",
+  "lat": 40.745,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4069",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Massive concrete anchorage and approach viaduct of the RFK/Triborough Bridge with the suspension tower to the north-west; Astoria Park area.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.04,
+   "Brooklyn": 0.0,
+   "Queens": 0.94,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.7765,
+  "lon": -73.923,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4070",
+  "text": [],
+  "clues": "Brownstone and Italianate rowhouse blocks with a freestanding mansion; Bed-Stuy / Clinton Hill style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.88,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.684,
+  "lon": -73.942,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4071",
+  "text": [],
+  "clues": "Prewar 6-12 storey apartment buildings on a narrow side street with park trees at the west end; Upper West Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.05,
+   "Queens": 0.02,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.799,
+  "lon": -73.969,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4072",
+  "text": [
+   "21"
+  ],
+  "clues": "Elegant townhouses and prewar co-ops on a wide tree-lined street; canopy numbered 21; Greenwich Village / Upper East Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.08,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Greenwich Village",
+  "lat": 40.734,
+  "lon": -73.996,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4073",
+  "text": [],
+  "clues": "Attached brick and siding two-family rowhouses, elevated structure possibly at the east end; western Queens / north Brooklyn style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.35,
+   "Queens": 0.55,
+   "Bronx": 0.08,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Woodside / Astoria",
+  "lat": 40.75,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4074",
+  "text": [],
+  "clues": "Detached colonial and Dutch-gable houses with lawns and driveways; eastern Queens suburban style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.7,
+   "Bronx": 0.07,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Fresh Meadows / Hollis Hills",
+  "lat": 40.735,
+  "lon": -73.77,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4075",
+  "text": [],
+  "clues": "New infill apartment buildings among brick two-family houses with garages and dense overhead wires; northwestern Queens style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.776,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4076",
+  "text": [],
+  "clues": "Wide street with bike lane past a fenced industrial/municipal yard and brick apartment buildings; high-rise towers to the east. Generic outer-borough look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.4,
+   "Queens": 0.27,
+   "Bronx": 0.27,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Coney Island area",
+  "lat": 40.578,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4077",
+  "text": [],
+  "clues": "Mid-rise brown-brick housing and a modern institutional building, with an elevated rail viaduct at the west end of the street; South Bronx / East Harlem look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.4,
+   "Brooklyn": 0.08,
+   "Queens": 0.02,
+   "Bronx": 0.49,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Concourse / Mott Haven",
+  "lat": 40.83,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4078",
+  "text": [],
+  "clues": "Wooded zoo path with rustic log fencing, interpretive panels and a grassy animal enclosure with large animals; looks like the Bronx Zoo.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.05,
+   "Queens": 0.05,
+   "Bronx": 0.83,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bronx Zoo",
+  "lat": 40.85,
+  "lon": -73.877,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4079",
+  "text": [],
+  "clues": "High-rise brick housing towers behind a fenced field, opposite attached brick rowhouses with awnings, avenue with bike lane; southern Brooklyn look, no legible text.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.5,
+   "Queens": 0.2,
+   "Bronx": 0.25,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Gravesend / Coney Island",
+  "lat": 40.585,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

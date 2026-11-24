@@ -1,0 +1,2 @@
+# Single-backbone 8x8 heads on FINE-TUNED tokens (dv3_512g8_ft3), full data, self-training round 6 (pseudo/test_r6_f50.npz), members 2 3 -> frozen/sb_dv3_ft3_ps6. Fold 0: such heads are the most useful new members (see CLAUDE.md, 2026-11-20 04:40).
+py $GPU scripts/predict_ens.py --models dv3_512g8_ft3 --members 2 3 --pseudo $ROOT/pseudo/test_r6_f50.npz --save_dir $ROOT/frozen/sb_dv3_ft3_ps6 >> $ROOT/logs/sb_dv3_ft3_ps6.log 2>&1

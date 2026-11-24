@@ -1,0 +1,404 @@
+[
+ {
+  "id": "t_5200",
+  "text": [],
+  "clues": "Old tenements with fire escapes and graffiti on an east-west street, opposite a large brick institutional or hospital complex; looks like Lower Manhattan.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.12,
+   "Queens": 0.03,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Village / Lower East Side",
+  "lat": 40.727,
+  "lon": -73.982,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5201",
+  "text": [
+   "ONLY"
+  ],
+  "clues": "Wide east-west parkway with tree-lined malls, service roads and benches, a park to the south and pre-war apartments to the north; looks like Eastern Parkway near the Botanic Garden.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.65,
+   "Queens": 0.1,
+   "Bronx": 0.18,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Crown Heights / Prospect Heights (Eastern Parkway)",
+  "lat": 40.6713,
+  "lon": -73.9615,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5202",
+  "text": [
+   "NO STANDING Anytime"
+  ],
+  "clues": "Ranch houses on wide lawns facing a wooded embankment; suburban, Staten Island or eastern Queens.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.35,
+   "Bronx": 0.05,
+   "Staten Island": 0.55
+  },
+  "neighborhood": "Staten Island (mid-island)",
+  "lat": 40.58,
+  "lon": -74.13,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5203",
+  "text": [],
+  "clues": "Six-storey pre-war/post-war red-brick apartment blocks with red fire escapes and garden fronts, typical of Rego Park / Forest Hills.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.15,
+   "Queens": 0.6,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.7265,
+  "lon": -73.8605,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5204",
+  "text": [],
+  "clues": "Brownstones and Italianate rowhouses with bay windows on leafy streets; brownstone Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.8,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.675,
+  "lon": -73.976,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5205",
+  "text": [
+   "WESTERN UNION",
+   "ONE WAY"
+  ],
+  "clues": "The Art Deco Western Union Building (60 Hudson St) is to the east, the Woolworth Building and a tall tower to the south, and a cobbled side street runs west: Hudson St at Thomas/Worth St, Tribeca.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Tribeca",
+  "lat": 40.7176,
+  "lon": -74.0087,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5206",
+  "text": [
+   "VILLAGER FARMERS MARKET",
+   "PUNJAB PHARMACY",
+   "Bismillah",
+   "MASHALLAH GROCERY STORE",
+   "PAPA JOHNS",
+   "Lahori",
+   "PAKIZA",
+   "ONLY"
+  ],
+  "clues": "A north-south commercial avenue lined with Pakistani businesses (Punjab Pharmacy, Bismillah, Lahori, Pakiza): Coney Island Avenue in Little Pakistan, Midwood.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.85,
+   "Queens": 0.12,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midwood (Little Pakistan, Coney Island Ave)",
+  "lat": 40.633,
+  "lon": -73.966,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5207",
+  "text": [],
+  "clues": "A wide north-south Manhattan avenue lined with post-war residential towers and a school; looks like the Upper West Side (Columbus/Amsterdam in the W 90s-100s).",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.05,
+   "Queens": 0.03,
+   "Bronx": 0.07,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side (Manhattan Valley)",
+  "lat": 40.7945,
+  "lon": -73.9655,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5208",
+  "text": [
+   "ASB GLOBAL, LLC 1 BULOVA AVE WOODSIDE, NY 11377",
+   "Let us save you the trip."
+  ],
+  "clues": "Low industrial buildings beside a sunken expressway; a delivery van registered in Woodside suggests the BQE corridor in western Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.7,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Woodside (along the BQE)",
+  "lat": 40.756,
+  "lon": -73.899,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5209",
+  "text": [],
+  "clues": "Detached Dutch-colonial and frame houses with porches and awnings on a narrow residential street; typical of southeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.7,
+   "Bronx": 0.07,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Queens Village / Hollis",
+  "lat": 40.71,
+  "lon": -73.75,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5210",
+  "text": [
+   "QUICK PRINT",
+   "Stationery",
+   "165",
+   "PHOTO TO COPIES"
+  ],
+  "clues": "Pre-war five-storey tenements and small red-brick buildings with print/copy shops on a leafy street; nothing place-specific.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.3,
+   "Queens": 0.05,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.795,
+  "lon": -73.942,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5211",
+  "text": [
+   "Crescent St",
+   "290 ETNA ST",
+   "STOP"
+  ],
+  "clues": "Street sign 'Crescent St' under the green elevated J line, and a house numbered on Etna St: Crescent St at Etna St in Cypress Hills, where the J turns between Fulton St and Jamaica Ave.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.9,
+   "Queens": 0.1,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Cypress Hills",
+  "lat": 40.6845,
+  "lon": -73.8728,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5212",
+  "text": [
+   "SCHOOL BUS"
+  ],
+  "clues": "Brick rowhouses with tile roofs, frame houses and a new four-storey apartment block, with Orthodox-looking pedestrians; feels like Borough Park / Midwood.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.15,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Borough Park",
+  "lat": 40.633,
+  "lon": -73.985,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5213",
+  "text": [],
+  "clues": "Detached Tudor and Cape Cod houses with lawns on wide, quiet streets; typical of northeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.75,
+   "Bronx": 0.07,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Bayside / Fresh Meadows",
+  "lat": 40.75,
+  "lon": -73.765,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5214",
+  "text": [],
+  "clues": "White-brick post-war luxury towers with landscaped plazas, a Citi Bike dock and doorman entrances on an east-west street; Upper East Side style.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.04,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.765,
+  "lon": -73.962,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5215",
+  "text": [
+   "STOP",
+   "DO NOT ENTER"
+  ],
+  "clues": "Six-storey red-brick co-op blocks and a white high-rise around large parking lots, a playground and wooded edges; garden-apartment complex as in Riverdale or north Queens.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.07,
+   "Queens": 0.35,
+   "Bronx": 0.5,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Riverdale / Kingsbridge",
+  "lat": 40.882,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5216",
+  "text": [],
+  "clues": "Two-lane street with bike lanes, overhead wires and a mix of frame houses, semi-detached brick houses and newer infill; outer-borough low-rise, nothing specific.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.4,
+   "Bronx": 0.25,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "South Ozone Park",
+  "lat": 40.675,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5217",
+  "text": [],
+  "clues": "Attached two-storey brick rowhouses with awnings and stoops, frame houses and a high-rise to the west; looks like the east Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.2,
+   "Bronx": 0.5,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Castle Hill / Soundview",
+  "lat": 40.825,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5218",
+  "text": [
+   "RYSZARD FOOD DISTRIBUTOR INC",
+   "280 BOERUM ST",
+   "BROOKLYN, NY 11206",
+   "718-418-0233",
+   "Turist",
+   "Wheels"
+  ],
+  "clues": "Steel elevated line straight above a north-south street with warehouses and three-storey frame/brick houses; Polish/Eastern-European businesses; best fit McDonald Ave (F line) or a similar Brooklyn el.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.65,
+   "Queens": 0.25,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kensington / Gravesend (McDonald Ave)",
+  "lat": 40.64,
+  "lon": -73.9785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5219",
+  "text": [
+   "COLLISION REPAIR CENTER"
+  ],
+  "clues": "A north-south street with a barrier-protected bike path along an overgrown rail cut on its west side, auto shops and Bronx-style apartment buildings and a tower beyond.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.25,
+   "Queens": 0.1,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morrisania / Claremont (Park Ave)",
+  "lat": 40.84,
+  "lon": -73.903,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

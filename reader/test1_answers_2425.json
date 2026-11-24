@@ -1,0 +1,394 @@
+[
+ {
+  "id": "t_2425",
+  "text": [],
+  "clues": "Hilly street with retaining walls, brick semi-detached houses with garages under, older brick/frame houses; suggests Bronx (Throgs Neck/Pelham Bay) or hilly north Queens.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.13,
+   "Queens": 0.35,
+   "Bronx": 0.42,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Throgs Neck",
+  "lat": 40.82,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2426",
+  "text": [
+   "CVS pharmacy",
+   "Boston Market",
+   "Grocery",
+   "Beauty"
+  ],
+  "clues": "Wide avenue with median and turn lanes, CVS with parking lot, Boston Market, brick church; low-rise detached/attached houses typical of outer Queens/Brooklyn.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.35,
+   "Queens": 0.45,
+   "Bronx": 0.12,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.715,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2427",
+  "text": [
+   "Grand Kitchen Design",
+   "160"
+  ],
+  "clues": "Modern school building with yellow panels, old tenements with fire escapes, kitchen-design shop with Chinese characters; looks like industrial-edge Brooklyn (Sunset Park / Williamsburg).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.6,
+   "Queens": 0.2,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Sunset Park",
+  "lat": 40.645,
+  "lon": -74.005,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2428",
+  "text": [],
+  "clues": "Brick two-family houses and garden apartments, elevated train line crossing at the south end of the block running east-west; resembles Woodside/Jackson Heights north of the 7 line.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.3,
+   "Queens": 0.45,
+   "Bronx": 0.22,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Woodside",
+  "lat": 40.748,
+  "lon": -73.895,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2429",
+  "text": [
+   "The Lash Loft NYC | Eyelash Extension & Lash Lift Salon (Flatiron)",
+   "The Lash Loft Lash & Wax Salon",
+   "Country",
+   "39"
+  ],
+  "clues": "Indoor/entrance photosphere labelled The Lash Loft NYC (Flatiron); loft buildings of a Flatiron side street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Flatiron",
+  "lat": 40.742,
+  "lon": -73.9905,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2430",
+  "text": [],
+  "clues": "Detached and semi-detached frame/brick houses with lawns and driveways, wide quiet streets; typical eastern Queens (Fresh Meadows/Bayside/Bellerose).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.75,
+   "Bronx": 0.07,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.77,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2431",
+  "text": [],
+  "clues": "Rows of blond/yellow-brick three-storey flats with arched windows and stoops, typical of Ridgewood (Mathews flats).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Ridgewood",
+  "lat": 40.704,
+  "lon": -73.903,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2432",
+  "text": [
+   "SCHOOL"
+  ],
+  "clues": "Brownstone Romanesque church with red door and iron fence on the north side, park with fence at the east end of the street, brick school (Friends Seminary) opposite: E 16th St at Stuyvesant Square / St. George's Church.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.04,
+   "Queens": 0.0,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Stuyvesant Square / Gramercy",
+  "lat": 40.7341,
+  "lon": -73.9852,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2433",
+  "text": [],
+  "clues": "Public-housing (NYCHA-style) brick towers with sidewalk-shed scaffolding along an interior path, mature trees; no specific clue.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.4,
+   "Brooklyn": 0.28,
+   "Queens": 0.1,
+   "Bronx": 0.2,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.715,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2434",
+  "text": [
+   "CubeSmart self storage",
+   "Liberty Av"
+  ],
+  "clues": "Under a steel elevated line on Liberty Av (A train), CubeSmart storage, frame houses: Ozone Park / Richmond Hill area.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.9,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.68,
+  "lon": -73.84,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2435",
+  "text": [
+   "NO PARKING",
+   "NO PARING ANY TIME"
+  ],
+  "clues": "Back alley with garages, frame houses and six-storey yellow-brick apartment buildings with fire escapes; looks like the north-west Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.12,
+   "Queens": 0.2,
+   "Bronx": 0.58,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bedford Park",
+  "lat": 40.87,
+  "lon": -73.885,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2436",
+  "text": [
+   "Bien Cuit",
+   "250 SF - 1,000 SF"
+  ],
+  "clues": "Graffiti-covered low industrial buildings and lots, elevated expressway visible to the south, Brooklyn bakery van; looks like East Williamsburg/Greenpoint near the BQE.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.75,
+   "Queens": 0.2,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.717,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2437",
+  "text": [],
+  "clues": "Six-storey brick garden-apartment complex with fenced lawns along a two-way street; generic Queens/Bronx housing.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.25,
+   "Queens": 0.4,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Jamaica",
+  "lat": 40.71,
+  "lon": -73.8,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2438",
+  "text": [],
+  "clues": "Brick loft building, townhouses and mid-rise brick apartments on a narrow cross street; Midtown supertall towers visible to the west-northwest: Manhattan east side (Murray Hill / Turtle Bay).",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.07,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Murray Hill",
+  "lat": 40.748,
+  "lon": -73.976,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2439",
+  "text": [],
+  "clues": "New brick semi-detached houses, overgrown lot, highway ramp visible to the north; outer-borough edge, Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.3,
+   "Bronx": 0.4,
+   "Staten Island": 0.18
+  },
+  "neighborhood": "Throgs Neck",
+  "lat": 40.825,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2440",
+  "text": [],
+  "clues": "Suburban detached/semi-detached houses with lawns and driveways, overhead wires; outer Queens or Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.45,
+   "Bronx": 0.1,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Whitestone",
+  "lat": 40.785,
+  "lon": -73.81,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2441",
+  "text": [],
+  "clues": "Brick two-family row houses with decorative block walls, detached garages and overhead wires; typical southern Brooklyn (Bensonhurst/Gravesend) look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.35,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.595,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2442",
+  "text": [
+   "130 St",
+   "Lib?rty Ave (partly legible)"
+  ],
+  "clues": "Street sign 130 St at a wide two-way avenue with no elevated line, frame houses: South Richmond Hill, Liberty Ave east of Lefferts Blvd.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.92,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "South Richmond Hill",
+  "lat": 40.688,
+  "lon": -73.816,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2443",
+  "text": [
+   "CASH FOR DIABETIC TEST STRIPS",
+   "ONLY"
+  ],
+  "clues": "Green steel elevated expressway on concrete piers above a service road running north-south, brick row houses on the west side; looks like a Bronx expressway corridor (Bruckner/Deegan) or Brooklyn's Gowanus.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.32,
+   "Queens": 0.1,
+   "Bronx": 0.48,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Mott Haven",
+  "lat": 40.808,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2444",
+  "text": [
+   "SCHOOL"
+  ],
+  "clues": "Rows of detached and semi-detached frame houses with porches and small yards, autumn trees; typical Richmond Hill / Woodhaven / Ozone Park.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.78,
+   "Bronx": 0.04,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.683,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,3 @@
+# 60/40 split with self-training (labels ps_cv40_r2_f75, as frozen/six8_cv40_ps_cv40_r2_f75): single-backbone 8x8 heads, 2 each: do they add to the self-trained six-backbone heads
+# (3 plain x1 + 9 self-trained x2 = 2.078 km with ORIENT=10 VPR=4)? The leaderboard regime: test = 40% of the photos.
+for b in pe_l_448g8:pel pe_g_448g8:peg clip_h_378g8:cliph; do py $GPU scripts/predict_ens.py --models ${b%%:*} --cv --holdout 2 --pseudo $ROOT/pseudo/ps_cv40_r2_f75.npz --seeds 2 --save_dir $ROOT/frozen/sb40_${b##*:}_r2_f75 > $ROOT/logs/sb40_${b##*:}.log 2>&1; done

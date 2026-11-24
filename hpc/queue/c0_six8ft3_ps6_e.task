@@ -1,0 +1,4 @@
+# Heads on FINE-TUNED tokens, full data, self-training round 6: six backbones at 8x8, PE-L / DINOv3 / DINOv2 tokens from the round-3 self-trained fine-tunes (features *_ft3), PE-G / CLIP-H / StreetCLIP pretrained; seeds 63 64 65 (replaces the f100 heads of task b, stopped at 04:25: heads trained with ALL queries labelled only repeat the labelling mix and hurt the 60/40 mix); pseudo labels pseudo/test_r6_f50.npz
+
+M="pe_l_448g8_ft3 dv3_512g8_ft3 dv2_518g8_ft3 pe_g_448g8 clip_h_378g8 sclip_336g8"
+py $GPU scripts/predict_ens.py --models $M --members 63 64 65 --test_cpu --pseudo $ROOT/pseudo/test_r6_f50.npz --save_dir $ROOT/frozen/six8ft3_full_ps6 >> $ROOT/logs/six8ft3ps6_e.log 2>&1

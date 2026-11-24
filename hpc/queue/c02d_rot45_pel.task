@@ -1,0 +1,5 @@
+# fold-0 study: heads on the views re-rendered 45 degrees rotated (NE/SE/SW/NW), PE-L@448 8x8. Reference v2_pel_g8 (no augmentation): 2.731 / 2.791, both 2.503 km
+L=$ROOT/logs/study_c02d_rot45_pel.log; D=$ROOT/frozen/v2_c02d_rot45_pel
+py $GPU hpc/extract_feats.py pe_l_448g8r45=pe_l@448 --grid 8 --rot 45 --splits train >> $L 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_448g8r45 --cv --seeds 2 --save_dir $D >> $L 2>&1
+echo "== c02d_rot45_pel" >> $L; py $GPU scripts/predict_ens.py --models pe_l_448g8r45 --cv --merge_dir $D | grep -E '^members' >> $L 2>&1

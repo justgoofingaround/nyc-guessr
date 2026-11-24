@@ -1,0 +1,5 @@
+# fold-0 study: pe_l@560, 8x8 grid, 2 heads (train features only)
+L=$ROOT/logs/study_f05_pel560_g8.log; D=$ROOT/frozen/v2_f05_pel560_g8
+py $GPU hpc/extract_feats.py pe_l_560g8=pe_l@560 --grid 8 --splits train >> $L 2>&1
+py $GPU scripts/predict_ens.py --models pe_l_560g8 --cv --seeds 2 --save_dir $D >> $L 2>&1
+echo "== f05_pel560_g8: pe_l@560" >> $L; py $GPU scripts/predict_ens.py --models pe_l_560g8 --cv --merge_dir $D | grep -E '^members' >> $L 2>&1

@@ -1,0 +1,4 @@
+# fold-0 study: contrastive loss variants (--neg_min 5.0). PE-L@448 8x8 + 3 augmented copies; reference v2_pel_g8a3: 2.647 / 2.618, both 2.374 km; --neg_min 1.0: 2.572 / ?
+D=$ROOT/frozen/v2_c08d_gz5; L=$ROOT/logs/study_c08d_gz5.log
+py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --seeds 2 --aug 3 --neg_min 5.0 --save_dir $D >> $L 2>&1
+echo "== c08d_gz5: --neg_min 5.0" >> $L; py $GPU scripts/predict_ens.py --models pe_l_448g8 --cv --merge_dir $D | grep -E '^members' >> $L 2>&1

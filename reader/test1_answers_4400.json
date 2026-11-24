@@ -1,0 +1,414 @@
+[
+ {
+  "id": "t_4400",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Brick two-storey garden-apartment co-ops and detached houses on a quiet tree-lined street; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.6,
+   "Bronx": 0.15,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Fresh Meadows / Bayside",
+  "lat": 40.74,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4401",
+  "text": [],
+  "clues": "High-rise brick public-housing towers beside older walk-up tenements and narrow attached rowhouses; South Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.15,
+   "Queens": 0.05,
+   "Bronx": 0.65,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morrisania / Melrose",
+  "lat": 40.825,
+  "lon": -73.908,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4402",
+  "text": [],
+  "clues": "Detached brick ranch houses with lawns and overhead wires, suburban feel; eastern Queens or Staten Island.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.35
+  },
+  "neighborhood": "Little Neck / Douglaston",
+  "lat": 40.765,
+  "lon": -73.74,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4403",
+  "text": [
+   "12-9"
+  ],
+  "clues": "Harlem River Drive service road with brick housing towers to the west and the vertical-lift tower of the Park Ave railroad bridge visible to the south-east; looks like Riverton Houses area.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem / Harlem (Riverton)",
+  "lat": 40.815,
+  "lon": -73.9345,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4404",
+  "text": [
+   "Ryder Ever better.",
+   "Rental Reservations: 1-800-RENT-RYDER"
+  ],
+  "clues": "On the Alexander Hamilton Bridge (I-95) over the Harlem River: the Washington Bridge arch to the north and the Highbridge water tower ahead to the west.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.5,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.5,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge / Washington Heights (Harlem River crossing)",
+  "lat": 40.8455,
+  "lon": -73.927,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4405",
+  "text": [
+   "ONLY"
+  ],
+  "clues": "Wide avenue with turn lanes, gas station and auto shop, mix of brick attached and detached houses; outer-borough commercial strip, no decisive sign.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.45,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "unknown (outer Queens/Brooklyn avenue)",
+  "lat": 40.72,
+  "lon": -73.84,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4406",
+  "text": [
+   "PARKING",
+   "SCHOOL"
+  ],
+  "clues": "Dense mid-block Manhattan side street of tenements, brownstones, a church and a high-rise; Upper East Side feel.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.04,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side / Yorkville",
+  "lat": 40.776,
+  "lon": -73.952,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4407",
+  "text": [
+   "Seis Vecinos",
+   "TEL: 718-684-8604"
+  ],
+  "clues": "Seis Vecinos restaurant (718 number) on the ground floor of a pre-war Bronx apartment building, with a firehouse and public-housing slabs across the intersection.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.02,
+   "Queens": 0.0,
+   "Bronx": 0.9,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse / Highbridge",
+  "lat": 40.836,
+  "lon": -73.918,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4408",
+  "text": [
+   "NONNA'S",
+   "PIZZERIA & TRATTORIA",
+   "718-321-7277",
+   "22-15"
+  ],
+  "clues": "Nonna's Pizzeria & Trattoria with a 718-321 (Flushing/Whitestone exchange) phone and a hyphenated 22-xx Queens address, among detached suburban houses.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.95,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Whitestone",
+  "lat": 40.779,
+  "lon": -73.81,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4409",
+  "text": [],
+  "clues": "Wide avenue with bike lane beside a ballfield park, attached brick rowhouses and distant towers; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.25,
+   "Bronx": 0.2,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Gravesend / Coney Island area",
+  "lat": 40.59,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4410",
+  "text": [
+   "Thompson St",
+   "ONE WAY",
+   "NOGRIL",
+   "NOW OPEN",
+   "citi bike"
+  ],
+  "clues": "Street sign Thompson St at a corner with NYU-style purple flags, Citi Bike lane and Village tenements: Greenwich Village / South Village.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.02,
+   "Queens": 0.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Greenwich Village (Thompson St & W 3rd St)",
+  "lat": 40.7296,
+  "lon": -73.999,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4411",
+  "text": [],
+  "clues": "Attached brick colonial garden rowhouses on a sycamore-lined street; planned-community look typical of Queens (Jackson Heights / Forest Hills area).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Jackson Heights / Forest Hills",
+  "lat": 40.72,
+  "lon": -73.85,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4412",
+  "text": [
+   "170 ST FISH MARKET",
+   "FRESH FISH STEAMED FISH & SEAFOOD",
+   "(646) 596 7615",
+   "MARK MEDICAL CARE",
+   "BEAUTY SUPPLY"
+  ],
+  "clues": "Fish market named after 170 St, tall residential towers among pre-war Bronx apartment houses and a Bronx bus: E 170th St near the Grand Concourse / Jerome Ave.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.07,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.93,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Mount Eden / Concourse (E 170th St)",
+  "lat": 40.84,
+  "lon": -73.915,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4413",
+  "text": [],
+  "clues": "Elevated expressway under reconstruction running through a vast Catholic cemetery with the Manhattan skyline to the west: BQE/LIE through Calvary Cemetery.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.9,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Woodside / Maspeth (Calvary Cemetery)",
+  "lat": 40.733,
+  "lon": -73.908,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4414",
+  "text": [],
+  "clues": "Large old institutional hospital campus with brick and stucco buildings and decaying roads; resembles Creedmoor Psychiatric Center.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Queens Village (Creedmoor)",
+  "lat": 40.735,
+  "lon": -73.734,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4415",
+  "text": [
+   "Sanders St",
+   "EXXON",
+   "U-HAUL"
+  ],
+  "clues": "Wide two-lane road with heavy overhead wires, Exxon station with U-Haul rentals, frame houses and a brick school; Staten Island look. Street sign appears to read Sanders St (uncertain).",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.3,
+   "Bronx": 0.05,
+   "Staten Island": 0.55
+  },
+  "neighborhood": "North Shore (Port Richmond area)",
+  "lat": 40.63,
+  "lon": -74.135,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4416",
+  "text": [],
+  "clues": "Hilly street of attached brick two-family houses with garages and low brick apartment blocks; north Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.3,
+   "Bronx": 0.5,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Williamsbridge / Wakefield",
+  "lat": 40.88,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4417",
+  "text": [
+   "Alians DELI CORP",
+   "Shop Fair",
+   "347-271-3117",
+   "WE ACCEPT EBT & WIC",
+   "ONE WAY",
+   "E 1?? St",
+   "Brook Av (partly legible)"
+  ],
+  "clues": "Shop Fair supermarket and deli at an intersection with an 'E ... St' sign, pre-war walk-ups and NYCHA towers to the south: South Bronx, probably near Brook Ave.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.05,
+   "Queens": 0.0,
+   "Bronx": 0.8,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Melrose / Mott Haven",
+  "lat": 40.8195,
+  "lon": -73.914,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4418",
+  "text": [],
+  "clues": "Brick two- and three-family houses with ornate fronts, overhead wires and a distant high-rise and red-brick apartment blocks; Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.15,
+   "Bronx": 0.6,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Soundview / Castle Hill",
+  "lat": 40.828,
+  "lon": -73.865,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4419",
+  "text": [
+   "W 173 St",
+   "BANDERA SHIPPING",
+   "Puerta a Puerta A La Rep. Dom.",
+   "212.568.1333",
+   "646.296.9137",
+   "F.D.N.Y. AMBULANCE",
+   "ONLY"
+  ],
+  "clues": "W 173 St sign at Amsterdam Ave with the Highbridge Recreation Center across the street and FDNY ambulances lined up; Washington Heights.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights (Amsterdam Ave & W 173rd St)",
+  "lat": 40.8443,
+  "lon": -73.9357,
+  "basis": "text",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,404 @@
+[
+ {
+  "id": "t_3305",
+  "text": [
+   "PLASTIC WHOLESALE",
+   "929-410-0???"
+  ],
+  "clues": "Low-rise warehouse/industrial street with wholesale plastic supplier (Chinese characters); looks like East Williamsburg/Bushwick industrial zone.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.55,
+   "Queens": 0.35,
+   "Bronx": 0.06,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.714,
+  "lon": -73.929,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3306",
+  "text": [
+   "77 Ave"
+  ],
+  "clues": "Two-storey brick garden-apartment co-ops on a 77 Ave sign, typical of eastern Queens (Oakland Gardens / Glen Oaks).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.03,
+   "Queens": 0.92,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Oakland Gardens",
+  "lat": 40.737,
+  "lon": -73.754,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3307",
+  "text": [
+   "Bayard St",
+   "West 278 Bklyn Staten Island",
+   "A.B.C.D. SUPPLY",
+   "ONE WAY",
+   "177",
+   "PIECE OF CAKE"
+  ],
+  "clues": "Bayard St sign at a wide road with an I-278 (BQE) westbound guide sign: Bayard St at Meeker Ave, Williamsburg.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.94,
+   "Queens": 0.03,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.718,
+  "lon": -73.9475,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3308",
+  "text": [
+   "261",
+   "Freight Entrance"
+  ],
+  "clues": "261 (Fifth Ave) building with the Church of the Transfiguration (Little Church Around the Corner) to the east on E 29th St, midtown towers.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "NoMad",
+  "lat": 40.7452,
+  "lon": -73.9867,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3309",
+  "text": [
+   "GRANITE TILE",
+   "MARBLE TILE",
+   "718 297 8400"
+  ],
+  "clues": "Mixed three-storey brick and vinyl-sided houses next to a stone/tile yard; generic outer-borough look, 718 number.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.3,
+   "Queens": 0.5,
+   "Bronx": 0.12,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.72,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3310",
+  "text": [],
+  "clues": "Graffiti-covered construction fence, concrete-plant silos, new mid-rise apartments and a fenced park; East Williamsburg/Bushwick feel.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.55,
+   "Queens": 0.25,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.706,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3311",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Brick Cape Cod houses on lawns, wide arterial at the corner; typical of southeastern Queens (Cambria Heights / Queens Village).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.04,
+   "Queens": 0.88,
+   "Bronx": 0.02,
+   "Staten Island": 0.06
+  },
+  "neighborhood": "Cambria Heights",
+  "lat": 40.695,
+  "lon": -73.74,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3312",
+  "text": [],
+  "clues": "Detached older frame and brick houses, mature trees, suburban feel; Staten Island North Shore or northeast Queens.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.4,
+   "Bronx": 0.07,
+   "Staten Island": 0.45
+  },
+  "neighborhood": "Westerleigh",
+  "lat": 40.62,
+  "lon": -74.135,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3313",
+  "text": [],
+  "clues": "Depressed/at-grade expressway with red-brick high-rise towers alongside; looks like a Bronx expressway corridor.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.2,
+   "Queens": 0.2,
+   "Bronx": 0.5,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Soundview",
+  "lat": 40.83,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3314",
+  "text": [],
+  "clues": "Pre-war five-storey brick apartment buildings with fire escapes on a tree-lined street; Flatbush-style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.45,
+   "Queens": 0.27,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.645,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3315",
+  "text": [],
+  "clues": "Grand pre-war apartment buildings on a wide tree-lined boulevard with planted median, park across the intersection to the south; Prospect Park edge feel.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.5,
+   "Queens": 0.02,
+   "Bronx": 0.13,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Prospect Heights",
+  "lat": 40.6735,
+  "lon": -73.968,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3316",
+  "text": [
+   "NO PARKING"
+  ],
+  "clues": "Victorian detached houses with porches mixed with new mid-rise condos; Flatbush/Midwood Victorian district look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.82,
+   "Queens": 0.12,
+   "Bronx": 0.03,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Ditmas Park",
+  "lat": 40.638,
+  "lon": -73.964,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3317",
+  "text": [],
+  "clues": "Wide boulevard with green bike lane, planted medians, ornate double lampposts, pre-war Bronx apartment houses and a hospital tower; looks like the Grand Concourse by a park.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.12,
+   "Queens": 0.03,
+   "Bronx": 0.75,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.827,
+  "lon": -73.921,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3318",
+  "text": [
+   "NOW OPEN",
+   "OPEN"
+  ],
+  "clues": "Green self-storage building, concrete/asphalt plant silos, low commercial strip with Asian signage, tower cluster to the south; Flushing / Willets Point industrial edge.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.2,
+   "Queens": 0.72,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.762,
+  "lon": -73.838,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3319",
+  "text": [
+   "TARGET"
+  ],
+  "clues": "Elevated expressway with a Target store, rail yard and graffitied ruins below, brick towers alongside; Major Deegan near Gateway Center (Bronx Terminal Market).",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.05,
+   "Queens": 0.03,
+   "Bronx": 0.77,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse / Mott Haven",
+  "lat": 40.822,
+  "lon": -73.931,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3320",
+  "text": [],
+  "clues": "Italianate brick rowhouses and newer infill on a leafy narrow street; brownstone Brooklyn (Boerum Hill / Fort Greene) look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.78,
+   "Queens": 0.03,
+   "Bronx": 0.04,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Boerum Hill",
+  "lat": 40.686,
+  "lon": -73.983,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3321",
+  "text": [],
+  "clues": "Narrow two-lane road through dense woods with rusty guardrails; Staten Island Greenbelt feel.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.17,
+   "Bronx": 0.2,
+   "Staten Island": 0.6
+  },
+  "neighborhood": "Greenbelt / Todt Hill",
+  "lat": 40.59,
+  "lon": -74.13,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3322",
+  "text": [
+   "BUMP"
+  ],
+  "clues": "New brick school building, vinyl-sided row houses and walk-ups, rail overpass at the end of the street; South Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.27,
+   "Queens": 0.1,
+   "Bronx": 0.58,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Morrisania",
+  "lat": 40.829,
+  "lon": -73.902,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3323",
+  "text": [
+   "GOTHAM",
+   "AVAILABLE",
+   "Brian Jaffe",
+   "Jaffe Realty",
+   "Venti 12 Corp",
+   "Stone Fabricator Tile Installer"
+  ],
+  "clues": "Light-industrial block mixed with brick two-family houses, elevated rail at the end; Maspeth/Ridgewood-type mix; no place names.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.55,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3324",
+  "text": [
+   "Castrol",
+   "PREMIUM LUBE EXPRESS",
+   "CAR WASH",
+   "bp"
+  ],
+  "clues": "Car wash/lube and BP station among old industrial buildings with new mid-rise apartments and towers; Long Island City or Gowanus-type transition zone.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.07,
+   "Brooklyn": 0.4,
+   "Queens": 0.45,
+   "Bronx": 0.08,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Long Island City",
+  "lat": 40.748,
+  "lon": -73.937,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,409 @@
+[
+ {
+  "id": "t_5480",
+  "text": [
+   "ONE SEAPORT PLAZA",
+   "duane reade",
+   "KLAUS ENRIQUE",
+   "Opportunity"
+  ],
+  "clues": "'One Seaport Plaza' (199 Water St) entrance on the south side, Titanic Memorial lighthouse visible to the east; Financial District office towers.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "South Street Seaport / Financial District",
+  "lat": 40.7072,
+  "lon": -74.0046,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5481",
+  "text": [
+   "GOLDEN KEY"
+  ],
+  "clues": "Manhattan-style crosstown street with painted bike lane, brownstones and prewar towers; no locating text.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.12,
+   "Queens": 0.04,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.777,
+  "lon": -73.953,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5482",
+  "text": [
+   "KIKIDS",
+   "ZZXNY",
+   "ULTRA AIR"
+  ],
+  "clues": "Wide avenue with concrete median, gabled brick rowhouses and a 1930s brick public school; typical of central/southern Queens or southern Brooklyn.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.35,
+   "Queens": 0.55,
+   "Bronx": 0.07,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.716,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5483",
+  "text": [
+   "GROCERY",
+   "Cutting Point",
+   "APPROVED OIL CO.",
+   "718-238-1050",
+   "BEAUTY SALON",
+   "The Coal Pot",
+   "Universal Salon"
+  ],
+  "clues": "Caribbean business 'The Coal Pot' on a commercial avenue lined with prewar walk-up apartments, typical of Flatbush / East Flatbush, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.85,
+   "Queens": 0.05,
+   "Bronx": 0.07,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.6505,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5484",
+  "text": [
+   "Annapurna Thakali Kitchen",
+   "Authentic Nepali Cuisine",
+   "ria Money Transfers",
+   "Bill payment - Money Order",
+   "Himalayan ... Restaurant",
+   "Laundromat",
+   "24 HOURS",
+   "72-24",
+   "...evelt Ave",
+   "Tribeca Restaurant"
+  ],
+  "clues": "Nepali restaurants under the green elevated 7 line on Roosevelt Ave, address 72-24: Jackson Heights, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.005,
+   "Brooklyn": 0.01,
+   "Queens": 0.975,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Jackson Heights",
+  "lat": 40.7466,
+  "lon": -73.893,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5485",
+  "text": [],
+  "clues": "Large institutional brick buildings with scaffolding on a narrow street; no text.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.25,
+   "Queens": 0.15,
+   "Bronx": 0.3,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "unknown",
+  "lat": 40.84,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5486",
+  "text": [],
+  "clues": "Wooden ocean boardwalk with the Atlantic to the south and a row of 1960s-70s beachfront high-rises to the north and east: Rockaway Beach boardwalk.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.88,
+   "Bronx": 0.0,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Rockaway Beach / Arverne",
+  "lat": 40.5925,
+  "lon": -73.775,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5487",
+  "text": [
+   "Hubert St"
+  ],
+  "clues": "Cobblestone Tribeca warehouse street ending at a 'Hubert St' sign to the south, One WTC visible beyond: Collister St at Hubert St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.01,
+   "Queens": 0.005,
+   "Bronx": 0.0,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Tribeca",
+  "lat": 40.7212,
+  "lon": -74.0098,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5488",
+  "text": [
+   "SUNNY ADULT DAY CARE CENTER",
+   "Skyline Scaffolding (718) 517-0481",
+   "CHINESE EVANGEL MISSION CHURCH",
+   "TRD 4x4"
+  ],
+  "clues": "Chinese church and Chinese signage, large brick prewar housing complex, Manhattan Bridge visible straight east: Two Bridges / Chinatown.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Two Bridges / Chinatown",
+  "lat": 40.7114,
+  "lon": -73.9968,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5489",
+  "text": [],
+  "clues": "Large cemetery with mausoleums, power-plant smokestacks to the north and warehouses/highway to the south; typical of the Queens cemetery belt.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.732,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5490",
+  "text": [],
+  "clues": "Lower East Side tenements opposite a school; One WTC and a bridge visible to the west along the street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.06,
+   "Queens": 0.02,
+   "Bronx": 0.015,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.714,
+  "lon": -73.986,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5491",
+  "text": [
+   "TRIZA ELECTRICAL CORP.",
+   "24-28"
+  ],
+  "clues": "Queens hyphenated address 24-28 in a light-industrial block, with a masonry arched railway viaduct (Hell Gate line approach) to the south: Astoria.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.88,
+   "Bronx": 0.04,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.772,
+  "lon": -73.907,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5492",
+  "text": [],
+  "clues": "Tree-lined residential street with a bike lane and semi-attached two-family brick houses with crenellated parapets, typical of Astoria/Jackson Heights or the Bronx.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.55,
+   "Bronx": 0.23,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.765,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5493",
+  "text": [],
+  "clues": "Detached frame houses mixed with newer brick two-families, dense overhead wires; typical of Richmond Hill / Ozone Park, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.685,
+  "lon": -73.84,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5494",
+  "text": [
+   "Nichols Av",
+   "Chiquita Grocery Corp"
+  ],
+  "clues": "Street sign 'Nichols Av' at the corner, with brownstone-era walk-ups and brick rowhouses: Nichols Ave in Cypress Hills, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.9,
+   "Queens": 0.08,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Cypress Hills",
+  "lat": 40.6795,
+  "lon": -73.871,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5495",
+  "text": [],
+  "clues": "Six-storey prewar walk-up apartment buildings with angled parking in the street centre, typical of the West/Central Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.1,
+   "Queens": 0.05,
+   "Bronx": 0.7,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Fordham / University Heights",
+  "lat": 40.862,
+  "lon": -73.902,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5496",
+  "text": [],
+  "clues": "Public-housing towers opposite older brick tenements and a new mid-rise, angled parking; Bronx or north Brooklyn look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.35,
+   "Queens": 0.03,
+   "Bronx": 0.52,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morrisania",
+  "lat": 40.828,
+  "lon": -73.908,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5497",
+  "text": [],
+  "clues": "Three-storey brick tenements next to light industry and parking lots; typical Bushwick / Ridgewood mix.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.702,
+  "lon": -73.923,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5498",
+  "text": [],
+  "clues": "Low-density detached frame and brick two-family houses with driveways and lawns; typical of northeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Fresh Meadows / Bayside",
+  "lat": 40.74,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5499",
+  "text": [
+   "Pinceladas Nails",
+   "Wanda's",
+   "DON THOMAS BUSES, INC."
+  ],
+  "clues": "Wide intersection with prewar six-storey apartment buildings, Spanish-named shops and a park to the south; typical of the South/Central Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.08,
+   "Queens": 0.05,
+   "Bronx": 0.75,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Claremont / Crotona",
+  "lat": 40.84,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

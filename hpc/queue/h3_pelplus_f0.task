@@ -1,0 +1,4 @@
+# Fold 0: more heads on PE-L (fine-tuned tokens) + other backbones. The two PE-L pairs of p2_f0 (m0: + DINOv3 FT, m1: + PE-G) add +0.034 +- 0.017 to the best mix; pairs without PE-L add nothing.
+# Which partners / how many backbones? m6: + DINOv2, m7: + CLIP-H, m8: + DINOv3 FT + PE-G (triple). ~10 min each.
+s=6; for p in "pe_l_448g8_ftf0 dv2_518g8" "pe_l_448g8_ftf0 clip_h_378g8" "pe_l_448g8_ftf0 dv3_512g8_ftf0 pe_g_448g8"; do
+  py $GPU scripts/predict_ens.py --models $p --cv --members $s --save_dir $ROOT/frozen/p2_f0 >> $ROOT/logs/p2_f0.log 2>&1; s=$((s + 1)); done

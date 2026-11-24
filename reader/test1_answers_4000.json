@@ -1,0 +1,386 @@
+[
+ {
+  "id": "t_4000",
+  "text": [],
+  "clues": "Wide road with a large beige mosque with green domes to the north, fenced park/field on the east, brick attached and detached houses; looks like eastern Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.6,
+   "Bronx": 0.15,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Jamaica Estates / Hollis",
+  "lat": 40.718,
+  "lon": -73.77,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4001",
+  "text": [],
+  "clues": "Rows of brownstone and brick rowhouses with high stoops on a leafy street, classic Park Slope / Prospect Heights look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.8,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Park Slope",
+  "lat": 40.675,
+  "lon": -73.976,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4002",
+  "text": [],
+  "clues": "Detached frame houses and brick two-family rows next to a large park/open lot; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Springfield Gardens",
+  "lat": 40.67,
+  "lon": -73.755,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4003",
+  "text": [
+   "BUMP"
+  ],
+  "clues": "Mix of modern infill houses, vinyl frame houses, mid-rise brick apartments and a parking lot; north Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.65,
+   "Queens": 0.25,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.713,
+  "lon": -73.942,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4004",
+  "text": [],
+  "clues": "Townhouses, a white-brick postwar high-rise with a marquee and a one-way avenue with bike lane; Upper East Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.05,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.766,
+  "lon": -73.963,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4005",
+  "text": [],
+  "clues": "Wooded concrete parkway with phragmites and an overhead exit sign; generic parkway, could be the Hutchinson River Pkwy or a Queens parkway.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.05,
+   "Queens": 0.37,
+   "Bronx": 0.45,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Pelham Bay Park",
+  "lat": 40.865,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4006",
+  "text": [
+   "ONE ARCHER",
+   "NOW LEASING",
+   "ONEARCHERAVE.COM",
+   "Studio, One & Two Bedroom Rentals",
+   "NIOR DREAM SUITES",
+   "LUXURY SALON SUITES"
+  ],
+  "clues": "Leasing banner for One Archer (onearcherave.com) on a new building facing the LIRR embankment with a red bus lane: Archer Ave, Jamaica.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.03,
+   "Queens": 0.93,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Jamaica",
+  "lat": 40.7035,
+  "lon": -73.7935,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4007",
+  "text": [],
+  "clues": "Semi-detached brick/shingle two-family houses with garages below; Bergen Beach / Throgs Neck style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.15,
+   "Bronx": 0.3,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Bergen Beach",
+  "lat": 40.62,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4008",
+  "text": [],
+  "clues": "Long narrow park with hex pavers and brick park buildings beside tenements and new towers; looks like Sara D. Roosevelt Park, Lower East Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.1,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.721,
+  "lon": -73.9915,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4009",
+  "text": [
+   "BluePearl Specialty +",
+   "Emergency Pet Hospital",
+   "bluepearl"
+  ],
+  "clues": "BluePearl Specialty + Emergency Pet Hospital in a loft building with a bike lane, Flatiron/Union Square style; BluePearl's downtown Manhattan hospital is on W 15th St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.96,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Union Square / Flatiron",
+  "lat": 40.7365,
+  "lon": -73.9935,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4010",
+  "text": [],
+  "clues": "Dense tenements with fire escapes, ground-floor shops, bike lane; Lower Manhattan village look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.08,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side / East Village",
+  "lat": 40.722,
+  "lon": -73.989,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4011",
+  "text": [],
+  "clues": "Brick rowhouses with stoops, tenements and a newer low-rise apartment block; Bronx or central Brooklyn look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.4,
+   "Queens": 0.05,
+   "Bronx": 0.45,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morrisania",
+  "lat": 40.829,
+  "lon": -73.906,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4012",
+  "text": [],
+  "clues": "Hilly street with a stair street climbing east, stone church, hospital-like tower and prewar apartment buildings; west Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.08,
+   "Queens": 0.02,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge / Concourse",
+  "lat": 40.84,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4013",
+  "text": [
+   "Randall's Island Park Alliance"
+  ],
+  "clues": "Randall's Island Park Alliance banner beside the massive concrete arched piers of the Hell Gate Bridge viaduct, Bronx/Ward's Island housing towers and water tower in view: Randall's Island.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.0,
+   "Queens": 0.05,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Randall's Island",
+  "lat": 40.7925,
+  "lon": -73.921,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4014",
+  "text": [],
+  "clues": "Modern glass campus building and a low brick school with street banners, prewar apartment blocks down the street; generic upper Manhattan/Bronx institutional look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.2,
+   "Queens": 0.15,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.83,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4015",
+  "text": [],
+  "clues": "Detached frame houses and stucco-renovated homes with garages; Midwood/Gravesend style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.25,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.615,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4016",
+  "text": [],
+  "clues": "Wooded two-lane parkland road with a deer-crossing sign and wooden light pole; typical of the Staten Island Greenbelt.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.15,
+   "Bronx": 0.15,
+   "Staten Island": 0.65
+  },
+  "neighborhood": "Greenbelt",
+  "lat": 40.585,
+  "lon": -74.14,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4017",
+  "text": [
+   "Clean Air Hybrid Electric Bus",
+   "4147",
+   "CarMax"
+  ],
+  "clues": "MTA bus next to a playing field and small frame houses on a wide low street; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "South Ozone Park",
+  "lat": 40.675,
+  "lon": -73.81,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4018",
+  "text": [
+   "The Osborne",
+   "205 West 57th Street",
+   "BUS",
+   "citibike"
+  ],
+  "clues": "Awning of The Osborne, 205 West 57th Street, with Carnegie Hall across the street to the south: W 57th St at 7th Ave.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.99,
+   "Brooklyn": 0.0,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midtown",
+  "lat": 40.7655,
+  "lon": -73.98,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4019",
+  "text": [],
+  "clues": "Concrete arched piers of the Hell Gate Bridge viaduct over a road with athletic fields, water tower and Bronx/Ward's Island housing in view: Randall's Island.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.0,
+   "Queens": 0.05,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Randall's Island",
+  "lat": 40.7935,
+  "lon": -73.9205,
+  "basis": "landmark",
+  "confidence": "high"
+ }
+]

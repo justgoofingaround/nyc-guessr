@@ -1,0 +1,399 @@
+[
+ {
+  "id": "t_4360",
+  "text": [],
+  "clues": "Brick 3-story walk-ups, semi-attached stucco two-families with balconies, low brick garden apartments; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.25,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.596,
+  "lon": -73.972,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4361",
+  "text": [],
+  "clues": "Large Victorian frame houses with porches on a tree-lined street, Flatbush/Midwood or Richmond Hill look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.35,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.629,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4362",
+  "text": [],
+  "clues": "Wide avenue with pre-war apartment buildings on the west side and a stone-walled park on the east side: Central Park West.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.0,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.789,
+  "lon": -73.966,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4363",
+  "text": [
+   "Billy's Sports Bar Restaurant",
+   "Bliss Beauty",
+   "Convenience",
+   "H&R Block",
+   "Grand Slam"
+  ],
+  "clues": "Billy's Sports Bar is by Yankee Stadium on River Ave/E 161 St; elevated station footbridge to the west.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.92,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Concourse / Yankee Stadium",
+  "lat": 40.828,
+  "lon": -73.9255,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4364",
+  "text": [
+   "Checkers",
+   "Dunkin' Donuts",
+   "Baskin Robbins",
+   "Leigh's French Cleaners",
+   "Laundromat",
+   "Cook's"
+  ],
+  "clues": "Strip of fast food under tall brick co-op towers; hyphenated address on awning suggests Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.15,
+   "Queens": 0.6,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.748,
+  "lon": -73.825,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4365",
+  "text": [
+   "Street",
+   "Avenue"
+  ],
+  "clues": "Institutional hospital campus with power plant and tall chimneys, tall building to the north; looks like Creedmoor Psychiatric Center.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.1,
+   "Queens": 0.55,
+   "Bronx": 0.08,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Queens Village (Creedmoor)",
+  "lat": 40.738,
+  "lon": -73.735,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4366",
+  "text": [],
+  "clues": "Elevated highway ramp over parkway interchange with a stadium visible to the south; Flushing Meadows area highways.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.05,
+   "Queens": 0.8,
+   "Bronx": 0.12,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Flushing Meadows",
+  "lat": 40.76,
+  "lon": -73.842,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4367",
+  "text": [
+   "65",
+   "65 Ocean Avenue"
+  ],
+  "clues": "Awning reads 65 Ocean Avenue; apartment houses on the east side facing Prospect Park on the west.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.95,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Prospect Lefferts Gardens",
+  "lat": 40.66,
+  "lon": -73.9625,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4368",
+  "text": [],
+  "clues": "Old frame houses with lattice fences next to a 5-story brick apartment house; Flatbush-like.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.3,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.642,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4369",
+  "text": [],
+  "clues": "Leafy street of detached brick colonials and Tudors with garages; upscale single-family enclave.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.5,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Jamaica Estates",
+  "lat": 40.717,
+  "lon": -73.782,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4370",
+  "text": [],
+  "clues": "Limestone rowhouses next to a 6-story walk-up and newer brick infill with balconies; Sunset Park / south Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.58,
+   "Queens": 0.3,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Sunset Park",
+  "lat": 40.642,
+  "lon": -74.005,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4371",
+  "text": [
+   "GenServe",
+   "Onan"
+  ],
+  "clues": "Large NYC Health + Hospitals campus (logo on red-brick tower) with brutalist tower and parking lots; resembles Jacobi Medical Center.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.2,
+   "Queens": 0.2,
+   "Bronx": 0.47,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Morris Park (Jacobi)",
+  "lat": 40.857,
+  "lon": -73.846,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4372",
+  "text": [
+   "ONLY",
+   "Mobil",
+   "Grand Central Pkwy",
+   "Expwy",
+   "n22 Mineola",
+   "Pet's Pal"
+  ],
+  "clues": "NICE bus n22 to Mineola and guide sign to an expressway / Grand Central Pkwy: Hillside Ave in eastern Queens near the Clearview Expwy end.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.02,
+   "Queens": 0.93,
+   "Bronx": 0.02,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Hollis Hills / Jamaica Estates",
+  "lat": 40.729,
+  "lon": -73.77,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_4373",
+  "text": [],
+  "clues": "Wide parkway-like road through woods with grass median and wooden fence; large park, no text.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.25,
+   "Bronx": 0.35,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Pelham Bay Park",
+  "lat": 40.86,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4374",
+  "text": [
+   "3 St",
+   "4 Av",
+   "Blinds To Go",
+   "Staples",
+   "Licensed Cannabis Dispensary"
+  ],
+  "clues": "Street signs 3 St and 4 Av with Blinds To Go and Staples: 4th Ave & 3rd St, Park Slope/Gowanus.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.97,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Park Slope / Gowanus",
+  "lat": 40.6738,
+  "lon": -73.9862,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_4375",
+  "text": [],
+  "clues": "Brick and brownstone rowhouses and apartment houses on a wide street with bike lanes; Crown Heights / Bed-Stuy look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.75,
+   "Queens": 0.05,
+   "Bronx": 0.1,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.673,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4376",
+  "text": [
+   "Public School"
+  ],
+  "clues": "Snyder-era public school opposite a modernist church on a two-way avenue with 6-story apartments.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.45,
+   "Queens": 0.25,
+   "Bronx": 0.25,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.64,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4377",
+  "text": [],
+  "clues": "Italianate brownstone rows on a north-south street; Clinton Hill / Bed-Stuy style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.85,
+   "Queens": 0.03,
+   "Bronx": 0.03,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Clinton Hill",
+  "lat": 40.688,
+  "lon": -73.963,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4378",
+  "text": [],
+  "clues": "Rows of brick semi-attached two-families with stoops and front gardens; Bensonhurst / Dyker Heights style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.65,
+   "Queens": 0.25,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.608,
+  "lon": -73.998,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_4379",
+  "text": [],
+  "clues": "Detached frame and brick single-families with lawns and overhead wires; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Cambria Heights",
+  "lat": 40.695,
+  "lon": -73.74,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

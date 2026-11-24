@@ -1,0 +1,396 @@
+[
+ {
+  "id": "t_5340",
+  "text": [],
+  "clues": "Queen Anne Victorian frame houses mixed with two-storey brick rowhouses with porches, typical of Richmond Hill / Woodhaven.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.7,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Richmond Hill",
+  "lat": 40.696,
+  "lon": -73.835,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5341",
+  "text": [
+   "FIVE STAR",
+   "SITE SAFETY"
+  ],
+  "clues": "Large detached brick colonials and Tudors on a leafy wide street, upscale outer-borough residential look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.05,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Jamaica Estates",
+  "lat": 40.716,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5342",
+  "text": [],
+  "clues": "Six-storey prewar brick apartment buildings with fire escapes, tree-lined street with bike lane; upper Manhattan / west Bronx look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.5,
+   "Brooklyn": 0.05,
+   "Queens": 0.05,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.85,
+  "lon": -73.936,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5343",
+  "text": [],
+  "clues": "Attached brick Tudor-style rowhouses with slate roofs and stone chimneys, London-plane-lined street.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.55,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Rego Park / Forest Hills",
+  "lat": 40.723,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5344",
+  "text": [],
+  "clues": "Large cemetery with the cable-stayed Kosciuszko Bridge to the south and the BQE viaduct to the east: Calvary Cemetery.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.97,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Calvary Cemetery, Maspeth/Blissville",
+  "lat": 40.732,
+  "lon": -73.932,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_5345",
+  "text": [],
+  "clues": "New stone mansions and brick colonials with ornate iron gates on wide flat suburban streets; Mill Basin / Marine Park or NE Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.03,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Mill Basin",
+  "lat": 40.611,
+  "lon": -73.912,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5346",
+  "text": [
+   "COOLPOSE"
+  ],
+  "clues": "Converted brick warehouses and new mid-rise lofts on a bike-lane street, an onion dome visible to the east; Williamsburg/Greenpoint industrial-residential mix.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.85,
+   "Queens": 0.12,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.7195,
+  "lon": -73.951,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5347",
+  "text": [
+   "Amy's Bread",
+   "PULLMAN COMPANY"
+  ],
+  "clues": "Large white and brick multi-storey industrial loft buildings, Amy's Bread awning; Long Island City industrial district look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Long Island City",
+  "lat": 40.744,
+  "lon": -73.933,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5348",
+  "text": [],
+  "clues": "Ornate brownstone/limestone rowhouses on a bike-lane street with large prewar apartment buildings at the corner; Upper West Side / Harlem or Prospect Heights look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.55,
+   "Brooklyn": 0.4,
+   "Queens": 0.0,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.788,
+  "lon": -73.974,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5349",
+  "text": [
+   "20 MPH"
+  ],
+  "clues": "Semi-detached brick two-family houses with garages and front stairs opposite a school athletic field; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Gravesend / Bensonhurst",
+  "lat": 40.599,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5350",
+  "text": [
+   "718-815-9239",
+   "WE CATER",
+   "YAADMAN THING",
+   "ER ALL EVENTS",
+   "561-79",
+   "UK CONTRACT"
+  ],
+  "clues": "Dense two-storey brick and siding rowhouses, Caribbean caterer van; East Flatbush / northeast Bronx look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.17,
+   "Bronx": 0.3,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.648,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5351",
+  "text": [
+   "WRONG WAY"
+  ],
+  "clues": "Highway ramp over an electrified rail line under construction, high-rise co-op towers to the north; looks like the Bruckner/Hutchinson area near Co-op City and the Amtrak line.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.05,
+   "Queens": 0.15,
+   "Bronx": 0.75,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Co-op City / Baychester",
+  "lat": 40.866,
+  "lon": -73.832,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5352",
+  "text": [],
+  "clues": "Brick-and-siding Cape Cod houses with lawns, overhead wires, flat streets; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.8,
+   "Bronx": 0.04,
+   "Staten Island": 0.06
+  },
+  "neighborhood": "Cambria Heights",
+  "lat": 40.69,
+  "lon": -73.74,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5353",
+  "text": [],
+  "clues": "Six-storey prewar brick apartment buildings with fire escapes and sidewalk sheds; Bronx / upper Manhattan look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.15,
+   "Queens": 0.1,
+   "Bronx": 0.5,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kingsbridge",
+  "lat": 40.87,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5354",
+  "text": [],
+  "clues": "Attached brick bungalows with slate roofs, Tudor and Cape houses, woods at the end of the street; northeast/central Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.72,
+   "Bronx": 0.08,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Bayside",
+  "lat": 40.75,
+  "lon": -73.765,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5355",
+  "text": [
+   "COOKIES",
+   "DEPARTMENT STORE",
+   "BOYS",
+   "INFANTS",
+   "TEENS",
+   "SHOES",
+   "SCHOOL UNIFORMS",
+   "BEAUTY SUPPLY",
+   "verizon",
+   "BURGER VILLAGE"
+  ],
+  "clues": "Cookie's department store with new glass residential towers and a red bus lane with protected bike lane: Downtown Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.8,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Downtown Brooklyn",
+  "lat": 40.6895,
+  "lon": -73.982,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5356",
+  "text": [],
+  "clues": "Brick NYCHA-style towers along a tree-lined superblock path, fenced lot and floodlights; generic public-housing area.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.4,
+   "Queens": 0.15,
+   "Bronx": 0.33,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East New York",
+  "lat": 40.67,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5357",
+  "text": [],
+  "clues": "Four-storey brownstone row facing a park bounded by a low stone wall, bike-lane street; Fort Greene Park / Prospect Park edge look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.82,
+   "Queens": 0.0,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Fort Greene",
+  "lat": 40.6905,
+  "lon": -73.9745,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_5358",
+  "text": [],
+  "clues": "Mixed brownstone/brick rowhouses and small apartment buildings on a tree-lined street; brownstone Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.72,
+   "Queens": 0.1,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Clinton Hill / Bedford-Stuyvesant",
+  "lat": 40.687,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_5359",
+  "text": [
+   "Sunnyside Nail Spa",
+   "CLEANERS",
+   "FLORIBELLA"
+  ],
+  "clues": "Sunnyside Nail Spa storefront, Tudor-gabled prewar apartment buildings and a protected bike lane (Skillman/43rd Ave style) with Manhattan towers to the west.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.02,
+   "Queens": 0.95,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Sunnyside",
+  "lat": 40.746,
+  "lon": -73.92,
+  "basis": "text",
+  "confidence": "high"
+ }
+]

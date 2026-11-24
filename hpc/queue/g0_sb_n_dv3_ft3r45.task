@@ -1,0 +1,4 @@
+# Full data: single-backbone heads on FINE-TUNED DINOv3 tokens (round-3 fine-tune m243) of the views rendered 45 degrees rotated; see g0_sb_m_pel_ft3r45.task -> frozen/sb_dv3_ft3r45_ps6/m0..m3
+py $GPU hpc/extract_feats.py dv3_512g8r45_ft3=dinov3_l@512 --grid 8 --rot 45 --weights dv3_512g8r45_ft3=$ROOT/runs/p_dv3_512_g8_ps3/ckpt/final_dinov3_l_512_all_s2.pt > $ROOT/logs/sb_dv3_ft3r45_ps6.log 2>&1
+py $GPU scripts/predict_ens.py --models dv3_512g8r45_ft3 --members 0 1 --pseudo $ROOT/pseudo/test_r6_f75.npz --save_dir $ROOT/frozen/sb_dv3_ft3r45_ps6 >> $ROOT/logs/sb_dv3_ft3r45_ps6.log 2>&1
+py $GPU scripts/predict_ens.py --models dv3_512g8r45_ft3 --members 2 3 --pseudo $ROOT/pseudo/test_r6_f50.npz --save_dir $ROOT/frozen/sb_dv3_ft3r45_ps6 >> $ROOT/logs/sb_dv3_ft3r45_ps6.log 2>&1

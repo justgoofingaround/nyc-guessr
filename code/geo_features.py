@@ -7,14 +7,16 @@ Extraction is resumable: rows are written into a memory-mapped file and progress
 Run directly (survives the notebook/session):   python geo_features.py [model ...]
 """
 import os, sys, json, time
-os.environ.setdefault("HF_HOME", r"D:\Computer Vision\Kaggle Competition 4\hf_cache")
+# NYCG_ROOT = the project folder holding data/, features/ and the members (on Colab: a Google Drive folder)
+ROOT = os.environ.get("NYCG_ROOT", "/content/drive/MyDrive/nycguessr")
+os.environ.setdefault("HF_HOME", os.path.join(ROOT, "hf"))
 os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np, pandas as pd, torch, torch.nn.functional as F
 from torchvision.io import decode_jpeg
 
-DATA_DIR = os.environ.get("DATA_DIR", r"D:\Computer Vision\Kaggle Competition 4\data")
-FEAT_DIR = os.environ.get("FEAT_DIR", r"D:\Computer Vision\Kaggle Competition 4\features")
+DATA_DIR = os.environ.get("DATA_DIR", os.path.join(ROOT, "data"))
+FEAT_DIR = os.environ.get("FEAT_DIR", os.path.join(ROOT, "features"))
 VIEWS = ("north", "east", "south", "west")
 CLIP_MEAN, CLIP_STD = (0.48145466, 0.4578275, 0.40821073), (0.26862954, 0.26130258, 0.27577711)
 IMNET_MEAN, IMNET_STD = (0.485, 0.456, 0.406), (0.229, 0.224, 0.225)
@@ -64,7 +66,7 @@ def _siglip(name, size, dtype=torch.bfloat16):
     return fwd
 
 # StreetCLIP with its last blocks fine-tuned by finetune_streetclip.py (weights in FT_DIR/streetclip_<tag>.pt)
-FT_DIR = os.environ.get("FT_DIR", r"D:\Computer Vision\Kaggle Competition 4\finetune")
+FT_DIR = os.environ.get("FT_DIR", os.path.join(ROOT, "finetune"))
 def _streetclip_ft(tag):
     from transformers import CLIPVisionModel, logging; logging.set_verbosity_error()
     m = CLIPVisionModel.from_pretrained("geolocal/StreetCLIP", torch_dtype=torch.float32)

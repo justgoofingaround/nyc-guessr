@@ -1,7 +1,7 @@
 """Reader answers -> compact chunks <out_prefix>_<k>.json (<= 1000 queries each, ~50 KB: big uploads through the portal fail) for
-final/mk_reader_gate_sp.py. Each entry: [row, P(Bronx), P(Brooklyn), P(Manhattan), P(Queens), P(Staten Island), lat, lon, kind]
+mk_reader_gate_sp.py. Each entry: [row, P(Bronx), P(Brooklyn), P(Manhattan), P(Queens), P(Staten Island), lat, lon, kind]
 with kind "e" = basis text / landmark, "h" = style with confidence high / medium, "l" = style low. Tiny; laptop.
-  .venv/bin/python final/reader_gate_json_sp.py <map.json> '<answers glob>' <out_prefix>"""
+  python code/reader_gate_json_sp.py <map.json> '<answers glob>' <out_prefix>"""
 import sys, json, glob
 B = ["Bronx", "Brooklyn", "Manhattan", "Queens", "Staten Island"]; M = json.load(open(sys.argv[1])); out = {}
 for f in sorted(glob.glob(sys.argv[2])):

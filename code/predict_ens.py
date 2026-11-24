@@ -6,7 +6,7 @@ Parallel use of a big GPU: run several workers, each with its own --members and 
 saved as <save_dir>/m<seed>.npz), then one --merge_dir <save_dir> call scores (with --cv) or writes the submission."""
 import os, sys, argparse, time
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repo root, wherever it is checked out
-sys.path.insert(0, os.path.join(REPO, "core"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, pandas as pd, torch
 from sklearn.model_selection import KFold
 import geo_features as gf, geo_heads as gh
@@ -23,7 +23,7 @@ ap.add_argument("--members", type=int, nargs="+", help="member seeds to train (d
 ap.add_argument("--save_dir", help="worker mode: save each trained member here instead of decoding the ensemble")
 ap.add_argument("--merge_dir", help="merge mode: decode every saved member in this folder, no training")
 ap.add_argument("--weights", nargs="*", default=[], help="merge mode: per-member weights as name=w, e.g. m100=4 (default 1 each)")
-ap.add_argument("--aug", type=int, default=0, help="train heads on the features plus K augmented copies (<model>_train_aug{1..K}.npy from extract/extract_feats.py --aug)")
+ap.add_argument("--aug", type=int, default=0, help="train heads on the features plus K augmented copies (<model>_train_aug{1..K}.npy from extract_feats.py --aug)")
 ap.add_argument("--depth", type=int, default=2); ap.add_argument("--width", type=int, default=512); ap.add_argument("--epochs", type=int, default=40)
 ap.add_argument("--drop", type=float, default=0.3); ap.add_argument("--fold", type=int, default=0, help="--cv: which of the 5 folds is held out")
 ap.add_argument("--xbm", type=int, default=-1, help="from this epoch on, the contrastive loss ranks against the latest embedding of every training sample (-1 = batch only)")
@@ -178,7 +178,7 @@ def cv_msg(members, sub_n, name, wts=None):
 ORI = None        # (fingerprints of the bank rows, of the queries, KD-tree of the bank positions)
 if a.orient > 0 and a.merge_dir:
     from scipy.spatial import cKDTree
-    sys.path.insert(0, os.path.join(REPO, "extract")); from orient import fingerprint
+    from orient import fingerprint
     _D = fingerprint(np.load(os.path.join(gf.FEAT_DIR, "orient_train.npy")), a.orient_sigma, a.orient_power)
     ORI = (_D[tr], _D[qrows] if a.cv else fingerprint(np.load(os.path.join(gf.FEAT_DIR, "orient_test.npy")), a.orient_sigma, a.orient_power), cKDTree(xy[tr]))
     assert len(ORI[1]) == len(qrows); print(f"orientation fingerprints: neighbour weights x exp({a.orient:g} x (cosine - 1)), sigma {a.orient_sigma:g} deg, power {a.orient_power:g}", flush=True)

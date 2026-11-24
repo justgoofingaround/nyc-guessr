@@ -1,7 +1,7 @@
 """One fine-tune -> member npz -> submission CSVs (all data) or a CV score (one fold), on NYU HPC.
-One process per GPU; started by chain() in hpc/lib.sh.
+One process per GPU; e.g. OUT=$NYCG_ROOT/runs/<run> MEMBER=m241 python code/run_ft.py  (with <run>/recipe.json).
 
-env: ROOT (default /scratch/$USER/nycg), OUT (run directory), MEMBER (file name m<digits>), TAG (label used in CSV names)
+env: NYCG_ROOT (default /content/drive/MyDrive/nycguessr), OUT (run directory), MEMBER (file name m<digits>), TAG (label used in CSV names)
 {OUT}/recipe.json, all keys optional:
   backbone (pe_l | dinov2_l | dinov3_l | clip_h_dfn ...), size (input px; default the backbone's), freeze_blocks (4),
   lr (1e-4), lr_head, layer_decay, epochs (10), fold (-1 = all data; 0..4 = CV fold), seed (1), cells (1024),
@@ -12,11 +12,11 @@ Resumable: finetune_geo.py checkpoints every epoch; the batch size found by the 
 import os, re, sys, json, subprocess, glob, shutil, time
 import torch
 
-ROOT = os.environ.get("ROOT", f"/scratch/{os.environ['USER']}/nycg")
+ROOT = os.environ.get("NYCG_ROOT", "/content/drive/MyDrive/nycguessr")
 OUT, MEMBER = os.environ["OUT"], os.environ.get("MEMBER", "m200")
 TAG = os.environ.get("TAG", os.path.basename(OUT))
 assert re.fullmatch(r"m\d+", MEMBER), MEMBER
-CODE, B, NEW = f"{ROOT}/code", f"{ROOT}/bundle", f"{OUT}/{MEMBER}.npz"
+CODE, B, NEW = os.path.dirname(os.path.abspath(__file__)), f"{ROOT}/bundle", f"{OUT}/{MEMBER}.npz"
 RC = json.load(open(f"{OUT}/recipe.json"))
 BACKBONE, SIZE, FREEZE = RC.get("backbone", "pe_l"), int(RC.get("size", 0)), int(RC.get("freeze_blocks", 4))
 LR, EPOCHS, FOLD, SEED = float(RC.get("lr", 1e-4)), int(RC.get("epochs", 10)), int(RC.get("fold", -1)), int(RC.get("seed", 1))
@@ -37,7 +37,7 @@ for key in ("layer_decay", "lr_head", "drop_path", "tta", "wd", "w_con", "lp_epo
     if key in RC: BASE += [f"--{key}", str(RC[key])]
 
 def ft(*extra, capture=False):
-    return subprocess.run([sys.executable, "-u", "core/finetune_geo.py", *BASE, *extra], cwd=CODE, env=ENV, capture_output=capture, text=True)
+    return subprocess.run([sys.executable, "-u", "finetune_geo.py", *BASE, *extra], cwd=CODE, env=ENV, capture_output=capture, text=True)
 
 if not os.path.exists(NEW):
     CH = f"{OUT}/choices.json"
@@ -66,7 +66,7 @@ FROZEN_NAMES = ["streetclip_grid", "dinov2_l_grid", "dinov3_l_grid", "pe_l_grid"
 def merge(files, name, weights=(), cv=False):
     d = f"{OUT}/merge_{name}"; shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
     for f in files: os.symlink(f, os.path.join(d, os.path.basename(f)))
-    r = subprocess.run([sys.executable, "-u", "train/predict_ens.py", "--models", *FROZEN_NAMES, "--merge_dir", d, *(["--cv"] if cv else []),
+    r = subprocess.run([sys.executable, "-u", "predict_ens.py", "--models", *FROZEN_NAMES, "--merge_dir", d, *(["--cv"] if cv else []),
                         *(["--weights", *weights] if weights else []), "--out", name, "--out_dir", f"{ROOT}/submissions"],
                        cwd=CODE, env=ENV, capture_output=True, text=True)
     if r.returncode: sys.exit(r.stdout[-2000:] + r.stderr[-2000:])

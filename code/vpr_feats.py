@@ -1,11 +1,11 @@
 """Place-recognition descriptors (MegaLoc, a pretrained DINOv2-B + aggregation model, weights from the Hugging Face hub) of the
 four views of every location -> $FEAT_DIR/vpr_megaloc_{train,test}.npy   float16 [n_samples, 4, 8448], L2-normalised per view.
-predict_ens.py --vpr uses them to re-weight the retrieved neighbours.   python extract/vpr_feats.py [train] [test]
+predict_ens.py --vpr uses them to re-weight the retrieved neighbours.   python code/vpr_feats.py [train] [test]
 """
 import os, sys, time, numpy as np, torch, torch.nn.functional as F
 from concurrent.futures import ThreadPoolExecutor
 from torchvision.io import decode_jpeg, ImageReadMode
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "core")); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geo_features as gf
 from megaloc_model import MegaLoc
 from huggingface_hub import hf_hub_download

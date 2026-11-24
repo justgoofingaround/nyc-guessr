@@ -16,7 +16,7 @@ ap.add_argument("--quality", type=int, default=90); ap.add_argument("--width", t
 ap.add_argument("--start", type=int, default=0, help="number of the first sheet")
 ap.add_argument("--certain", type=int, default=0, help="with --pick: also this many queries whose largest borough mass is >= T")
 a = ap.parse_args()
-ROOT = os.environ.get("ROOT", "/scratch/ay3140/nycg"); DATA = os.path.join(ROOT, "data"); os.makedirs(a.out, exist_ok=True)
+ROOT = os.environ.get("NYCG_ROOT", "/content/drive/MyDrive/nycguessr"); DATA = os.path.join(ROOT, "data"); os.makedirs(a.out, exist_ok=True)
 if a.pick:
     w, r, t = a.pick.split(","); w, r, t = int(w), int(r), float(t)
     z = np.load(os.path.join(ROOT, "vlm/f0_mix.npz")); unc = z["mass"].max(1) < t; wr = z["b_xy"] != z["bq"]

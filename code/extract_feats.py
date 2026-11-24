@@ -1,7 +1,7 @@
-"""Frozen-backbone token features on NYU HPC, in the layout geo_heads.load_to_gpu / train/predict_ens.py expect:
+"""Frozen-backbone token features , in the layout geo_heads.load_to_gpu / predict_ens.py expect:
   $FEAT_DIR/<name>_{train,test}.npy   float16 [n_samples, 4 views, 1 + g*g tokens, D]   (CLS + g x g patch grid, --grid g, default 4)
 
-  python extract/extract_feats.py pe_l_448=pe_l@448 dv3_512=dinov3_l@512 sclip_336=streetclip@336 ...
+  python code/extract_feats.py pe_l_448=pe_l@448 dv3_512=dinov3_l@512 sclip_336=streetclip@336 ...
   --weights name=ckpt   features of a FINE-TUNED backbone (final checkpoint of finetune_geo.py) under the given name
   --aug K   also writes <name>_train_aug{1..K}.npy: the training images under the fine-tune augmentation (random crop +
             brightness/contrast), for heads that should not memorise one exact feature vector per image
@@ -12,8 +12,8 @@ import os, sys, time, argparse
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np, pandas as pd, torch, torch.nn.functional as F
 from torchvision.io import decode_jpeg, ImageReadMode
-ROOT = os.environ.get("ROOT", f"/scratch/{os.environ.get('USER', 'x')}/nycg")
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "core"))
+ROOT = os.environ.get("NYCG_ROOT", "/content/drive/MyDrive/nycguessr")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geo_features as gf
 
 FEAT = os.environ.get("FEAT_DIR", f"{ROOT}/features"); os.makedirs(FEAT, exist_ok=True)

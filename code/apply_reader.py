@@ -1,6 +1,6 @@
 """Put the readers' answers into a submission: for every test query a reader answered with evidence (basis text / landmark, confidence high / medium,
 the rule validated on fold 0), the reader's point and borough replace the ensemble's.
-  .venv/bin/python final/apply_reader.py <base.csv> <out.csv> <map.json> <answers.json> [<answers.json> ...] [--conf high,medium] [--basis text,landmark]
+  python code/apply_reader.py <base.csv> <out.csv> <map.json> <answers.json> [<answers.json> ...] [--conf high,medium] [--basis text,landmark]
 Tiny CSV work: runs on the laptop."""
 import sys, json, csv, glob, math, argparse
 ap = argparse.ArgumentParser(); ap.add_argument("base"); ap.add_argument("out"); ap.add_argument("mapf"); ap.add_argument("answers", nargs="+")

@@ -7,8 +7,8 @@ x_vp, and bearing = view heading + atan(x_vp / f). All segments of the four view
 histograms of bearings (mod 180 degrees, 0.5 degree bins). The peaks are the street directions at that place: neighbours on
 the same street grid share them, look-alike places elsewhere in the city mostly do not.
 
-  python extract/orient.py train test      ->  $FEAT_DIR/orient_<split>.npy   float32 [N, 4 views, 360 bins]
-  python extract/orient.py feature orient8 8   ->  $FEAT_DIR/orient8_{train,test}.npy  float16 [N, 4, 1 + 8*8, 180]: the fingerprint
+  python code/orient.py train test      ->  $FEAT_DIR/orient_<split>.npy   float32 [N, 4 views, 360 bins]
+  python code/orient.py feature orient8 8   ->  $FEAT_DIR/orient8_{train,test}.npy  float16 [N, 4, 1 + 8*8, 180]: the fingerprint
                                                repeated on every token, so it can be listed in predict_ens.py --models like a backbone
 
 Used by predict_ens.py --orient (merge mode): every retrieved neighbour's weight is multiplied by
@@ -17,7 +17,7 @@ exp(beta * (cosine of the two fingerprints - 1)). Fold 0 (F4 + FT x3): 1.905 -> 
 import os, sys, time
 import numpy as np, pandas as pd
 from multiprocessing import Pool
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "core"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import geo_features as gf
 VIEWS = ("north", "east", "south", "west"); F = 320.0; NB = 360
 lsd = None

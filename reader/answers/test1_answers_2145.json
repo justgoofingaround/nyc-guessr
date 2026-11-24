@@ -1,0 +1,398 @@
+[
+ {
+  "id": "t_2145",
+  "text": [],
+  "clues": "Semi-attached brick two-family houses with shared driveways and rear garages; general Queens/south Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.717,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2146",
+  "text": [],
+  "clues": "Elevated highway; the new white cable-stayed Kosciuszko Bridge towers appear to the east and Midtown skyline to the northwest, i.e. on the BQE viaduct in Greenpoint/Williamsburg.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.25,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Greenpoint / East Williamsburg (BQE)",
+  "lat": 40.716,
+  "lon": -73.944,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2147",
+  "text": [
+   "W Fordham Rd",
+   "RENT THE BRONX.COM",
+   "NO FEE LUXURY RENTALS",
+   "718-299-0718",
+   "87"
+  ],
+  "clues": "Street sign W Fordham Rd, 'Rent the Bronx' banner, BP station, I-87 sign and descent toward the Harlem River.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.97,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "University Heights",
+  "lat": 40.8625,
+  "lon": -73.909,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2148",
+  "text": [],
+  "clues": "Industrial warehouses with tractor-trailers and school buses next to small frame homes; towers in the distance to the southwest. Style only.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.35,
+   "Bronx": 0.2,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "East New York",
+  "lat": 40.662,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2149",
+  "text": [],
+  "clues": "Mix of tall postwar apartment slabs, older tenements and a community garden; generic dense outer-borough look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.35,
+   "Queens": 0.05,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.835,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2150",
+  "text": [
+   "manhattan mini storage",
+   "Genesis of Brooklyn",
+   "CHRISTMAS",
+   "ONLY",
+   "LOVE"
+  ],
+  "clues": "Manhattan Mini Storage warehouse on a wide industrial street, billboard 'Genesis of Brooklyn'; Brooklyn industrial waterfront-area look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.7,
+   "Queens": 0.15,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Gowanus",
+  "lat": 40.676,
+  "lon": -73.988,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2151",
+  "text": [
+   "25"
+  ],
+  "clues": "Prewar ornate apartment buildings on a hillside street beside a wooded park; looks like upper Manhattan.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.55,
+   "Brooklyn": 0.15,
+   "Queens": 0.0,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.855,
+  "lon": -73.935,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2152",
+  "text": [],
+  "clues": "Brick garden apartments and two-family homes on a tree-lined street; Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.55,
+   "Bronx": 0.25,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.755,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2153",
+  "text": [
+   "917.200.1996",
+   "For Rent",
+   "New Sunset",
+   "800"
+  ],
+  "clues": "Chinese-language rental signs plus a 'New Sunset' salon with Dominican flag among brick walk-ups: Sunset Park.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.85,
+   "Queens": 0.13,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Sunset Park",
+  "lat": 40.641,
+  "lon": -74.01,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2154",
+  "text": [],
+  "clues": "Six-storey brick apartment buildings and a building under scaffolding; generic.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.35,
+   "Queens": 0.2,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.645,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2155",
+  "text": [],
+  "clues": "Suburban street with double yellow line, low brick school, detached houses; eastern Queens or Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.55,
+   "Bronx": 0.05,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.74,
+  "lon": -73.77,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2156",
+  "text": [
+   "Rite Aid"
+  ],
+  "clues": "Paved plaza ringed by tall red-brick towers, a big brown hospital-like building and NYPD vehicles; looks like Lower Manhattan near Southbridge Towers / Police Plaza.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.1,
+   "Queens": 0.0,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Financial District / Southbridge Towers",
+  "lat": 40.7105,
+  "lon": -74.004,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2157",
+  "text": [],
+  "clues": "Interior garden walkway between brick garden-apartment co-ops; Jackson Heights / Sunnyside Gardens type.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.65,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Jackson Heights",
+  "lat": 40.752,
+  "lon": -73.887,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2158",
+  "text": [],
+  "clues": "Detached frame houses and brick two-family homes with a bike lane; Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.76,
+  "lon": -73.81,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2159",
+  "text": [
+   "...NG SERVICE",
+   "...VICE THE WORLD"
+  ],
+  "clues": "Five-storey brick prewar walk-ups with fire escapes and a shipping-service storefront; generic dense outer-borough look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.45,
+   "Queens": 0.2,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.645,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2160",
+  "text": [],
+  "clues": "Wide parkway with tree-lined pedestrian malls, police barricades and white tents on the median, Hasidic pedestrian, brownstones: Eastern Parkway in Crown Heights.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.85,
+   "Queens": 0.0,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.669,
+  "lon": -73.942,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2161",
+  "text": [
+   "Target",
+   "PLAZA CLEANERS",
+   "459 E 55 Street",
+   "New York, NY 10022",
+   "646.998.5326",
+   "FAMOUS COFFEE",
+   "HALAL"
+  ],
+  "clues": "Doorman high-rises, Target store and Midtown/UES streetscape; delivery van of a cleaner on E 55th St (10022).",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midtown East / Upper East Side",
+  "lat": 40.761,
+  "lon": -73.964,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2162",
+  "text": [],
+  "clues": "Vinyl-sided row houses mixed with newer brick apartment buildings; Queens/Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.4,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Corona",
+  "lat": 40.748,
+  "lon": -73.865,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2163",
+  "text": [],
+  "clues": "Grand parkway with hexagonal-paver malls, benches, service road and prewar apartment buildings, park across the road; resembles Eastern Parkway (or Pelham Parkway).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.1,
+   "Bronx": 0.35,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.671,
+  "lon": -73.952,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2164",
+  "text": [
+   "104-106 WEST 139th STREET",
+   "NEW YORK, NY",
+   "CASSONE"
+  ],
+  "clues": "Construction banner on the building reads 104-106 West 139th Street, Harlem tenements and playground across the street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Central Harlem",
+  "lat": 40.8168,
+  "lon": -73.9407,
+  "basis": "text",
+  "confidence": "high"
+ }
+]

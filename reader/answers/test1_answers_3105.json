@@ -1,0 +1,399 @@
+[
+ {
+  "id": "t_3105",
+  "text": [
+   "Joseph S. & Diane H. St... Ambulatory Care Center",
+   "Main Lobby Entrance",
+   "New York City Bus 487",
+   "25"
+  ],
+  "clues": "NYU Langone Steinberg Ambulatory Care Center (Cobble Hill, Atlantic Ave) on a wide avenue with old brick rowhouses and a city bus.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.8,
+   "Queens": 0.03,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Cobble Hill (Atlantic Ave)",
+  "lat": 40.6905,
+  "lon": -73.9965,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3106",
+  "text": [],
+  "clues": "Wide avenue with planted median lined by prewar luxury co-ops; Park Avenue on the Upper East Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.03,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper East Side (Park Ave)",
+  "lat": 40.775,
+  "lon": -73.961,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3107",
+  "text": [],
+  "clues": "NYCHA brick towers, fenced vacant lot, school buses; generic outer-borough look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.45,
+   "Queens": 0.15,
+   "Bronx": 0.27,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "East New York",
+  "lat": 40.66,
+  "lon": -73.895,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3108",
+  "text": [
+   "in2 Printing",
+   "45-48",
+   "Xing Xing Spa",
+   "Garage Doors 45-56",
+   "Sign tech 917 399 9842",
+   "Sign & Graphics",
+   "Flushing NY 11358",
+   "45-62 162 St"
+  ],
+  "clues": "Korean businesses with 45-xx Queens hyphenated addresses and a van reading Flushing NY 11358, pointing to 162 St in Murray Hill/Auburndale.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.02,
+   "Queens": 0.95,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Murray Hill / Auburndale (162 St)",
+  "lat": 40.7575,
+  "lon": -73.805,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3109",
+  "text": [
+   "Pizza",
+   "Wendy Wine & Liquors"
+  ],
+  "clues": "Two-way avenue with NYCHA towers on the east side and old tenements on the west; typical Harlem.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.7,
+   "Brooklyn": 0.08,
+   "Queens": 0.02,
+   "Bronx": 0.19,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Harlem",
+  "lat": 40.812,
+  "lon": -73.948,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3110",
+  "text": [
+   "B60",
+   "Pilgrim Cathed...",
+   "Blessing"
+  ],
+  "clues": "Bus stop sign for the B60 (Brooklyn route on Wilson/Rockaway Aves) beside NYCHA mid-rise and Citi Bike dock.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.8,
+   "Queens": 0.05,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bushwick / Brownsville",
+  "lat": 40.692,
+  "lon": -73.912,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3111",
+  "text": [],
+  "clues": "Large Victorian and Tudor detached houses on a leafy street, the Victorian Flatbush look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.78,
+   "Queens": 0.15,
+   "Bronx": 0.02,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Ditmas Park / Victorian Flatbush",
+  "lat": 40.64,
+  "lon": -73.965,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3112",
+  "text": [
+   "Gregorys Coffee"
+  ],
+  "clues": "Midtown-east high-rise avenue with a left-side protected bike lane and supertalls to the north; Murray Hill/Kips Bay.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Murray Hill / Kips Bay",
+  "lat": 40.7445,
+  "lon": -73.979,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3113",
+  "text": [],
+  "clues": "Large detached houses with lawns and hedges, overhead wires; affluent low-density NE Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.22
+  },
+  "neighborhood": "Malba / Whitestone",
+  "lat": 40.792,
+  "lon": -73.825,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3114",
+  "text": [
+   "Piece of Cake Moving & Storage",
+   "212-651-7273",
+   "Park",
+   "Left lane must turn left"
+  ],
+  "clues": "White marble Beaux-Arts clubhouse with gated courtyard on a side street ending at Central Park trees: Metropolitan Club, E 60th St off Fifth Ave.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.96,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Upper East Side / Midtown (E 60th St)",
+  "lat": 40.765,
+  "lon": -73.9715,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3115",
+  "text": [
+   "1?? St (green street sign, number unclear)"
+  ],
+  "clues": "Victorian frame houses with corner turrets and two-family attached houses at a signalised corner with a numbered-street sign; Richmond Hill / Woodhaven look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.3,
+   "Queens": 0.62,
+   "Bronx": 0.05,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Richmond Hill",
+  "lat": 40.695,
+  "lon": -73.836,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3116",
+  "text": [
+   "Paragon Security",
+   "Gregorys"
+  ],
+  "clues": "Cast-iron/loft blocks, a fluted red utility building and a glass institutional building on a narrow downtown street; Tribeca / Hudson Square.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.93,
+   "Brooklyn": 0.05,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Tribeca / Hudson Square",
+  "lat": 40.7195,
+  "lon": -74.008,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3117",
+  "text": [],
+  "clues": "Dense 5-6 storey prewar walk-ups with fire escapes on a side street; Washington Heights or west Bronx look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.45,
+   "Brooklyn": 0.08,
+   "Queens": 0.04,
+   "Bronx": 0.42,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.848,
+  "lon": -73.937,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3118",
+  "text": [],
+  "clues": "Detached frame and Dutch-colonial houses with chain-link fences and dense overhead wires; southern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.005,
+   "Brooklyn": 0.2,
+   "Queens": 0.72,
+   "Bronx": 0.03,
+   "Staten Island": 0.045
+  },
+  "neighborhood": "Ozone Park / Woodhaven",
+  "lat": 40.678,
+  "lon": -73.84,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3119",
+  "text": [],
+  "clues": "Divided parkway with chevrons, passing along a cemetery with old headstones; likely the Jackie Robinson Parkway through the Cypress Hills cemeteries.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.28,
+   "Queens": 0.5,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Cypress Hills / Glendale (Jackie Robinson Pkwy)",
+  "lat": 40.69,
+  "lon": -73.877,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3120",
+  "text": [],
+  "clues": "Wooded expressway under concrete overpasses; generic highway, perhaps the Staten Island Expressway.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.1,
+   "Queens": 0.3,
+   "Bronx": 0.2,
+   "Staten Island": 0.38
+  },
+  "neighborhood": "Todt Hill / Staten Island Expressway",
+  "lat": 40.608,
+  "lon": -74.125,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3121",
+  "text": [
+   "U-Haul",
+   "Brooklyn",
+   "$19.95"
+  ],
+  "clues": "Wide avenue with dense park woodland on one side and a walled garden on the other, apartment buildings to the north: Flatbush Ave between Prospect Park and Brooklyn Botanic Garden.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.75,
+   "Queens": 0.05,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Prospect Park (Flatbush Ave)",
+  "lat": 40.67,
+  "lon": -73.969,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3122",
+  "text": [],
+  "clues": "Raised-ranch and split-level two-family houses with driveways and lawns; typical south shore Staten Island.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.005,
+   "Brooklyn": 0.12,
+   "Queens": 0.2,
+   "Bronx": 0.035,
+   "Staten Island": 0.64
+  },
+  "neighborhood": "Great Kills / Eltingville",
+  "lat": 40.555,
+  "lon": -74.155,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3123",
+  "text": [],
+  "clues": "Old brick walk-ups mixed with 1980s infill rowhouses with gated front yards and an elevated structure at the end of the street; north/central Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.7,
+   "Queens": 0.15,
+   "Bronx": 0.09,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.706,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3124",
+  "text": [],
+  "clues": "Semi-detached two-family houses with stoops and garages on a long straight street; southern Brooklyn or western Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.005,
+   "Brooklyn": 0.52,
+   "Queens": 0.4,
+   "Bronx": 0.05,
+   "Staten Island": 0.025
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.597,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

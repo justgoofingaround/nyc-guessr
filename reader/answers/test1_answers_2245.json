@@ -1,0 +1,389 @@
+[
+ {
+  "id": "t_2245",
+  "text": [
+   "130 Pl"
+  ],
+  "clues": "Street sign '130 Pl' (Queens numbered place), next to a ballfield and a BP-style gas station; low-rise frame houses typical of northern Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.92,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "College Point",
+  "lat": 40.783,
+  "lon": -73.842,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2246",
+  "text": [],
+  "clues": "Wide two-way avenue with a planted median, 4-5 storey brick tenements with shops; Manhattan look, no legible signs.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.65,
+   "Brooklyn": 0.15,
+   "Queens": 0.05,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper Manhattan",
+  "lat": 40.82,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2247",
+  "text": [],
+  "clues": "Detached and semi-detached brick colonial houses with lawns, avenue with bike lanes; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2248",
+  "text": [
+   "freshdirect",
+   "The freshest groceries delivered to your home and office.",
+   "UTF TRUCKING INC."
+  ],
+  "clues": "Industrial street lined with refrigerated box trucks incl. FreshDirect, elevated highway at the south end; food-distribution district look (Bronx).",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.2,
+   "Queens": 0.25,
+   "Bronx": 0.5,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Hunts Point / Port Morris",
+  "lat": 40.808,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2249",
+  "text": [],
+  "clues": "Unpaved gravel roads, overgrown lots, utility poles; semi-rural edge typical of Staten Island or southeast Queens.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.35,
+   "Bronx": 0.07,
+   "Staten Island": 0.5
+  },
+  "neighborhood": "Travis / Bloomfield",
+  "lat": 40.59,
+  "lon": -74.18,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2250",
+  "text": [
+   "ONE WAY",
+   "STOP"
+  ],
+  "clues": "Mixed new mid-rise and older arched industrial/loft building, brick school, dense brownstone-era streets; north Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.6,
+   "Queens": 0.2,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.713,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2251",
+  "text": [
+   "WHOSOEVER WILL BAPTIST CHURCH",
+   "U-HAUL"
+  ],
+  "clues": "Six-storey tan brick walk-ups with fire escapes mixed with frame and brick rowhouses behind white fences; Bronx look; church name not location-specific.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.25,
+   "Queens": 0.05,
+   "Bronx": 0.65,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Tremont",
+  "lat": 40.842,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2252",
+  "text": [],
+  "clues": "Vinyl-sided attached two-family houses and newer stucco condos with balconies on a wide residential avenue; Queens/Brooklyn outer look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.5,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.68,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2253",
+  "text": [],
+  "clues": "Attached brick houses with stoops opposite a red-brick public housing campus with plane trees; Brooklyn or Bronx style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.5,
+   "Queens": 0.1,
+   "Bronx": 0.33,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.65,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2254",
+  "text": [
+   "...shing Av",
+   "Fl..."
+  ],
+  "clues": "Partially read street sign '...shing Av' (likely Flushing Av) by auto-body/tow shops and vinyl rowhouses; Maspeth/Ridgewood industrial edge look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.6,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.712,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2255",
+  "text": [
+   "studio pilates"
+  ],
+  "clues": "Brownstone rows beside a new red-brick tower with a Citi Bike dock and bike lane, high-rises to the north; Downtown Brooklyn edge (Boerum Hill / Fort Greene).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.8,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Boerum Hill",
+  "lat": 40.687,
+  "lon": -73.984,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2256",
+  "text": [],
+  "clues": "Hilly street with retaining wall, old frame houses, six-storey walk-ups and tall red-brick towers; western Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.05,
+   "Queens": 0.03,
+   "Bronx": 0.75,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "University Heights",
+  "lat": 40.86,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2257",
+  "text": [],
+  "clues": "Attached brick houses with ground-floor garages and white fences, a six-storey co-op; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.595,
+  "lon": -73.97,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2258",
+  "text": [
+   "463 WEST STREET"
+  ],
+  "clues": "Sign '463 WEST STREET' on scaffolding (Westbeth, West Village) next to mid-rise brick apartment houses.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "West Village",
+  "lat": 40.737,
+  "lon": -74.0085,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2259",
+  "text": [],
+  "clues": "Tudor-style brick houses mixed with six-storey pre-war apartment buildings, bike lane; Flatbush / Kensington look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.3,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Flatbush",
+  "lat": 40.64,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2260",
+  "text": [],
+  "clues": "Large detached frame two/three-family houses with lawns and fences, NYC yellow taxi, bus-stop sign; Richmond Hill / Flatbush-type outer neighbourhood.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.5,
+   "Bronx": 0.08,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Richmond Hill",
+  "lat": 40.695,
+  "lon": -73.83,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2261",
+  "text": [
+   "OCS"
+  ],
+  "clues": "Low industrial buildings covered in graffiti, razor wire, rail overpass at the street's end; East Williamsburg / Bushwick industrial look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.714,
+  "lon": -73.928,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2262",
+  "text": [
+   "Riverside",
+   "Spectrum",
+   "TV INTERNET VOICE"
+  ],
+  "clues": "Street sign 'Riverside' on a tree-lined service road with a fenced park strip and pre-war apartment buildings: Riverside Drive, Upper West Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.8,
+  "lon": -73.97,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2263",
+  "text": [
+   "SCHOOL"
+  ],
+  "clues": "Large one-storey warehouses with apartment buildings on a hill to the east; Bronx industrial flats look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.2,
+   "Queens": 0.25,
+   "Bronx": 0.5,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Port Morris",
+  "lat": 40.805,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2264",
+  "text": [],
+  "clues": "Two-storey brick two-family houses with arched windows and awnings, plane trees, overhead wires; Astoria / Bensonhurst style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

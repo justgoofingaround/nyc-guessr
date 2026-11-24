@@ -1,0 +1,384 @@
+[
+ {
+  "id": "t_2185",
+  "text": [],
+  "clues": "Red-brick high-rise co-op towers with balconies set in landscaped gardens and a playground; looks like Penn South / Stuyvesant-type Manhattan superblock housing.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.55,
+   "Brooklyn": 0.15,
+   "Queens": 0.1,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Chelsea (Penn South)",
+  "lat": 40.7475,
+  "lon": -73.9985,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2186",
+  "text": [],
+  "clues": "Tree-lined street of ornate pre-war 5-6 storey tan-brick walk-ups with iron fences and a corner deli; typical of the west Bronx or upper Manhattan.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.1,
+   "Queens": 0.05,
+   "Bronx": 0.55,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse / Highbridge",
+  "lat": 40.835,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2187",
+  "text": [
+   "Bruckner Blvd",
+   "105",
+   "105A"
+  ],
+  "clues": "Street sign 'Bruckner Blvd' and building number 105 on the corner, wide boulevard with expressway and Manhattan towers visible to the south-west: low-numbered Bruckner Blvd in Mott Haven/Port Morris.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.0,
+   "Queens": 0.0,
+   "Bronx": 0.97,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Mott Haven / Port Morris",
+  "lat": 40.8043,
+  "lon": -73.9255,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2188",
+  "text": [
+   "Satya Narayan Mandir"
+  ],
+  "clues": "Hindu temple 'Satya Narayan Mandir' amid 6-storey brick apartment houses and attached brick row houses with garages, typical of Elmhurst/Jackson Heights, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.85,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Elmhurst",
+  "lat": 40.7445,
+  "lon": -73.8875,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2189",
+  "text": [],
+  "clues": "Low-rise brick garden-apartment complex on wide lawns with mature trees along a broad street; typical of eastern Queens (Oakland Gardens/Bayside/Glen Oaks).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.75,
+   "Bronx": 0.12,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Oakland Gardens",
+  "lat": 40.745,
+  "lon": -73.755,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2190",
+  "text": [],
+  "clues": "Brick semi-detached and attached houses with small lawns on a residential street; generic outer-borough housing.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.35,
+   "Bronx": 0.2,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Canarsie",
+  "lat": 40.638,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2191",
+  "text": [],
+  "clues": "Multi-lane parkway with open water just to the north and a low office building with a large parking lot to the south; looks like the Cross Island Parkway along Little Bay near Bay Terrace.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Bay Terrace",
+  "lat": 40.783,
+  "lon": -73.778,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2192",
+  "text": [],
+  "clues": "Narrow street of vinyl-sided frame row houses mixed with new infill apartment buildings and Puerto Rican flags; typical of Williamsburg/Bushwick/Greenpoint.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.8,
+   "Queens": 0.15,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.712,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2193",
+  "text": [],
+  "clues": "Detached and semi-detached frame houses with stoops and overhead wires, yellow taxi SUV; typical of south Queens (Ozone Park/Richmond Hill).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.68,
+  "lon": -73.835,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2194",
+  "text": [
+   "MAX DEAL"
+  ],
+  "clues": "Wide boulevard with red bus lanes, landscaped malls and service roads lined by 6-storey pre-war brick apartment buildings; looks like a Bronx boulevard such as the Grand Concourse.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.1,
+   "Queens": 0.2,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.84,
+  "lon": -73.913,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2195",
+  "text": [
+   "SINAI VAN SERVICE",
+   "(718) 868-0099"
+  ],
+  "clues": "Mix of newer brick multi-family infill and older walk-ups with fire escapes; the van's text is a vehicle, not a location. Looks like the Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.3,
+   "Queens": 0.12,
+   "Bronx": 0.55,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Belmont / East Tremont",
+  "lat": 40.845,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2196",
+  "text": [],
+  "clues": "Long tall red-brick wall around a wooded institutional compound facing 3-storey tan-brick walk-ups with fire escapes; typical of south-west Brooklyn (Kensington/Sunset Park/Borough Park).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.65,
+   "Queens": 0.15,
+   "Bronx": 0.18,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kensington",
+  "lat": 40.64,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2197",
+  "text": [],
+  "clues": "Hilly suburban street of detached brick and frame single-family houses with lawns; northeast Queens or Staten Island look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.3
+  },
+  "neighborhood": "Bayside",
+  "lat": 40.76,
+  "lon": -73.765,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2198",
+  "text": [],
+  "clues": "Two-storey brick garden co-ops on lawns facing a wooded parkland slope; typical of Oakland Gardens/Glen Oaks beside Alley Pond Park.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.8,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Oakland Gardens",
+  "lat": 40.745,
+  "lon": -73.748,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2199",
+  "text": [
+   "ROYAL"
+  ],
+  "clues": "Industrial/municipal facility lot beside an elevated highway with green guide-sign gantry; nothing decisive.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.25,
+   "Queens": 0.35,
+   "Bronx": 0.2,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "unknown",
+  "lat": 40.72,
+  "lon": -73.87,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2200",
+  "text": [
+   "22",
+   "ONE WAY",
+   "WRONG WAY",
+   "XTRA"
+  ],
+  "clues": "Wide north-south expressway with heavy trucks, a frontage road lined by detached houses and low brick garden apartments, cross-street sign starting '22': fits the Clearview Expressway near 22nd/23rd Ave in Bay Terrace/Whitestone.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.75,
+   "Bronx": 0.1,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Bay Terrace / Whitestone",
+  "lat": 40.779,
+  "lon": -73.792,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2201",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Plane-tree promenade leading north to a colonnaded mausoleum (Grant's Tomb) with a Gothic church with rose windows to the east (Riverside Church): Riverside Drive around W 120th-122nd St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.0,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morningside Heights",
+  "lat": 40.8115,
+  "lon": -73.9625,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2202",
+  "text": [],
+  "clues": "Detached brick and frame single-family houses with lawns and low brick garden apartments, wide quiet streets; north-east Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.75,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Whitestone / Flushing",
+  "lat": 40.77,
+  "lon": -73.81,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2203",
+  "text": [],
+  "clues": "Rows of tan-brick two-family houses with bay fronts and cornices (Mathews-flat style) next to vinyl frame houses, Mexican flag; typical of Ridgewood/Glendale or adjacent Bushwick.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Ridgewood",
+  "lat": 40.705,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2204",
+  "text": [
+   "DELI GROCERY"
+  ],
+  "clues": "6-7 storey pre-war apartment buildings with fire escapes, graffiti, and an elevated subway line crossing the street to the west; typical of the west/south Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.1,
+   "Queens": 0.05,
+   "Bronx": 0.75,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Jerome Ave corridor",
+  "lat": 40.845,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

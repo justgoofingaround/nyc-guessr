@@ -1,0 +1,395 @@
+[
+ {
+  "id": "t_3645",
+  "text": [],
+  "clues": "Brick semi-detached and attached houses with brick fences, wide residential street; southern Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.03,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.605,
+  "lon": -73.995,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3646",
+  "text": [],
+  "clues": "Prewar apartment buildings and brownstones on a tree-lined east-west side street with a park at its east end; Upper West Side look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.08,
+   "Queens": 0.0,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.783,
+  "lon": -73.974,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3647",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Detached gabled frame houses with brick fences and a six-storey apartment block nearby; outer Queens / Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.55,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Richmond Hill",
+  "lat": 40.695,
+  "lon": -73.83,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3648",
+  "text": [],
+  "clues": "Prewar six-storey apartments, stacked parking lot, large brick school and construction; Bronx or Brooklyn look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.35,
+   "Queens": 0.1,
+   "Bronx": 0.45,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Fordham",
+  "lat": 40.86,
+  "lon": -73.895,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3649",
+  "text": [],
+  "clues": "Hilly street of old rowhouses mixed with new brick infill houses with gated fronts; Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.2,
+   "Queens": 0.05,
+   "Bronx": 0.7,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Tremont",
+  "lat": 40.848,
+  "lon": -73.895,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3650",
+  "text": [
+   "GAETA"
+  ],
+  "clues": "Three-storey attached townhouses with garages, wide suburban street, Gaeta dumpster; typical Staten Island.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.04,
+   "Queens": 0.04,
+   "Bronx": 0.02,
+   "Staten Island": 0.9
+  },
+  "neighborhood": "Bulls Head",
+  "lat": 40.605,
+  "lon": -74.16,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3651",
+  "text": [],
+  "clues": "Detached and semi-detached frame and brick houses on a narrow residential street; outer Queens or southern Brooklyn.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.4,
+   "Queens": 0.5,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.68,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3652",
+  "text": [
+   "CARNEGIE DINER & CAFE",
+   "WORLDWIDE PLAZA",
+   "The Food Emporium",
+   "M20 M104",
+   "CRAFT BEER"
+  ],
+  "clues": "Worldwide Plaza and Carnegie Diner on Eighth Avenue with Hearst Tower to the north.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.99,
+   "Brooklyn": 0.0025,
+   "Queens": 0.0025,
+   "Bronx": 0.0025,
+   "Staten Island": 0.0025
+  },
+  "neighborhood": "Hell's Kitchen / Midtown West",
+  "lat": 40.7625,
+  "lon": -73.9867,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3653",
+  "text": [
+   "sanitation",
+   "VOTE"
+  ],
+  "clues": "DSNY sanitation garage on a wide industrial road with flat low-rise surroundings; probably Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.3,
+   "Queens": 0.45,
+   "Bronx": 0.12,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "College Point",
+  "lat": 40.7745,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3654",
+  "text": [],
+  "clues": "Detached Dutch-colonial frame houses and brick colonials with lawns and London plane trees; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.18
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.718,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3655",
+  "text": [
+   "Sanitation"
+  ],
+  "clues": "Divided waterfront highway with Hudson River park to the west, large glass garage building and pyramid-shaped VIA 57 West-like tower to the east; West Side Highway in Midtown.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.93,
+   "Brooklyn": 0.03,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Hell's Kitchen / Clinton waterfront",
+  "lat": 40.77,
+  "lon": -73.9935,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3656",
+  "text": [
+   "SISCO TOOLS & EQUIPMENT RENTAL SALE REPAIR",
+   "EMPIRE STATE",
+   "718 435-2100",
+   "SPACE AVAILABLE",
+   "PROSPECT",
+   "NO PARKING"
+  ],
+  "clues": "Wide north-south avenue with 718-435 phone number (Borough Park/Kensington exchange) and a 'Prospect' storefront; Coney Island Avenue look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.85,
+   "Queens": 0.1,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Kensington / Windsor Terrace",
+  "lat": 40.646,
+  "lon": -73.97,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3657",
+  "text": [],
+  "clues": "Stone arch railway viaduct with overhead catenary (Hell Gate Bridge approach) crossing a street of attached brick rowhouses; Astoria.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.9,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.905,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3658",
+  "text": [],
+  "clues": "Detached Victorian frame houses and new large house under construction on a tree-lined street; Midwood / Flatbush look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.03,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.623,
+  "lon": -73.962,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3659",
+  "text": [
+   "McDonald's",
+   "Ryder"
+  ],
+  "clues": "Avenue with a large park to the west, pedestrian plaza and prewar apartments with McDonald's to the south; looks like Ocean Ave at Parkside Ave by Prospect Park.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.6,
+   "Queens": 0.05,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Prospect Lefferts Gardens",
+  "lat": 40.655,
+  "lon": -73.9618,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3660",
+  "text": [
+   "at&t"
+  ],
+  "clues": "Windowless AT&T switching building on a Hell's Kitchen corner with Midtown towers visible down the cross street to the east; near Tenth Avenue in the 50s.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.93,
+   "Brooklyn": 0.04,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Hell's Kitchen",
+  "lat": 40.7673,
+  "lon": -73.9893,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3661",
+  "text": [],
+  "clues": "Brick rowhouses with iron fences and old wood-frame houses on tree-lined streets; brownstone Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.85,
+   "Queens": 0.05,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Boerum Hill",
+  "lat": 40.685,
+  "lon": -73.985,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3662",
+  "text": [
+   "THE BANK OF NEW YORK",
+   "ONE WALL",
+   "Sher-Del Transfer",
+   "love one cup at a time!",
+   "ESPRESSO"
+  ],
+  "clues": "Bank of New York engraved on the building with the colonnaded former Merchants' Exchange (55 Wall St) across the street; Wall Street in the Financial District.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.99,
+   "Brooklyn": 0.0025,
+   "Queens": 0.0025,
+   "Bronx": 0.0025,
+   "Staten Island": 0.0025
+  },
+  "neighborhood": "Financial District",
+  "lat": 40.7063,
+  "lon": -74.0094,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3663",
+  "text": [],
+  "clues": "Six-storey Tudor-style brick apartment buildings next to detached frame houses on a hilly street; northern Bronx or Queens look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.1,
+   "Queens": 0.35,
+   "Bronx": 0.5,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsbridge",
+  "lat": 40.878,
+  "lon": -73.865,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3664",
+  "text": [],
+  "clues": "Road overpass above a large parking lot and a building with solar panels, trees around, scooter rack; nothing decisive.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.2,
+   "Queens": 0.4,
+   "Bronx": 0.3,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Jamaica",
+  "lat": 40.705,
+  "lon": -73.8,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

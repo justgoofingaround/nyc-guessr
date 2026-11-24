@@ -1,0 +1,396 @@
+[
+ {
+  "id": "t_3685",
+  "text": [],
+  "clues": "Narrow tree-lined street of detached frame and brick single-family houses with driveways, tall hedge behind brick-and-vinyl fence; suburban eastern-Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.55,
+   "Bronx": 0.13,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Bayside",
+  "lat": 40.765,
+  "lon": -73.775,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3686",
+  "text": [],
+  "clues": "Wide low-density streets of small detached Cape Cod and frame houses with lawns and chain-link fences, cobra streetlights; typical southeastern Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.07,
+   "Queens": 0.7,
+   "Bronx": 0.08,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Queens Village",
+  "lat": 40.715,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3687",
+  "text": [
+   "DieHard",
+   "CRAFTSMAN",
+   "Kenmore",
+   "BIG SAVINGS & SELECTION ON MAJOR APPLIANCES",
+   "sears APPLIANCES"
+  ],
+  "clues": "Large Sears store with a huge surface parking lot and tall brick apartment towers beyond; a Sears with a big lot near high-rise co-ops suggests a shopping-centre site in the outer boroughs, but the specific site is uncertain.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.35,
+   "Queens": 0.15,
+   "Bronx": 0.4,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Bay Plaza / Co-op City",
+  "lat": 40.868,
+  "lon": -73.827,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3688",
+  "text": [],
+  "clues": "Mix of older frame houses and new tan-brick two-family houses with ornate white fences and gates, wide street with mature trees; Flushing-area Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.7,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.75,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3689",
+  "text": [],
+  "clues": "Federal and Greek Revival brick rowhouses, Citi Bike dock, green-painted bike lane, ornate lampposts; classic Greenwich Village streetscape.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.08,
+   "Queens": 0.0,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Greenwich Village",
+  "lat": 40.735,
+  "lon": -73.999,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3690",
+  "text": [],
+  "clues": "Detached frame houses behind tan block walls and solid fences, overhead wires, wide quiet residential streets; northeastern Queens / Throgs Neck look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.6,
+   "Bronx": 0.2,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Whitestone",
+  "lat": 40.785,
+  "lon": -73.81,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3691",
+  "text": [
+   "MEDICAL CENTER",
+   "STOP"
+  ],
+  "clues": "Dense mix of frame two-families with dormers and small brick medical building, commercial strip to the north; could be north Bronx or Brooklyn/Queens.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.3,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsbridge",
+  "lat": 40.878,
+  "lon": -73.862,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3692",
+  "text": [
+   "Key Food"
+  ],
+  "clues": "Low-rise brick garden-apartment co-op complex with lawns facing a wide avenue with bike lane and a Key Food supermarket; typical northeast Queens garden apartments.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.72,
+   "Bronx": 0.15,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Oakland Gardens / Bayside",
+  "lat": 40.745,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3693",
+  "text": [
+   "667",
+   "664"
+  ],
+  "clues": "Six-storey pre-war elevator apartment buildings with fire escapes and green awnings numbered 667 and 664 on an east-west side street; Washington Heights or west Bronx look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.55,
+   "Brooklyn": 0.05,
+   "Queens": 0.0,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.848,
+  "lon": -73.9385,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3694",
+  "text": [],
+  "clues": "Wide divided boulevard with concrete median, brick ranch houses on lawns, overhead wires; suburban eastern Queens edge.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Glen Oaks / Bellerose",
+  "lat": 40.74,
+  "lon": -73.725,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3695",
+  "text": [
+   "1199 SEIU Funds",
+   "PLATINUM"
+  ],
+  "clues": "Large tan hospital building with horizontal window bands, new glass medical building, pre-war brick apartment houses; resembles the Elmhurst Hospital area.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.1,
+   "Queens": 0.6,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Elmhurst",
+  "lat": 40.745,
+  "lon": -73.886,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3696",
+  "text": [
+   "Brooklyn Mu...",
+   "E",
+   "D"
+  ],
+  "clues": "Parking lot behind the Brooklyn Museum with its Statue of Liberty replica and the museum's rear wings; Brooklyn Botanic Garden trees to the south.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.95,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Prospect Heights",
+  "lat": 40.6703,
+  "lon": -73.9632,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3697",
+  "text": [
+   "NOW OPEN",
+   "ANN SACKS"
+  ],
+  "clues": "Riveted steel pedestrian bridge over rail tracks and an elevated highway, industrial loft buildings, Long Island City high-rises and Midtown skyline to the west.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.05,
+   "Queens": 0.9,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Long Island City",
+  "lat": 40.742,
+  "lon": -73.944,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3698",
+  "text": [],
+  "clues": "Attached and semi-detached two-family frame and brick houses on a tree-lined street, small brick apartment building at the end; Brooklyn/Queens row-house look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Dyker Heights",
+  "lat": 40.62,
+  "lon": -74.01,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3699",
+  "text": [
+   "ZAPATOS - ROPA",
+   "Lepointvalue.com"
+  ],
+  "clues": "Large elevated subway station structure to the south and east, Spanish-language discount store, old tenements next to new apartment buildings; looks like the Myrtle-Broadway area of Bushwick.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.65,
+   "Queens": 0.08,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.6985,
+  "lon": -73.936,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3700",
+  "text": [],
+  "clues": "Hilly wooded street with large detached brick and frame houses, fenced campus-like grounds and wooded slope; Staten Island look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.03,
+   "Queens": 0.1,
+   "Bronx": 0.07,
+   "Staten Island": 0.8
+  },
+  "neighborhood": "Willowbrook",
+  "lat": 40.605,
+  "lon": -74.14,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3701",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Detached frame Dutch-colonial and cape houses with chain-link fences and lawns, wooden utility poles; low-density southeastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.65,
+   "Bronx": 0.07,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Springfield Gardens",
+  "lat": 40.67,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3702",
+  "text": [
+   "M4",
+   "3287"
+  ],
+  "clues": "Elevated 1-train viaduct over Broadway with an M4 bus stop, building number 3287 (Broadway in the 130s), Columbia's Manhattanville glass buildings to the south.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.0,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Manhattanville",
+  "lat": 40.8185,
+  "lon": -73.9555,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3703",
+  "text": [],
+  "clues": "Pre-war six-storey brick and limestone apartment buildings on a narrow side street, newer glass mid-rise at the avenue to the east; upper Manhattan look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.75,
+   "Brooklyn": 0.08,
+   "Queens": 0.02,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Hamilton Heights",
+  "lat": 40.822,
+  "lon": -73.947,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3704",
+  "text": [
+   "SCHOOL"
+  ],
+  "clues": "Rows of five-storey red-brick tenements with fire escapes on a side street, newer infill apartment buildings and housing-project tower beyond; East/Central Harlem look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.8,
+   "Brooklyn": 0.08,
+   "Queens": 0.0,
+   "Bronx": 0.12,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.798,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "medium"
+ }
+]

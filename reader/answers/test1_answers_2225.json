@@ -1,0 +1,413 @@
+[
+ {
+  "id": "t_2225",
+  "text": [],
+  "clues": "Six-storey brick co-op, frame two-family houses and a small storefront; Queens-style density.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.2,
+   "Queens": 0.55,
+   "Bronx": 0.17,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Elmhurst",
+  "lat": 40.738,
+  "lon": -73.878,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2226",
+  "text": [],
+  "clues": "Tan-brick three-storey walk-ups with fire escapes and Tudor-style attached houses; Bensonhurst/Gravesend look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.6,
+   "Queens": 0.28,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.605,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2227",
+  "text": [],
+  "clues": "High-rise brick housing with balconies beside a fenced park/playground, wide tree-lined street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.4,
+   "Brooklyn": 0.25,
+   "Queens": 0.07,
+   "Bronx": 0.26,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.716,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2228",
+  "text": [],
+  "clues": "North-south elevated train over a street with a fenced median parking area and a large parking garage on the west side.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.12,
+   "Brooklyn": 0.18,
+   "Queens": 0.2,
+   "Bronx": 0.48,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bedford Park",
+  "lat": 40.873,
+  "lon": -73.889,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2229",
+  "text": [
+   "ONE WAY",
+   "NO PARKING"
+  ],
+  "clues": "Wooded hilly suburb with large detached brick colonials and two-car garages; Staten Island north-shore hills look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.15,
+   "Bronx": 0.08,
+   "Staten Island": 0.75
+  },
+  "neighborhood": "Todt Hill",
+  "lat": 40.598,
+  "lon": -74.11,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2230",
+  "text": [],
+  "clues": "Ornate brick tenements and new infill apartment block; Bushwick-type street.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.55,
+   "Queens": 0.1,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.699,
+  "lon": -73.922,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2231",
+  "text": [
+   "PHARAOHS",
+   "850 EAST 136TH ST",
+   "BRONX, NY 10454"
+  ],
+  "clues": "North-south avenue with a wooded park along its west side and Harlem-style tenements to the east, like Morningside Avenue; the truck address is a parked vehicle, not the location.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.7,
+   "Brooklyn": 0.08,
+   "Queens": 0.02,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morningside Heights / Harlem",
+  "lat": 40.807,
+  "lon": -73.9565,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2232",
+  "text": [
+   "W 77 St",
+   "Chirping Chicken",
+   "ONE WAY"
+  ],
+  "clues": "Street sign W 77 St with Chirping Chicken on the corner and a schoolyard playground on 77th: Amsterdam Avenue at W 77th St, Upper West Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.7822,
+  "lon": -73.98,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2233",
+  "text": [],
+  "clues": "Multi-lane parkway passing under an overpass with wooded verges and overhead sign gantries; no readable text.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.15,
+   "Queens": 0.4,
+   "Bronx": 0.3,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Grand Central Parkway area",
+  "lat": 40.73,
+  "lon": -73.8,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2234",
+  "text": [
+   "E 116 St",
+   "ONE WAY",
+   "FDR Drive",
+   "Battery Pl",
+   "PHILLIP BUS SERVICE, INC.",
+   "SCHOOL BUS"
+  ],
+  "clues": "E 116 St sign and FDR Drive on-ramp sign beside the East River Plaza parking garage: East Harlem by the FDR.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.0,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.795,
+  "lon": -73.931,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2235",
+  "text": [],
+  "clues": "Detached frame houses with gated front yards on narrow lots; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.17,
+   "Queens": 0.7,
+   "Bronx": 0.08,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "South Ozone Park",
+  "lat": 40.675,
+  "lon": -73.815,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2236",
+  "text": [
+   "LIMITED",
+   "BICYCLES MAY USE FULL LANE"
+  ],
+  "clues": "North-south avenue with a Limited bus, exposed bedrock and park woods along the east side and prewar apartment blocks: Amsterdam Avenue beside Highbridge Park, Washington Heights.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.7,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.26,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Washington Heights",
+  "lat": 40.851,
+  "lon": -73.9285,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2237",
+  "text": [
+   "662",
+   "EXIT",
+   "ENTER",
+   "PARKING"
+  ],
+  "clues": "Building number 662 on a street with new Pacific Park towers, an open rail yard to the north and the rust-coloured Barclays Center at the west end: Pacific Street by the Vanderbilt Yard, Prospect Heights.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.9,
+   "Queens": 0.07,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Prospect Heights",
+  "lat": 40.6815,
+  "lon": -73.9735,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2238",
+  "text": [
+   "La Chapindera"
+  ],
+  "clues": "Industrial street with parked trailers, an RV and a large warehouse, high-rise housing towers to the northeast; no place text.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.35,
+   "Queens": 0.25,
+   "Bronx": 0.33,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Spring Creek / East New York",
+  "lat": 40.655,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2239",
+  "text": [
+   "AutoZone",
+   "DOLLAR TREE",
+   "McDonald's",
+   "FedEx"
+  ],
+  "clues": "On an elevated expressway viaduct with walled sides above a retail strip (AutoZone, Dollar Tree, McDonald's) and brick industrial lofts; chain names do not pin the place.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.45,
+   "Queens": 0.27,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Gowanus / Red Hook",
+  "lat": 40.675,
+  "lon": -73.998,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2240",
+  "text": [
+   "95 NORTH",
+   "CROSS BRONX EXPWY",
+   "ONE WAY",
+   "BIG APPLE, BIG FIRM",
+   "MORGAN & MORGAN"
+  ],
+  "clues": "I-95 Cross Bronx Expwy sign next to the elevated 6 line, an art-deco civic building and a traffic circle with a small park: Hugh Grant Circle / Westchester Ave, Parkchester.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.97,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Parkchester",
+  "lat": 40.8335,
+  "lon": -73.8605,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2241",
+  "text": [
+   "L & A PLUMBING",
+   "ONE",
+   "海洋水喉五金材料公司",
+   "718-232-2989",
+   "718-232-0989",
+   "NO PARKING"
+  ],
+  "clues": "Under a steel elevated line with Chinese plumbing-supply stores showing 718-232 (Bensonhurst exchange) numbers: New Utrecht Avenue D-line area, Bensonhurst/Borough Park.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.85,
+   "Queens": 0.1,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bensonhurst (New Utrecht Ave)",
+  "lat": 40.6245,
+  "lon": -73.996,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2242",
+  "text": [
+   "56-4",
+   "56-48"
+  ],
+  "clues": "Rear service alley behind two-storey brick rowhouses with garages; hyphenated house numbers 56-xx are Queens-style addresses (Maspeth/Middle Village type).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.8,
+   "Bronx": 0.08,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.905,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2243",
+  "text": [
+   "25"
+  ],
+  "clues": "Wide boulevard with red bus lanes, a median with bollards and detached/attached houses; looks like Woodhaven Blvd in Ozone Park/Woodhaven.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Ozone Park (Woodhaven Blvd)",
+  "lat": 40.683,
+  "lon": -73.853,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2244",
+  "text": [],
+  "clues": "Brick Tudor-gabled attached rowhouses with porches and six-storey prewar co-ops; central Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Elmhurst / Rego Park",
+  "lat": 40.73,
+  "lon": -73.87,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

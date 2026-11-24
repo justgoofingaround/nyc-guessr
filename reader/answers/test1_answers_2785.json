@@ -1,0 +1,397 @@
+[
+ {
+  "id": "t_2785",
+  "text": [],
+  "clues": "Street with bike lane between a graffiti wall around a power substation and a park with running track, tall red-brick apartment blocks, steel truss bridge to the south; looks like the Bronx along the Harlem River / Major Deegan corridor.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.1,
+   "Queens": 0.1,
+   "Bronx": 0.55,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Highbridge / Concourse (Exterior St area)",
+  "lat": 40.824,
+  "lon": -73.932,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2786",
+  "text": [],
+  "clues": "Hilly street of detached frame and brick houses with stone retaining walls and overhead wires, typical of the northeast Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.3,
+   "Bronx": 0.5,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Wakefield / Edenwald",
+  "lat": 40.889,
+  "lon": -73.848,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2787",
+  "text": [
+   "ONE WAY",
+   "SPEED LIMIT 25"
+  ],
+  "clues": "Green steel elevated structure ramping down to grade beside attached brick houses; resembles an outer-borough elevated line in the north Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.2,
+   "Queens": 0.28,
+   "Bronx": 0.45,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Wakefield / Williamsbridge",
+  "lat": 40.895,
+  "lon": -73.861,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2788",
+  "text": [],
+  "clues": "Low-density street with detached houses and attached brick rows with garages, double yellow line; generic eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.17,
+   "Queens": 0.5,
+   "Bronx": 0.2,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Bayside / Whitestone",
+  "lat": 40.77,
+  "lon": -73.8,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2789",
+  "text": [],
+  "clues": "Large parking lot on an institutional campus with low brick buildings, a church steeple and a brick tower amid brush; suggests Staten Island.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.08,
+   "Queens": 0.15,
+   "Bronx": 0.15,
+   "Staten Island": 0.6
+  },
+  "neighborhood": "Pleasant Plains (Mount Loretto)",
+  "lat": 40.51,
+  "lon": -74.22,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2790",
+  "text": [],
+  "clues": "Covered scaffolding walkway along a red-brick public housing building with fenced courtyard; NYCHA style, no specific clue.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.3,
+   "Queens": 0.1,
+   "Bronx": 0.22,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.715,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2791",
+  "text": [
+   "C.S.I. COACH",
+   "NO DUMPING"
+  ],
+  "clues": "Big windowless warehouse beside woods with a coach bus labelled C.S.I. COACH, suggesting a Staten Island bus company yard.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.1,
+   "Queens": 0.15,
+   "Bronx": 0.14,
+   "Staten Island": 0.6
+  },
+  "neighborhood": "Bloomfield / Travis",
+  "lat": 40.595,
+  "lon": -74.18,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2792",
+  "text": [
+   "525"
+  ],
+  "clues": "Pre-war and post-war high-rise apartment buildings with canopies, yellow cabs, two-way crosstown street: Upper East Side; awning number 525 suggests an East 70s/80s address near York Ave.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side (Lenox Hill / Yorkville)",
+  "lat": 40.769,
+  "lon": -73.953,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2793",
+  "text": [
+   "NO PARKING"
+  ],
+  "clues": "Mix of new condo buildings, red-brick rowhouses with awnings and graffiti garages, painted street seating; East Williamsburg / Bushwick look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.75,
+   "Queens": 0.17,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Williamsburg",
+  "lat": 40.712,
+  "lon": -73.94,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2794",
+  "text": [],
+  "clues": "Tree-lined street of three-storey brick infill housing with stoops and gardens, industrial buildings at the end; generic Brooklyn/Bronx look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.5,
+   "Queens": 0.15,
+   "Bronx": 0.27,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Williamsburg / Bedford-Stuyvesant",
+  "lat": 40.695,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2795",
+  "text": [
+   "BUMP"
+  ],
+  "clues": "Attached brick houses with garages next to six-storey brick co-ops and a new glass medical building; typical of Flushing / central Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.25,
+   "Queens": 0.62,
+   "Bronx": 0.1,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Flushing",
+  "lat": 40.752,
+  "lon": -73.823,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2796",
+  "text": [
+   "KALMON DOLGIN",
+   "AVAILABLE",
+   "1778"
+  ],
+  "clues": "One-storey brick warehouses with razor wire on a wide industrial street; Kalmon Dolgin leasing signs point to the Brooklyn/Queens industrial market.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.07,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East New York / Canarsie industrial area",
+  "lat": 40.66,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2797",
+  "text": [],
+  "clues": "Leafy street of detached colonial and split-level houses with lawns and garages; northeast Queens suburban look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.55,
+   "Bronx": 0.12,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Bayside Hills / Douglaston",
+  "lat": 40.755,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2798",
+  "text": [
+   "212-926-",
+   "Pizza Del Valle",
+   "total",
+   "CLEANERS",
+   "NYC ORGANIC",
+   "R ROOTALLA"
+  ],
+  "clues": "Wide avenue with planted median, pre-war walk-ups, a red-brick tower and a 212-926 phone number (Harlem exchange); upper Manhattan, likely Broadway in West Harlem.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.88,
+   "Brooklyn": 0.03,
+   "Queens": 0.02,
+   "Bronx": 0.07,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "West Harlem / Hamilton Heights",
+  "lat": 40.8185,
+  "lon": -73.953,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2799",
+  "text": [],
+  "clues": "Large new mansions behind stone walls on a wide hatched-median road with mature trees and 1950s capes; wealthy low-density area, Staten Island or eastern Queens.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.35,
+   "Bronx": 0.1,
+   "Staten Island": 0.45
+  },
+  "neighborhood": "Todt Hill / Emerson Hill",
+  "lat": 40.6,
+  "lon": -74.11,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2800",
+  "text": [
+   "SEAVIEW MANOR",
+   "STOP"
+  ],
+  "clues": "Adult home 'Seaview Manor' beside an MTA bus depot full of buses and a concrete elevated rail viaduct over flat open land; Rockaway peninsula, near the Far Rockaway bus depot and A line.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.87,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Far Rockaway / Edgemere",
+  "lat": 40.5935,
+  "lon": -73.777,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2801",
+  "text": [
+   "Numi Numi",
+   "347-...-8686",
+   "Raymond Sassoon Fine Sterling Silver",
+   "BURGERS Plus",
+   "718-333-5527 Free Delivery",
+   "Glatt Kosher",
+   "www.Burgers-Plus.com",
+   "1878 E 4th St"
+  ],
+  "clues": "Kosher burger shop with address 1878 E 4th St and 718 number, Sephardic-sounding shops among brick apartment houses: Gravesend / Midwood, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.96,
+   "Queens": 0.03,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Gravesend / Midwood (E 4th St)",
+  "lat": 40.601,
+  "lon": -73.9705,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2802",
+  "text": [],
+  "clues": "Steep street with rock outcrops and stone garage, Tudor-style pre-war apartment buildings and high-rise co-ops; Riverdale / Spuyten Duyvil look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.02,
+   "Queens": 0.05,
+   "Bronx": 0.65,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Spuyten Duyvil / Kingsbridge",
+  "lat": 40.882,
+  "lon": -73.912,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2803",
+  "text": [],
+  "clues": "Brick and brownstone rowhouses mixed with low commercial buildings and newer apartments; Bushwick / Bed-Stuy look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.8,
+   "Queens": 0.1,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bushwick / Bedford-Stuyvesant",
+  "lat": 40.69,
+  "lon": -73.925,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2804",
+  "text": [],
+  "clues": "On the Grand Central Parkway with the new LaGuardia Airport terminal directly north/east and East Elmhurst houses and a gas station to the south.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.0,
+   "Queens": 0.98,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Elmhurst (LaGuardia)",
+  "lat": 40.769,
+  "lon": -73.879,
+  "basis": "landmark",
+  "confidence": "high"
+ }
+]

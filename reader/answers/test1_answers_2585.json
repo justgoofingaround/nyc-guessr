@@ -1,0 +1,417 @@
+[
+ {
+  "id": "t_2585",
+  "text": [],
+  "clues": "Two-family frame houses with siding, white iron fences and red awnings, apartment towers in the distance to the west; generic outer-borough look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.25,
+   "Bronx": 0.4,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Pelham Gardens",
+  "lat": 40.86,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2586",
+  "text": [
+   "DELI GROCERY",
+   "ONLY"
+  ],
+  "clues": "Wide avenue with protected bike lane, brownstones and 4-5 storey walk-ups typical of central Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.6,
+   "Queens": 0.05,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Crown Heights",
+  "lat": 40.672,
+  "lon": -73.95,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2587",
+  "text": [
+   "E&I HARDWARE",
+   "PPG PAINTS",
+   "AMERICAN & INTERNATIONAL FOODS",
+   "HALAL MEAT",
+   "Brooklyn NY 11214",
+   "20 Ave",
+   "MINI MARKET"
+  ],
+  "clues": "Van lettering reads Brooklyn NY 11214 and a 20 Ave address; shopfront style matches Bath Beach/Bensonhurst on 20th Avenue.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.9,
+   "Queens": 0.07,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bath Beach",
+  "lat": 40.6015,
+  "lon": -73.993,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2588",
+  "text": [
+   "South Jamaica",
+   "ENGINE COMPANY",
+   "LADDER COMPANY",
+   "MediSys"
+  ],
+  "clues": "Red bus lane boulevard with a firehouse bearing South Jamaica lettering and a MediSys health centre; Merrick Blvd, Jamaica, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.9,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "South Jamaica",
+  "lat": 40.696,
+  "lon": -73.7805,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2589",
+  "text": [],
+  "clues": "Six-storey brick co-op apartment blocks and a new balconied building on a leafy side street; Queens apartment-district look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.2,
+   "Queens": 0.55,
+   "Bronx": 0.2,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Rego Park",
+  "lat": 40.727,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2590",
+  "text": [],
+  "clues": "Detached Tudor and brick single-family houses with lawns on a quiet tree-lined street; eastern Queens suburban look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.737,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2591",
+  "text": [
+   "MTA"
+  ],
+  "clues": "Huge castellated brick armory with arched drill-hall windows next to a crenellated brick building with an MTA entrance; looks like the Kingsbridge Armory area.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.2,
+   "Queens": 0.05,
+   "Bronx": 0.65,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kingsbridge Heights",
+  "lat": 40.868,
+  "lon": -73.8995,
+  "basis": "landmark",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2592",
+  "text": [
+   "ONLY",
+   "RIGHT LANE MUST TURN RIGHT"
+  ],
+  "clues": "Wide boulevard with bike lane past parkland, hospital-like campus with parking and distant apartment towers and smokestacks; no decisive sign.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.25,
+   "Queens": 0.25,
+   "Bronx": 0.4,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Morris Park",
+  "lat": 40.848,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2593",
+  "text": [
+   "Walgreens",
+   "Drive-Thru Pharmacy",
+   "DRIVE THRU"
+  ],
+  "clues": "Walgreens with drive-thru and big parking lot among mid- and high-rise apartment towers; generic.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.3,
+   "Queens": 0.25,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Parkchester",
+  "lat": 40.835,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2594",
+  "text": [
+   "Lakeville Ambulette Transportation LLC",
+   "CTG",
+   "10"
+  ],
+  "clues": "Low-density street with garages, white vinyl fences, a brick church with tile roof; suburban outer-borough look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.5,
+   "Bronx": 0.1,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Bayside",
+  "lat": 40.76,
+  "lon": -73.77,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2595",
+  "text": [
+   "SUTTON TERRACE"
+  ],
+  "clues": "Queensboro Bridge visible a few blocks to the south down an avenue lined with 1960s brick apartment towers: Upper East Side near York Ave and E 63rd St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.0,
+   "Queens": 0.05,
+   "Bronx": 0.0,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side (Lenox Hill)",
+  "lat": 40.7605,
+  "lon": -73.9585,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2596",
+  "text": [
+   "Presbyterian Church",
+   "ONE WAY"
+  ],
+  "clues": "Columned brick Presbyterian church, NYCHA-style towers and pre-war walk-ups on hilly streets; Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.05,
+   "Queens": 0.0,
+   "Bronx": 0.75,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Morrisania",
+  "lat": 40.83,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2597",
+  "text": [
+   "LAUNDROMAT",
+   "Tel: 718-545-8833",
+   "DRY CLEANING SERVICES",
+   "WASH & FOLD SERVICES",
+   "ATLAS AMBULETTE"
+  ],
+  "clues": "Laundromat phone 718-545 (Astoria exchange), six-storey co-op blocks and green bike lane; Astoria, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.07,
+   "Queens": 0.85,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.764,
+  "lon": -73.922,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2598",
+  "text": [
+   "La Placita Oaxaquena",
+   "City 99",
+   "ClothesOut",
+   "TOYS 99",
+   "Discount Store",
+   "AVAILABLE",
+   "Myrtle Ave"
+  ],
+  "clues": "Brick walk-ups with discount stores and graffiti; small door number appears to read Myrtle Ave, Bed-Stuy/Bushwick, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.85,
+   "Queens": 0.05,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bedford-Stuyvesant",
+  "lat": 40.6955,
+  "lon": -73.946,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2599",
+  "text": [
+   "CITI FIELD",
+   "City Wide",
+   "SIDEWALK CLOSED",
+   "C.W."
+  ],
+  "clues": "Citi Field stadium visible to the south across an auto-shop/industrial block: Willets Point Iron Triangle, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.0,
+   "Queens": 0.98,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Willets Point",
+  "lat": 40.7605,
+  "lon": -73.8435,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2600",
+  "text": [
+   "EXIT 5"
+  ],
+  "clues": "Attached two-storey brick two-family houses with patterned brickwork opposite a 1920s brick public school; south Brooklyn look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.7,
+   "Queens": 0.15,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.62,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2601",
+  "text": [],
+  "clues": "Attached brick and Tudor-style row houses with high stoops and garages under, a six-storey apartment block; Bensonhurst/Dyker style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.3,
+   "Bronx": 0.1,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.612,
+  "lon": -73.998,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2602",
+  "text": [],
+  "clues": "Large detached houses on a steep wooded hill with Belgian-block curbs and stone pillars; Todt Hill / Emerson Hill look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.2,
+   "Bronx": 0.2,
+   "Staten Island": 0.55
+  },
+  "neighborhood": "Todt Hill",
+  "lat": 40.6,
+  "lon": -74.105,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2603",
+  "text": [],
+  "clues": "Multi-lane parkway with concrete median, wooden guardrail and a paved greenway alongside through woodland; Cross Island Parkway-like.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.45,
+   "Bronx": 0.2,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Alley Pond",
+  "lat": 40.755,
+  "lon": -73.745,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2604",
+  "text": [],
+  "clues": "Service road between an ivy-covered retaining wall and a depressed highway to the south; Grand Central Parkway service road style in central Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.7,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Jamaica Estates",
+  "lat": 40.719,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

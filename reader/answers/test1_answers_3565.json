@@ -1,0 +1,403 @@
+[
+ {
+  "id": "t_3565",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Large new brick mansions on wide lawns with overhead wires; affluent low-density outer-borough look (Staten Island or north-east Queens).",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.4,
+   "Bronx": 0.05,
+   "Staten Island": 0.45
+  },
+  "neighborhood": "Todt Hill / Dongan Hills",
+  "lat": 40.596,
+  "lon": -74.1,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3566",
+  "text": [],
+  "clues": "Tree-lined two-lane street with pre-war apartment buildings and detached brick houses; Brooklyn/Queens residential look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.5,
+   "Queens": 0.33,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Flatbush / Midwood",
+  "lat": 40.635,
+  "lon": -73.955,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3567",
+  "text": [
+   "SPEED BUMP",
+   "15",
+   "BUMP"
+  ],
+  "clues": "Detached single-family homes, overhead wires, speed bumps; eastern Queens suburban look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Queens Village / Hollis",
+  "lat": 40.715,
+  "lon": -73.75,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3568",
+  "text": [
+   "817"
+  ],
+  "clues": "Limestone luxury co-op with awning numbered 817 on a quiet side street ending at Central Park trees to the west; matches 817 Fifth Avenue at East 63rd Street.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper East Side",
+  "lat": 40.766,
+  "lon": -73.9705,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3569",
+  "text": [],
+  "clues": "Industrial edge with wooded fenced lot, large warehouse/data-center buildings, parking lots and apartment towers in the distance; no decisive text.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.25,
+   "Queens": 0.3,
+   "Bronx": 0.35,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Hunts Point / Port Morris",
+  "lat": 40.81,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3570",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Newer large brick and stucco homes behind decorative brick fences; Mill Basin/Bergen Beach or north Queens style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.4,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Bergen Beach / Mill Basin",
+  "lat": 40.62,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3571",
+  "text": [
+   "W 95 St",
+   "Amsterdam",
+   "LOANS",
+   "We Deliver For You.",
+   "www.usps.com"
+  ],
+  "clues": "Street sign W 95 St at Amsterdam Ave, church spire up Amsterdam to the north, Upper West Side towers.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.98,
+   "Brooklyn": 0.01,
+   "Queens": 0.0,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.7929,
+  "lon": -73.9714,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3572",
+  "text": [],
+  "clues": "Mix of frame houses and newer brick multi-family buildings on a two-lane street with overhead wires; south Brooklyn or south Queens look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.42,
+   "Bronx": 0.05,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Gravesend",
+  "lat": 40.598,
+  "lon": -73.975,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3573",
+  "text": [
+   "W 21 St",
+   "ONE WAY",
+   "WEST 21 DELI AND GROCERY CORP",
+   "FedEx"
+  ],
+  "clues": "Street sign W 21 St and 'West 21 Deli and Grocery' at an avenue corner with protected bike lane and tenement walk-ups: Chelsea, Manhattan.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Chelsea",
+  "lat": 40.745,
+  "lon": -74.0005,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3574",
+  "text": [
+   "Park Ln",
+   "80 Rd",
+   "ONE WAY"
+  ],
+  "clues": "Street signs Park Ln and 80 Rd next to Forest Park: Kew Gardens, Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.02,
+   "Queens": 0.97,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Kew Gardens",
+  "lat": 40.7095,
+  "lon": -73.8315,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3575",
+  "text": [],
+  "clues": "Detached frame houses with driveways under plane trees on a two-lane street; central/southern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.22,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Middle Village",
+  "lat": 40.718,
+  "lon": -73.88,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3576",
+  "text": [
+   "SWEETCATCH POKE",
+   "BRING THE FLAVOR"
+  ],
+  "clues": "Dense Manhattan side street with tenements, new mid-rises and office towers, a protected bike lane; Midtown-south/Murray Hill look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.92,
+   "Brooklyn": 0.05,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Murray Hill / Kips Bay",
+  "lat": 40.747,
+  "lon": -73.978,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3577",
+  "text": [],
+  "clues": "Divided parkway with wooded embankment and houses beyond the median; eastern Queens parkway look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.65,
+   "Bronx": 0.13,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Hollis Hills / Cunningham Park",
+  "lat": 40.735,
+  "lon": -73.755,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3578",
+  "text": [
+   "Bay Ridge Av"
+  ],
+  "clues": "Street sign Bay Ridge Av (69th St) among brick rowhouses with garages and walk-up apartments: Bay Ridge/Dyker Heights, Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.95,
+   "Queens": 0.03,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Dyker Heights / Bay Ridge",
+  "lat": 40.63,
+  "lon": -74.013,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3579",
+  "text": [],
+  "clues": "Attached gabled brick rowhouses with low brick front walls and walk-up apartments; typical East Flatbush/Flatbush Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.15,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.649,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3580",
+  "text": [
+   "Gazette"
+  ],
+  "clues": "Six-storey pre-war brick apartments and two-storey commercial rows on an avenue with bike lane and overhead wires; Queens/Brooklyn look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.37,
+   "Queens": 0.45,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.765,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3581",
+  "text": [],
+  "clues": "Parking lot beside a rusty elevated rail structure and industrial buildings, with tall brick public-housing towers to the east; Coney Island yard or Bronx look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.4,
+   "Queens": 0.15,
+   "Bronx": 0.35,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Coney Island",
+  "lat": 40.58,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3582",
+  "text": [
+   "Jesucristo es el Senor",
+   "UNIVERSAL",
+   "ENTRADA",
+   "ROYAL",
+   "718-526-2623"
+  ],
+  "clues": "Six-storey pre-war apartment blocks, Spanish-language Universal church, elevated subway at the end of the street to the east; Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.1,
+   "Queens": 0.05,
+   "Bronx": 0.7,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Mount Eden / Highbridge",
+  "lat": 40.842,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3583",
+  "text": [],
+  "clues": "Rows of two- and three-storey vinyl and brick rowhouses with stoops and cornices; Bushwick/Ridgewood/Greenpoint look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.6,
+   "Queens": 0.35,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.696,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3584",
+  "text": [
+   "ACCESS-A-RIDE",
+   "9655"
+  ],
+  "clues": "Low-rise senior-housing block, detached frame houses and overhead wires on a flat outer-borough street; no place-specific text.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.45,
+   "Bronx": 0.12,
+   "Staten Island": 0.18
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.68,
+  "lon": -73.84,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

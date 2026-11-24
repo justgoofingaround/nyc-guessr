@@ -1,0 +1,416 @@
+[
+ {
+  "id": "t_3665",
+  "text": [],
+  "clues": "NYCHA-style red-brick high-rise project with playground and basketball court; no legible text.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.35,
+   "Brooklyn": 0.3,
+   "Queens": 0.05,
+   "Bronx": 0.28,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.715,
+  "lon": -73.979,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3666",
+  "text": [
+   "END"
+  ],
+  "clues": "Wooded road with bike lane beside mid-rise brick co-ops set in large lawns; garden-apartment complex next to parkland.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.1,
+   "Queens": 0.5,
+   "Bronx": 0.32,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Kew Gardens / Forest Park edge",
+  "lat": 40.708,
+  "lon": -73.835,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3667",
+  "text": [
+   "KINGS"
+  ],
+  "clues": "Parkland with stone-hex pavement on the west and grand prewar apartment buildings on the east along a curving drive: Riverside Drive, Upper West Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.93,
+   "Brooklyn": 0.04,
+   "Queens": 0.01,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side / Morningside Heights (Riverside Drive)",
+  "lat": 40.801,
+  "lon": -73.97,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3668",
+  "text": [
+   "PIONEER LAUNDROMAT",
+   "FEDELIAS UNISEX",
+   "RESTAURANT",
+   "C&C"
+  ],
+  "clues": "Wide avenue with six-storey brick apartment houses, BP gas station, radio tower to the north; Bronx/Queens look, nothing decisive.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.2,
+   "Queens": 0.25,
+   "Bronx": 0.48,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Fordham / Bedford Park",
+  "lat": 40.862,
+  "lon": -73.89,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3669",
+  "text": [
+   "Manhattan mini storage"
+  ],
+  "clues": "Manhattan Mini Storage building, NYCHA towers and a tall glass tower to the east; Lower Manhattan waterfront-edge housing near Two Bridges.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.06,
+   "Queens": 0.01,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Two Bridges / Lower East Side",
+  "lat": 40.712,
+  "lon": -73.99,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3670",
+  "text": [
+   "50",
+   "GUTTMAN"
+  ],
+  "clues": "Bryant Park immediately to the north with the NY Public Library to the east; standing on W 40th St between 5th and 6th Avenues.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.99,
+   "Brooklyn": 0.005,
+   "Queens": 0.0,
+   "Bronx": 0.005,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midtown (Bryant Park)",
+  "lat": 40.7522,
+  "lon": -73.9835,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3671",
+  "text": [
+   "NEW SCHOOL",
+   "CHASE",
+   "HOPPERS",
+   "W 14 St",
+   "RESIDENCE HOUSE",
+   "BUS"
+  ],
+  "clues": "The New School University Center to the south across 14th St with a bus lane running west; corner of 5th Ave and 14th St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.99,
+   "Brooklyn": 0.005,
+   "Queens": 0.0,
+   "Bronx": 0.005,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Union Square / Greenwich Village",
+  "lat": 40.7363,
+  "lon": -73.9935,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3672",
+  "text": [],
+  "clues": "Tree-lined block of brownstone and Italianate row houses with stoops; classic brownstone Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.76,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Park Slope / Fort Greene",
+  "lat": 40.678,
+  "lon": -73.977,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3673",
+  "text": [],
+  "clues": "Ornate five-storey tenements with fire escapes on a wide two-way street ending at a wooded park to the west; Harlem look.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.72,
+   "Brooklyn": 0.08,
+   "Queens": 0.02,
+   "Bronx": 0.18,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Harlem / Morningside",
+  "lat": 40.806,
+  "lon": -73.956,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3674",
+  "text": [
+   "TRADER JOE'S",
+   "Bright Horizons",
+   "MARKET",
+   "The Joy of Learning Starts Here"
+  ],
+  "clues": "New mixed-use building with Trader Joe's and Target, protected bike lane, red-brick co-op towers to the south; looks like Essex Crossing on the Lower East Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.85,
+   "Brooklyn": 0.1,
+   "Queens": 0.03,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side (Essex Crossing)",
+  "lat": 40.7165,
+  "lon": -73.9865,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3675",
+  "text": [
+   "P"
+  ],
+  "clues": "Mix of frame and brick one/two-family houses with a six-storey apartment block and overhead wires; outer-borough residential, nothing decisive.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.35,
+   "Queens": 0.4,
+   "Bronx": 0.2,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Woodhaven / Richmond Hill",
+  "lat": 40.695,
+  "lon": -73.855,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3676",
+  "text": [
+   "ONE WAY",
+   "STOP"
+  ],
+  "clues": "Yellow-brick semi-attached two-family houses with awnings on a tree-lined street; Astoria-type housing, a door number looked hyphenated but is not clearly legible.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.25,
+   "Queens": 0.55,
+   "Bronx": 0.17,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.91,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3677",
+  "text": [],
+  "clues": "Large fenced parking lot, low detached frame houses and attached rows, flat open terrain with a flagpole; south Staten Island or southern Queens look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.15,
+   "Queens": 0.4,
+   "Bronx": 0.0,
+   "Staten Island": 0.45
+  },
+  "neighborhood": "South Shore / New Dorp",
+  "lat": 40.572,
+  "lon": -74.115,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3678",
+  "text": [
+   "SIGNS",
+   "GRAPHICS",
+   "CARWRAP",
+   "TINTS",
+   "DOT LETTERS"
+  ],
+  "clues": "Old brick walk-ups next to tall new rental towers and mid-rise public housing, scaffolded industrial-looking building; South Bronx look but no decisive text.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.25,
+   "Queens": 0.1,
+   "Bronx": 0.5,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Melrose / Mott Haven",
+  "lat": 40.82,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3679",
+  "text": [
+   "STOP",
+   "WA320"
+  ],
+  "clues": "Industrial block with graffiti, concrete-plant silos to the north and housing-project towers to the east; Bronx or Brooklyn industrial zone.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.35,
+   "Queens": 0.2,
+   "Bronx": 0.42,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Port Morris / Hunts Point",
+  "lat": 40.808,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3680",
+  "text": [],
+  "clues": "Detached single-family houses with lawns and driveways on a wide double-yellow street; suburban northeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.65,
+   "Bronx": 0.05,
+   "Staten Island": 0.25
+  },
+  "neighborhood": "Bayside / Douglaston",
+  "lat": 40.755,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3681",
+  "text": [
+   "Executive Driving School",
+   "718-441-6500",
+   "FARMERS MARKET"
+  ],
+  "clues": "Wide boulevard with planted median and low commercial strips; Executive Driving School truck with a 718-441 number (Richmond Hill/Woodhaven exchange).",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.32,
+   "Queens": 0.6,
+   "Bronx": 0.06,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Ozone Park / Richmond Hill",
+  "lat": 40.68,
+  "lon": -73.835,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3682",
+  "text": [
+   "EFRATA",
+   "601",
+   "NO PARKING",
+   "600",
+   "25",
+   "PHARMACY"
+  ],
+  "clues": "Prewar walk-ups beside very tall balconied residential towers, Hispanic church sign; upper Manhattan or Bronx look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.45,
+   "Brooklyn": 0.05,
+   "Queens": 0.03,
+   "Bronx": 0.47,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Concourse",
+  "lat": 40.83,
+  "lon": -73.92,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3683",
+  "text": [
+   "YARKS NYC INC",
+   "NEW YORK NY 10029"
+  ],
+  "clues": "Scaffolding contractor sign gives a New York NY 10029 address (East Harlem ZIP); public-housing mid-rises and ballfield fit East Harlem.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.7,
+   "Brooklyn": 0.08,
+   "Queens": 0.04,
+   "Bronx": 0.17,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.792,
+  "lon": -73.942,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3684",
+  "text": [],
+  "clues": "Vinyl-sided three-storey row houses facing an old brick daylight factory with graffiti; Bushwick/Ridgewood look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.63,
+   "Queens": 0.32,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.705,
+  "lon": -73.925,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

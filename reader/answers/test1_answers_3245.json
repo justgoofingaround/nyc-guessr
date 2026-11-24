@@ -1,0 +1,413 @@
+[
+ {
+  "id": "t_3245",
+  "text": [
+   "SUBWAY",
+   "CVS/pharmacy",
+   "STAPLES",
+   "Copy & Print Center",
+   "CUSTOM HITCHES",
+   "TRUCK & TRAILER RENTALS",
+   "Bellerose Commons",
+   "T-Mobile",
+   "STARBUCKS COFFEE"
+  ],
+  "clues": "Strip-mall shopping centre with pylon sign apparently reading 'Bellerose Commons'; suburban edge feel near the Queens/Nassau line.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.8,
+   "Bronx": 0.05,
+   "Staten Island": 0.1
+  },
+  "neighborhood": "Bellerose",
+  "lat": 40.7265,
+  "lon": -73.716,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3246",
+  "text": [
+   "DELI GROCERY"
+  ],
+  "clues": "Pre-war 5-6 storey walk-ups with fire escapes and a community garden flying Latin American flags; Bronx or upper Manhattan look.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.1,
+   "Queens": 0.05,
+   "Bronx": 0.55,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Highbridge / Concourse",
+  "lat": 40.84,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3247",
+  "text": [],
+  "clues": "Detached frame and brick houses with picket fences and overhead wires; southeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.08,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Cambria Heights",
+  "lat": 40.693,
+  "lon": -73.738,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3248",
+  "text": [],
+  "clues": "Wide wooded arterial with bike lanes and woodland on one side; Staten Island look.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.25,
+   "Bronx": 0.15,
+   "Staten Island": 0.55
+  },
+  "neighborhood": "Mid-Island",
+  "lat": 40.585,
+  "lon": -74.145,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3249",
+  "text": [
+   "SCHOOL",
+   "SCHOOL BUS"
+  ],
+  "clues": "Brick Tudor attached houses, six-storey apartment houses and a modern school/institution; south Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.55,
+   "Queens": 0.3,
+   "Bronx": 0.15,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.615,
+  "lon": -73.958,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3250",
+  "text": [
+   "555 CARROLL STREET",
+   "ANDAMIO",
+   "WATER CLOSET"
+  ],
+  "clues": "Construction sign reads a Carroll Street address in the 500s, i.e. Gowanus between 3rd and 4th Avenues.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.9,
+   "Queens": 0.05,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Gowanus",
+  "lat": 40.6795,
+  "lon": -73.985,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3251",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Detached Cape Cods and new large brick houses on lawned streets; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.75,
+   "Bronx": 0.05,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3252",
+  "text": [
+   "THE NEW YORK PUBLIC LIBRARY",
+   "ADR SECURITY",
+   "866-866-6066",
+   "ADRNY.COM",
+   "SMITHFIELD HALL",
+   "VIGO",
+   "STORE & BASEMENT FOR RENT"
+  ],
+  "clues": "Smithfield Hall bar (West 25th St between 6th and 7th Aves) faces the camera; midtown loft buildings.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Chelsea / Flower District",
+  "lat": 40.7448,
+  "lon": -73.993,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3253",
+  "text": [
+   "ONE WAY",
+   "Laurelton Pkwy (uncertain)",
+   "STOP"
+  ],
+  "clues": "Green street sign that appears to read Laurelton Pkwy, garden apartments and a wooded fenced strip; southeast Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.75,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Laurelton",
+  "lat": 40.67,
+  "lon": -73.745,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3254",
+  "text": [
+   "DETOUR",
+   "NORTH",
+   "95",
+   "LENOX HILL RADIOLOGY"
+  ],
+  "clues": "Elevated 6 (Pelham) line with I-95 North detour signs and a tree-lined plaza; Westchester Square area.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.02,
+   "Queens": 0.04,
+   "Bronx": 0.92,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Westchester Square",
+  "lat": 40.8398,
+  "lon": -73.843,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3255",
+  "text": [
+   "64 St",
+   "25"
+  ],
+  "clues": "Street sign '64 St' amid small industrial buildings and attached brick houses; Maspeth/Middle Village style.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.7,
+   "Bronx": 0.05,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.723,
+  "lon": -73.899,
+  "basis": "text",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3256",
+  "text": [
+   "UPS"
+  ],
+  "clues": "Detached Cape Cods and brick houses on lawned suburban street; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.05,
+   "Queens": 0.65,
+   "Bronx": 0.1,
+   "Staten Island": 0.2
+  },
+  "neighborhood": "Bellerose / Glen Oaks",
+  "lat": 40.738,
+  "lon": -73.725,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3257",
+  "text": [
+   "329 ... Apartments (partly legible)"
+  ],
+  "clues": "Pre-war apartment house facing a park ringed by red-brick co-op towers, Hudson Yards glass towers visible to the west/northwest; West Chelsea near Chelsea Park / Penn South.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Chelsea",
+  "lat": 40.7505,
+  "lon": -73.9995,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3258",
+  "text": [],
+  "clues": "New brick multi-family houses with balconies and stoops; Bensonhurst/Homecrest style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.75,
+   "Queens": 0.2,
+   "Bronx": 0.03,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Homecrest",
+  "lat": 40.6,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3259",
+  "text": [
+   "PIECE OF CAKE MOVING & STORAGE",
+   "212-651-7273",
+   "mypieceofcakemove.com"
+  ],
+  "clues": "Industrial street of warehouses running beside a large cemetery to the west; Maspeth/Blissville cemetery belt.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.85,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.731,
+  "lon": -73.908,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3260",
+  "text": [],
+  "clues": "Detached brick Cape Cods with garages and a new multi-unit building under construction; northeast Queens suburban look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0,
+   "Brooklyn": 0.05,
+   "Queens": 0.75,
+   "Bronx": 0.08,
+   "Staten Island": 0.12
+  },
+  "neighborhood": "Bayside / Oakland Gardens",
+  "lat": 40.755,
+  "lon": -73.76,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3261",
+  "text": [],
+  "clues": "NYCHA red-brick towers with lawns and a commercial avenue beyond; generic public-housing campus.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.5,
+   "Queens": 0.1,
+   "Bronx": 0.3,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Brownsville",
+  "lat": 40.664,
+  "lon": -73.908,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3262",
+  "text": [],
+  "clues": "Interior paths of a large NYCHA campus with tall brick towers, playground and basketball court.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.4,
+   "Brooklyn": 0.3,
+   "Queens": 0.05,
+   "Bronx": 0.25,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Lower East Side",
+  "lat": 40.715,
+  "lon": -73.98,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3263",
+  "text": [],
+  "clues": "Industrial utility-truck yard with a highway viaduct to the west and a power plant with storage tank to the south; waterfront industrial zone like Port Morris or Astoria.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.1,
+   "Queens": 0.43,
+   "Bronx": 0.45,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Port Morris",
+  "lat": 40.802,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3264",
+  "text": [
+   "25-?5 (building number)"
+  ],
+  "clues": "Hyphenated Queens-style address on a new brick condo, mix of old frame houses and attached brick houses; Astoria look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.1,
+   "Queens": 0.85,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.77,
+  "lon": -73.92,
+  "basis": "text",
+  "confidence": "medium"
+ }
+]

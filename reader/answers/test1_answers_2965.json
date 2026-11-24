@@ -1,0 +1,404 @@
+[
+ {
+  "id": "t_2965",
+  "text": [
+   "ATOM"
+  ],
+  "clues": "Brick rowhouses with gated stoops, gabled frame house on corner, graffiti box truck; generic north Brooklyn/Bronx look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.45,
+   "Queens": 0.2,
+   "Bronx": 0.31,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.695,
+  "lon": -73.918,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2966",
+  "text": [],
+  "clues": "Brick garden-apartment complex across a tree-lined road from a fenced parking lot/highway; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.12,
+   "Queens": 0.66,
+   "Bronx": 0.12,
+   "Staten Island": 0.08
+  },
+  "neighborhood": "Glen Oaks",
+  "lat": 40.746,
+  "lon": -73.715,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2967",
+  "text": [
+   "IN THE CUT",
+   "2355",
+   "GROCERY",
+   "CANDY - ICE CREAM",
+   "BARBER",
+   "GREAT WALL",
+   "GROCERY"
+  ],
+  "clues": "Wide boulevard with planted median and protected green bike lane, Art Deco apartment blocks: Grand Concourse; address 2355 fits near E 184th St.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.04,
+   "Brooklyn": 0.03,
+   "Queens": 0.02,
+   "Bronx": 0.9,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Fordham",
+  "lat": 40.859,
+  "lon": -73.899,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_2968",
+  "text": [],
+  "clues": "Detached brick capes and semi-attached houses with lawns on a quiet residential street; northeast Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.12,
+   "Queens": 0.65,
+   "Bronx": 0.07,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.738,
+  "lon": -73.79,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2969",
+  "text": [],
+  "clues": "NYCHA red-brick tower campus with basketball courts and basketball mural; no location text.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.36,
+   "Brooklyn": 0.3,
+   "Queens": 0.08,
+   "Bronx": 0.24,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "East Harlem",
+  "lat": 40.795,
+  "lon": -73.939,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2970",
+  "text": [],
+  "clues": "Attached and semi-detached frame houses with Dutch gambrel roofs and brick stoops; Woodhaven/Glendale look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.05,
+   "Staten Island": 0.04
+  },
+  "neighborhood": "Woodhaven",
+  "lat": 40.69,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2971",
+  "text": [],
+  "clues": "Service road beside a sunken expressway with green overhead guide signs, wooded ridge and towers across; looks like the Major Deegan / Harlem River area.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.25,
+   "Brooklyn": 0.05,
+   "Queens": 0.08,
+   "Bronx": 0.6,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Highbridge",
+  "lat": 40.837,
+  "lon": -73.929,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2972",
+  "text": [
+   "DMV",
+   "NEW YORK STATE DEPARTMENT OF MOTOR VEHICLES",
+   "DMV.NY.GOV",
+   "PARKING CLEARANCE 6'6\"",
+   "PARK",
+   "LOADING",
+   "STOP"
+  ],
+  "clues": "DMV office in a large mall-type building with parking garage, loading docks and a pedestrian skybridge over the street; resembles Atlantic Center / Atlantic Terminal in Brooklyn.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.15,
+   "Brooklyn": 0.6,
+   "Queens": 0.1,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Fort Greene",
+  "lat": 40.6848,
+  "lon": -73.977,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2973",
+  "text": [
+   "OIL CHANGE",
+   "AUTO REPAIR",
+   "CAR WASH & LUBE",
+   "CARWASH ENTRANCE",
+   "ABC"
+  ],
+  "clues": "Wide divided avenue with car wash, low industrial buildings and a self-storage block; outer-borough commercial strip, no decisive text.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.38,
+   "Queens": 0.42,
+   "Bronx": 0.14,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Maspeth",
+  "lat": 40.725,
+  "lon": -73.905,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2974",
+  "text": [],
+  "clues": "Wide avenue lined with Italianate brownstone/brick rowhouses and frame houses, new infill condos; classic Bushwick/Bed-Stuy.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.04,
+   "Brooklyn": 0.86,
+   "Queens": 0.05,
+   "Bronx": 0.04,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Bushwick",
+  "lat": 40.695,
+  "lon": -73.925,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2975",
+  "text": [],
+  "clues": "Detached frame houses with porches mixed with new brick multi-family buildings and front-yard gates; southern Queens (Richmond Hill/Ozone Park) look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.55,
+   "Bronx": 0.1,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Ozone Park",
+  "lat": 40.68,
+  "lon": -73.845,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2976",
+  "text": [
+   "CASH"
+  ],
+  "clues": "Six-storey prewar apartment house, semi-attached brick houses and new brick multi-family buildings, elevated train structure at the end of the street to the west; Astoria look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.02,
+   "Brooklyn": 0.3,
+   "Queens": 0.55,
+   "Bronx": 0.12,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Astoria",
+  "lat": 40.769,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2977",
+  "text": [
+   "ONLY"
+  ],
+  "clues": "Large Victorian frame houses with lawns next to prewar apartment buildings on a wide avenue: Victorian Flatbush (Ditmas Park area).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.82,
+   "Queens": 0.12,
+   "Bronx": 0.03,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Ditmas Park",
+  "lat": 40.638,
+  "lon": -73.962,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2978",
+  "text": [],
+  "clues": "Curving parkway with chevron signs between ivy-covered retaining walls with fences; Henry Hudson Parkway-type roadway.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.3,
+   "Brooklyn": 0.1,
+   "Queens": 0.15,
+   "Bronx": 0.42,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "Riverdale",
+  "lat": 40.88,
+  "lon": -73.915,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2979",
+  "text": [
+   "Five Spice",
+   "BAYA BAR",
+   "Organic DRY CLEANING TAILORING",
+   "CLEANERS",
+   "Little Flower",
+   "COCO"
+  ],
+  "clues": "Tenement buildings with fire escapes and narrow shopfronts, cafes and dry cleaner; downtown Manhattan (Village) streetscape, exact street not determined.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.07,
+   "Queens": 0.02,
+   "Bronx": 0.01,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "East Village",
+  "lat": 40.7265,
+  "lon": -73.984,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2980",
+  "text": [
+   "28"
+  ],
+  "clues": "Attached brick rowhouses with bay windows and enclosed porches, tree-lined side street; Midwood/Flatbush-style Brooklyn housing.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.65,
+   "Queens": 0.2,
+   "Bronx": 0.12,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.62,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2981",
+  "text": [
+   "299",
+   "ONE WAY"
+  ],
+  "clues": "Prewar limestone/brick apartment house with green awning '299' facing a wooded park slope with a service road: Riverside Drive at Riverside Park, 299 Riverside Dr is near W 103rd St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.93,
+   "Brooklyn": 0.03,
+   "Queens": 0.01,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Upper West Side",
+  "lat": 40.8005,
+  "lon": -73.9705,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2982",
+  "text": [],
+  "clues": "Brownstone/brick rowhouses with modern glass infill condos on a leafy one-way street; brownstone Brooklyn (Boerum Hill/Carroll Gardens).",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.1,
+   "Brooklyn": 0.85,
+   "Queens": 0.03,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Boerum Hill",
+  "lat": 40.685,
+  "lon": -73.985,
+  "basis": "style",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_2983",
+  "text": [],
+  "clues": "Two-family brick houses with arched entries mixed with frame houses and Tudor-style brick homes; Corona/East Elmhurst-type Queens street.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.6,
+   "Bronx": 0.13,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Corona",
+  "lat": 40.75,
+  "lon": -73.86,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_2984",
+  "text": [
+   "SPEED LIMIT 50"
+  ],
+  "clues": "Divided multi-lane highway through dense woods with trucks, 50 mph limit; suggests a Staten Island expressway, but generic.",
+  "borough": "Staten Island",
+  "probs": {
+   "Manhattan": 0.01,
+   "Brooklyn": 0.08,
+   "Queens": 0.3,
+   "Bronx": 0.16,
+   "Staten Island": 0.45
+  },
+  "neighborhood": "Travis / West Shore Expressway",
+  "lat": 40.585,
+  "lon": -74.185,
+  "basis": "style",
+  "confidence": "low"
+ }
+]

@@ -1,0 +1,389 @@
+[
+ {
+  "id": "t_3945",
+  "text": [],
+  "clues": "Grand pre-war apartment buildings on the east, tree-lined park with railing on the west and a service-road median: looks like Riverside Drive on the Upper West Side.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.9,
+   "Brooklyn": 0.05,
+   "Queens": 0.02,
+   "Bronx": 0.02,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Upper West Side (Riverside Drive)",
+  "lat": 40.799,
+  "lon": -73.97,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3946",
+  "text": [],
+  "clues": "Six-storey brick apartment houses with red fire escapes mixed with detached houses and garages; generic outer-borough look.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.03,
+   "Brooklyn": 0.45,
+   "Queens": 0.4,
+   "Bronx": 0.1,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Midwood",
+  "lat": 40.62,
+  "lon": -73.96,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3947",
+  "text": [
+   "ST VINCENT DE PAUL",
+   "119",
+   "NEWS & CANDY",
+   "PAYOMATIC",
+   "PARK",
+   "Cafe Deli Grocery"
+  ],
+  "clues": "Church of St. Vincent de Paul facade and red bus lane on West 23rd Street between 6th and 7th Avenues.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Chelsea",
+  "lat": 40.7432,
+  "lon": -73.9945,
+  "basis": "text",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3948",
+  "text": [],
+  "clues": "Flat cemetery with many mausoleums; no text.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.2,
+   "Queens": 0.35,
+   "Bronx": 0.3,
+   "Staten Island": 0.15
+  },
+  "neighborhood": "Woodlawn Cemetery",
+  "lat": 40.889,
+  "lon": -73.873,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3949",
+  "text": [],
+  "clues": "West Side Highway with Pier 54 arch and Little Island to the west, Whitney Museum to the south: Meatpacking District at about W 13th-14th St.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.97,
+   "Brooklyn": 0.01,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Meatpacking District",
+  "lat": 40.7413,
+  "lon": -74.0082,
+  "basis": "landmark",
+  "confidence": "high"
+ },
+ {
+  "id": "t_3950",
+  "text": [],
+  "clues": "Wood-frame and vinyl two-family houses with red stoops and iron fences; typical of southern Queens.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.3,
+   "Queens": 0.6,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Richmond Hill",
+  "lat": 40.69,
+  "lon": -73.82,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3951",
+  "text": [],
+  "clues": "Apartment buildings on the west, park on a bluff dropping to the east with benches along the railing: resembles Edgecombe Avenue above Jackie Robinson Park.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.55,
+   "Brooklyn": 0.03,
+   "Queens": 0.02,
+   "Bronx": 0.4,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Sugar Hill",
+  "lat": 40.8285,
+  "lon": -73.9405,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3952",
+  "text": [],
+  "clues": "Detached Tudor and colonial houses with lawns on a quiet tree-lined street; eastern Queens look.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.75,
+   "Bronx": 0.08,
+   "Staten Island": 0.07
+  },
+  "neighborhood": "Fresh Meadows",
+  "lat": 40.735,
+  "lon": -73.785,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3953",
+  "text": [
+   "FLATIRON",
+   "PIECE OF CAKE",
+   "BROTHERS FIX"
+  ],
+  "clues": "Flatiron district lamppost banner on a narrow cross street of pre-war loft and apartment buildings.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.96,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.005,
+   "Staten Island": 0.005
+  },
+  "neighborhood": "Flatiron District",
+  "lat": 40.743,
+  "lon": -73.9905,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3954",
+  "text": [],
+  "clues": "Wooded parkway with stone wall on the west and rock slope on the east; Henry Hudson Parkway type setting.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.45,
+   "Brooklyn": 0.03,
+   "Queens": 0.07,
+   "Bronx": 0.4,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Inwood / Fort Tryon",
+  "lat": 40.862,
+  "lon": -73.935,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3955",
+  "text": [],
+  "clues": "Public-housing towers with patterned facades around a playground and spray area.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.2,
+   "Brooklyn": 0.4,
+   "Queens": 0.08,
+   "Bronx": 0.3,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Coney Island",
+  "lat": 40.577,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3956",
+  "text": [],
+  "clues": "Flat area with brick semi-detached houses and decorative white fences, overhead wires; Canarsie-like.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.35,
+   "Bronx": 0.15,
+   "Staten Island": 0.05
+  },
+  "neighborhood": "Canarsie",
+  "lat": 40.635,
+  "lon": -73.9,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3957",
+  "text": [],
+  "clues": "Wide avenue lined with plane trees and frame houses, low commercial buildings at the corner.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.45,
+   "Queens": 0.45,
+   "Bronx": 0.07,
+   "Staten Island": 0.03
+  },
+  "neighborhood": "East Flatbush",
+  "lat": 40.645,
+  "lon": -73.93,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3958",
+  "text": [
+   "85 St"
+  ],
+  "clues": "Street sign 85 St with Queens rowhouses and an elevated line to the north: 85 St near the J train at Forest Parkway in Woodhaven.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.1,
+   "Queens": 0.88,
+   "Bronx": 0.02,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Woodhaven",
+  "lat": 40.6905,
+  "lon": -73.86,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3959",
+  "text": [
+   "STOP"
+  ],
+  "clues": "Low-density mix of detached frame and brick houses; no specific text.",
+  "borough": "Queens",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.12,
+   "Queens": 0.4,
+   "Bronx": 0.3,
+   "Staten Island": 0.18
+  },
+  "neighborhood": "South Jamaica",
+  "lat": 40.68,
+  "lon": -73.78,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3960",
+  "text": [],
+  "clues": "Frame houses with porches next to newer brick multi-family buildings; generic Brooklyn/Queens.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.5,
+   "Queens": 0.4,
+   "Bronx": 0.08,
+   "Staten Island": 0.02
+  },
+  "neighborhood": "Bensonhurst",
+  "lat": 40.605,
+  "lon": -73.99,
+  "basis": "style",
+  "confidence": "low"
+ },
+ {
+  "id": "t_3961",
+  "text": [
+   "Kamco EST. 1935",
+   "BUILDING MATERIALS",
+   "CUSTOMER PARKING",
+   "STOP"
+  ],
+  "clues": "Kamco Building Materials warehouse in an industrial district with garbage trucks and truck yards; fits Hunts Point.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.0,
+   "Brooklyn": 0.25,
+   "Queens": 0.15,
+   "Bronx": 0.6,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Hunts Point",
+  "lat": 40.811,
+  "lon": -73.885,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3962",
+  "text": [
+   "Anytime"
+  ],
+  "clues": "Penn South red-brick co-op towers with Hudson Yards towers visible to the north, bike lanes and a playground: Chelsea.",
+  "borough": "Manhattan",
+  "probs": {
+   "Manhattan": 0.95,
+   "Brooklyn": 0.02,
+   "Queens": 0.01,
+   "Bronx": 0.01,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Chelsea (Penn South)",
+  "lat": 40.7475,
+  "lon": -73.999,
+  "basis": "landmark",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3963",
+  "text": [
+   "BRONX",
+   "STOP"
+  ],
+  "clues": "Graffiti mural reading BRONX on a corner building, newer brick rowhouses and mid-rise apartments typical of the South Bronx.",
+  "borough": "Bronx",
+  "probs": {
+   "Manhattan": 0.08,
+   "Brooklyn": 0.08,
+   "Queens": 0.03,
+   "Bronx": 0.8,
+   "Staten Island": 0.01
+  },
+  "neighborhood": "Morrisania",
+  "lat": 40.825,
+  "lon": -73.905,
+  "basis": "text",
+  "confidence": "medium"
+ },
+ {
+  "id": "t_3964",
+  "text": [
+   "385"
+  ],
+  "clues": "Brick and brownstone-trim tenements and frame houses with a bike lane; north Brooklyn style.",
+  "borough": "Brooklyn",
+  "probs": {
+   "Manhattan": 0.05,
+   "Brooklyn": 0.8,
+   "Queens": 0.12,
+   "Bronx": 0.03,
+   "Staten Island": 0.0
+  },
+  "neighborhood": "Williamsburg",
+  "lat": 40.715,
+  "lon": -73.945,
+  "basis": "style",
+  "confidence": "low"
+ }
+]
